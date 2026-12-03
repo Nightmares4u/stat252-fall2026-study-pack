@@ -1,0 +1,195 @@
+Practice Problem Topic 4: Simple Linear Regression
+
+Continuing on the Theme of Different Factors/Variables Affecting Blood Pressure
+
+Does age (explanatory variables) have an effect on blood pressure (response variable)?
+
+A sample of 24 people between 50 and 79 years of age was randomly selected from a general population
+who are not defined by any health issues. The age (in years) and systolic blood pressure (SBP) (in
+mmHg) of each person was recorded obtaining data as shown below. Use the analysis shown in the
+SPSS output below (with some values missing), to answer the questions. All assumptions are met for the
+required analysis. [This is a hypothetical data set, but it is patterned after real data collected by Canadian
+Health Measures Survey, 2009 to 2011.]
+
+
+   Age        SBP
+ (Years)   (mmHg)
+    50        107
+    52        110
+    55        115
+    58        112
+    60        114
+    63        121
+    65        127
+    67        122
+    70        124
+    72        128
+    76        136
+    79        132
+    50        114
+    52        117
+    55        118                                 Age Residual Plot
+    58        121
+    60        119                     10
+    63        117                      5
+                          Residuals
+
+
+
+
+    65        119
+    67        123                      0
+                                            40   50          60            70            80           90
+    70        118                      -5
+    72        123
+    76        125                     -10
+                                                                   Age
+    79        122
+
+
+
+
+                                                      1
+           Descriptive Statistics
+            Mean          Std. Deviation        N
+SBP          120.17                6.722             24
+Age              63.92             9.103             24
+
+
+                           Model Summaryb
+                                           Adjusted R           Std. Error of the
+Model            R        R Square          Square                   Estimate
+1                 .810a          .656                .641                  4.028
+a. Predictors: (Constant), Age
+b. Dependent Variable: SBP
+
+
+                                               ANOVAa
+Model                       Sum of Squares          df            Mean Square       F        Sig.
+1        Regression                  682.305                1             682.305   42.044   1.6E-06
+         Residual                    357.028              22               16.229
+         Total                     1039.333               23
+a. Dependent Variable: SBP
+b. Predictors: (Constant), Age
+
+
+
+
+                                                                 2
+                                                 Coefficientsa
+                     Unstandardized          Standardized
+                       Coefficients          Coefficients                            95.0% Confidence Interval for B
+Model                 B       Std. Error        Beta               t        Sig.     Lower Bound     Upper Bound
+1       (Constant)   81.923       5.955                           13.757    <.001           69.573           94.273
+        Age            .598           .092             .810        6.484   1.6E-06            .407             .790
+a. Dependent Variable: SBP
+
+
+(a) Although the start of the question says, “assume that all the assumptions are met for the required
+    analysis” and SPSS SLR output is provided, explain in detail why simple linear regression (SLR) would
+    be the analysis for relating age to SBP and verify that all the assumptions are met.
+
+•   There are two variables, and both are quantitative. Logically, the explanatory variable would be age
+    and the purpose of the research problem is to see if age affects (or is related to) SBP.
+•   The response variable is a continuous, quantitative variable, that is, SBP.
+•   Purpose of the study: To test whether there is a relationship between age and SBP, that is, does age
+    affect SBP.
+
+•   Assumptions:
+    1. The relationship between age and SBP is linear as shown in the XY graph.
+    2. The standard deviation deviations of the SBP responses are approximately equal for each value
+       of the predictor variable (age) as indicated by the residual plot.
+    3. The Normal P-P plot forms approximately a straight line indicating that the SBP responses are
+       approximately normal for each value of the predictor variable.
+    4. The XY graph and the residual plot do not show any serious outliers.
+    5. We can assume the observations of the response variable (SBP) are independent of each other
+       and are random.
+
+>>>>>>>>>>
+(b) According to the regression model, what would you predict to be the SBP of a person who is 74 years
+    old?
+
+
+
+
+(c) According to the regression model, what would you predict to be the SBP of a person who is 25 years
+    old? Would this be a reliable prediction?
+
+
+
+
+                                                              3
+(d) The data set above shows that a person who was 79 years old had a SBP reading of 122 mmHg.
+    According to this regression model, what was the residual (error) of that observation?
+
+
+
+
+(e) What percentage of variability in SBP is explained by age in this regression model?
+
+
+
+
+(f) Calculate the linear correlation coefficient for the relationship between age and SBP. What would be the
+    exact P-value of the correlation coefficient if you were doing a two-tailed test? If you were doing a one-
+    tailed test.
+
+
+
+
+(g) What is the standard error of the model?
+
+
+
+
+(h) At the 5% significance level, carry out the most appropriate test, using the F-distribution, to determine
+    whether the overall model is significant, that is, whether there is a relationship between age and SBP.
+
+
+
+
+                                                      4
+(i) At the 5% significance level, carry out the most appropriate test to test if there is a positive linear
+    relationship between age and SBP. Give the P-value based on the appropriate statistical table and the
+    exact P-value.
+
+
+
+
+(j) Compare your answers in parts (h) and (i) with respect to the value of the test statistic, the df and the
+    exact P-value.
+
+
+
+
+                                                     5
+(k) Calculate a 95% confidence interval for the slope of the regression line for the relationship between age
+    and SBP. Then, based on this confidence interval, can you conclude that the slope is significant. Explain
+    your answer.
+
+
+
+
+(l) Calculate a 99% confidence interval for the slope of the regression line for the relationship between age
+    and SBP.
+
+
+
+
+                                                     6
+(m) Calculate a 99% confidence interval for the mean SBP for people who are 74 years of age.
+
+
+
+
+(n) Calculate a 99% prediction interval for the SBP for a person who is 74 years of age (or a 99% confidence
+    interval for all single observations of a person who is 74 years of age).
+
+
+
+
+>>>>>>>>
+
+
+                                                     7
+
