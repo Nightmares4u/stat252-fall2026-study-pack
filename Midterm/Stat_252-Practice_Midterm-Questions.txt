@@ -1,0 +1,385 @@
+                                       University of Alberta
+                        Department of Mathematical and Statistical Sciences
+
+                                    STAT 252 – PRACTICE MIDTERM
+
+                                            QUESTIONS ONLY
+
+
+           Student Signature: ________________________________________________
+
+Instructions: (READ ALL INSTRUCTIONS CAREFULLY.)
+
+   1. Do NOT write on the back sides of the pages (except for rough work).
+      ONLY the front side of the pages will be uploaded and marked on Assign2.
+   2. There should be enough space to write your answers in the spaces provided. However, if you run out
+      of space or if you realize you wrote an incorrect answer and you want to start all over again, there are
+      2 blank pages at the end where you can write your new answers. In that case, clearly state
+      in the original space for that question that you have completed your answer on the last pages.
+
+   3. On the Assign2 cover page (before this instruction page), write your name and student ID number
+      at the top of the page. Then, below that, bubble in your Student ID number (do NOT bubble in your
+      CCID) and again write your Student ID from top to bottom on the left-hand side.
+
+   4. Do NOT pull the exam booklet apart. (You may only pull formula sheets/tables apart, if you wish).
+
+   5. Write you signature at the top of this instruction page.
+
+   6. Please turn off your cell phones and put them in your bags under the desk.
+
+   7. This is a closed book exam.
+
+   8. You are ONLY permitted to use a NON-PROGRAMMABLE calculator, and the formula sheets and
+      statistical tables provided. Do NOT use your own formula sheets/tables.
+
+   9. You have 90 minutes to complete the exam.
+
+   10. The exam is out of a total of 40 marks.
+
+   11. Besides the cover page with the bubble sheet, this exam has 12 pages (including this instruction
+       page and the 2 extra blank pages at the end). Please ensure that you have all pages.
+
+   12. For questions that state, “show ALL steps”, be sure that you do this in order to obtain full credit.
+       Conclusions must also be clearly stated. Your answers must have adequate justification.
+
+   13. For other questions that say, “you do NOT need to show all steps”, read the question carefully
+       and follow the exact instructions regarding what is required. Where calculations are required, you
+       must show your work for those steps in order to obtain full credit.
+
+   14. When referring to “log”, this is always referring to the natural log.
+
+                                              BEST WISHES!
+
+
+
+
+                                                      1
+Question 1 (5 marks) The owner of a fishing camp wanted to test the effectiveness of two brands of
+mosquito repellents (A and B). From the population of visitors, he randomly allocated 12 visitors to use
+Repellent A and another 12 visitors to use Repellent B. All wore short-sleeved shirts and shorts. The table
+below shows the summary statistics for the number of bites each visitor had after fishing for 4 hours on
+the lake. Note: You might not need all of the statistics shown. At the 5% significance level, carry out the
+most appropriate test to determine whether there is a difference in the mean number of bites between
+people who used the two brands. Show all steps of the hypothesis test. Assume that all assumptions are
+met for the test you select.
+
+     Summary statistics                Brand A                Brand B               Difference
+     Average                            25.08                  21.42                   3.67
+     Standard Deviation                  8.51                   6.68                  14.37
+
+
+
+
+Question 2 (2 marks) In inferential statistics, what does it mean to be 95% confident?
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                    2
+Question 3 (Three parts; 14 marks in total): Based on a random sample of graduates who had just
+completed four different degree programmes (Bachelor’s degree in Civil Engineering, Bachelor’s degree
+in Mechanical Engineering, Master’s degree in Civil Engineering, and Master’s degree in Mechanical
+Engineering), information was gathered concerning their starting salaries (in dollars per hour). Assume
+that all required assumptions are satisfied for applying the analyses needed to answer parts (a) – (c)
+below. Use the parameters defined below and the computer output in Tables 1 – 5.
+
+The parameters are already defined for you as follows:
+         B −Civil = Bachelor’s degree in Civil Engineering
+          B − Mech = Bachelor’s degree in Mechanical Engineering
+         M −Civil = Master’s degree in Civil Engineering
+          M − Mech = Master’s degree in Mechanical Engineering
+
+Table 1: Summary statistics of the salaries of the 4 groups.
+
+                                              Descriptives
+
+Salary
+                           N         Mean           Std.       Std.       95% Confidence Interval
+                                                  Deviation    Error
+                                                                         Lower Bound   Upper Bound
+Bachelor’s Civil               5        30.400        2.6334    1.1777        27.130         33.670
+Bachelor’s
+                               5        35.800        3.3705    1.5073        31.615         39.985
+Mechanical
+Master’s Civil                 5        35.620        3.5181    1.5733        31.252         39.988
+Master’s Mechanical            5        42.280        3.8745    1.7327        37.469         47.091
+Total                       20          36.025        5.3195    1.1895        33.535         38.515
+
+
+Table 2: The overall ANOVA table for comparison of the mean salaries between the 4 groups.
+                                      ANOVA
+Salary
+                       Sum of          df     Mean Square        F        Sig.
+                       Squares
+ Between Groups           354.902
+ Within Groups            182.736
+ Total                    537.638
+
+
+Table 3: ANOVA table for comparison of the mean salaries of Bachelor’s versus Master’s Degree holders
+        (ignoring Civil versus Mechanical Engineering Majors).
+                                      ANOVA
+Salary
+                         Sum of         df     Mean Square       F         Sig.
+                         Squares
+ Between Groups             171.113
+ Within Groups              366.525
+ Total                      537.638
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                      3
+Table 4: ANOVA table for comparison of the salaries of Civil Engineering versus Mechanical Engineering
+        Majors (ignoring the type of degree, Bachelor’s versus Master’s).
+                                       ANOVA
+Salary
+                        Sum of           df     Mean Square        F         Sig.
+                       Squares
+ Between Groups            181.805
+ Within Groups             355.833
+ Total                     537.638
+
+Table 5: The results of Tukey multiple comparisons for pairwise differences in mean salaries between the
+        4 groups.
+
+
+                                           Multiple Comparisons
+Dependent Variable: Salary
+Tukey HSD
+(I)                (J)                      Mean                               95% Confidence Interval
+Degree_Index       Degree_Index        Difference (I-J) Std. Error   Sig.     Lower Bound Upper Bound
+B-Civil            B-Mech                     -5.40000     2.13738     .093       -11.5151          .7151
+                   M-Civil                    -5.22000     2.13738     .109       -11.3351          .8951
+                   M-Mech                   -11.88000*     2.13738    <.001       -17.9951        -5.7649
+B-Mech             B-Civil                    5.40000      2.13738     .093         -.7151        11.5151
+                   M-Civil                      .18000     2.13738    1.000        -5.9351         6.2951
+                   M-Mech                    -6.48000*     2.13738     .036       -12.5951         -.3649
+M-Civil            B-Civil                    5.22000      2.13738     .109         -.8951        11.3351
+                   B-Mech                      -.18000     2.13738    1.000        -6.2951         5.9351
+                   M-Mech                    -6.66000*     2.13738     .030       -12.7751         -.5449
+M-Mech             B-Civil                   11.88000*     2.13738    <.001         5.7649        17.9951
+                   B-Mech                     6.48000*     2.13738     .036          .3649        12.5951
+                   M-Civil                    6.66000*     2.13738     .030          .5449        12.7751
+*. The mean difference is significant at the 0.05 level.
+
+
+
+(a) (2 marks) Based on the SPSS output for Tukey’s multiple comparisons performed at the 95%
+    confidence level (Table 5), construct a means comparisons diagram to illustrate the results.
+
+
+
+
+      Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+
+                                                      4
+(b) (6 mark) A university student planning his career heard that people with Master’s degrees in
+    mechanical engineering are in great demand. Develop a linear combination (contrast) to test the
+    hypothesis that there is a difference in mean starting salary between those with a Master’s degree in
+    Mechanical Engineering (by itself) compared to the other three degrees combined (i.e., Bachelor’s
+    degree in Civil Engineering, Master’s degree in Civil Engineering and Bachelor’s degree in
+    Mechanical Engineering, combined). Then, test this contrast at the 1% significance level. Show ALL
+    steps of the hypothesis test.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                    5
+(c) (6 marks) Another university student planning his career suspected that any difference in salary
+    would be mainly due to the major he decided to study, regardless of whether he finished with a
+    Bachelor’s or Master’s degree. At the 5% significance level, perform the most appropriate test,
+    showing ALL steps, to determine whether there is a difference between the salaries of civil and
+    mechanical engineers, after accounting for the effect of degree (Bachelor’s versus Master’s).
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                    6
+Question 4 (Two parts; 6 marks in total): An experiment was conducted in which a random sample of
+44 students were allocated at random to four groups. Each group was subjected to four learning methods
+as follows: L = lecture only, L+C = lecture and computer labs, L+C+A = lecture, computer labs and
+assignments, L+A = lecture and assignments. All four groups had the same instructor for all components
+of the course and all other conditions were kept constant for all groups. The output below is from an
+ANOVA F-test which resulted in rejecting the null hypothesis and concluding that not all mean scores for
+the four learning methods were equal.
+
+                                                    Descriptives
+Scores
+                    N         Mean      Std. Deviation         Std. Error            95% Confidence Interval for
+                                                                                               Mean
+                                                                                    Lower Bound   Upper Bound
+L                   11          4.82                1.601                  .483             3.74              5.89
+L+C                 11          6.18                1.168                  .352             5.40              6.97
+L+C +A              11          7.09                1.136                  .343             6.33              7.85
+L+A                 11          5.36                 .924                  .279             4.74              5.98
+Total               44          5.86                1.472                  .222             5.42              6.31
+
+                                               ANOVA
+Scores
+                             Sum of                df         Mean Square                  F       Sig.
+                             Squares
+Between Groups                   32.455
+Within Groups                    60.727
+Total                            93.182
+
+                    Contrast Coefficients
+
+Contrast                              Method
+
+                1               2              3                4
+
+1                       .5            -.5               -.5             .5
+2                       .5             .5               -.5             -.5
+3                       1            -.33          -.33             -.33
+4                   -.33             -.33                1          -.33
+5                   -.33             -.33          -.33                  1
+
+
+                                                         Contrast Tests
+
+                                 Contrast      Value of Contrast              Std. Error       t      df   Sig. (2-tailed)
+
+                                 1                              -1.55              .372
+
+                                 2                                  -.73           .372
+           Assume equal
+Scores                           3                             -1.33a              .428
+           variances
+                                 4                              1.69a              .428
+
+                                 5                              -.61a              .428
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                                    7
+(a) (3 marks) Using the Bonferroni Method, at the 94% confidence level, calculate the individual
+     comparison-wise error rate (  I ), find the critical value (two-sided) from the appropriate statistical
+    table and calculate the margin of error. You do NOT need to show all steps. [Note: You only have
+    to calculate the margin of error once since the sample sizes are equal for all treatment groups.]
+
+
+
+
+(b) (3 marks) The researcher suspected that the effectiveness of Method 3 (combining lecture, computer
+     labs and assignments) is different from the effectiveness of the other three learning methods
+     (combined). Develop a linear combination (contrast) to test the researcher’s prediction. You do NOT
+     need to perform all steps. Just develop the contrast, state which contrast number it is in the Table
+     of Contrast Coefficients above, state the estimate and the standard error of the estimate (based on
+     information given in the Table of Contrast Tests), and calculate the test statistic.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                        8
+Question 5 (Two parts; 3 marks in total): Researchers, who wanted to test the effectiveness of a new
+type of herbal medicine in treating rheumatoid arthritis, contacted all of those in the area who had been
+diagnosed with rheumatoid arthritis and asked for volunteers to participate in the study. Out of those
+contacted, 86 volunteered to participate. The researchers randomly assigned 43 of them to a treatment
+group who were provided with the herbal medicine and 43 to a control group who were provided with a
+placebo. All participants were required to follow a similar diet and exercise program. After 2 months, the
+researchers assessed their symptoms of rheumatoid arthritis.
+
+(a) (1.5 marks): Can causal inference be made based on this study? Why or why not?
+
+
+
+
+(b) (1.5 marks): Can population inferences be made based on this study? Why or why not?
+
+
+
+
+Question 6 (Two parts; 3 marks in total): Suppose that analysis of log transformed data results in the
+estimate of the difference between the logged means of Treatment A and Treatment B to be 0.746 and a
+95% confidence interval for the additive effect of treatment is between 0.218 and 1.278.
+Define the parameter as:  LnB −  LnA .
+
+(a) (2 marks) Back transform the estimate and the confidence interval to the original scale. Interpret the
+     meaning of this confidence interval on the original scale.
+
+
+
+
+(b) (1 mark) Based on the confidence interval you found in part (a), after back transformation, would you
+     conclude that there is a difference between the medians for Treatment A and Treatment B (with 95%
+     confidence)? Explain the logic of your answer.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                     9
+Question 7(7 marks): The density of the gastropod Terebralia palutris was investigated in four mangrove
+forests by throwing a quadrat at random points on the sediment. At the 5% significance level, carry out the
+most appropriate test to determine whether there is a difference in density of these gastropods among the
+forests. The data shown below (in no./m 2) are not normally distributed, nor are they lognormal. All
+distributions are right skewed. Show ALL steps of the hypothesis test. Also, explain the reasons for
+choosing the test that you selected.
+
+
+                                         Gastropods (no./m2)
+         Mbweni                    Ruvuma                  Ruvu                           Rufiji
+           10                        105                       0                             7
+            0                          0                     122                            10
+           28                         35                       5                            43
+          122                          0                      27                           281
+            2                          8                       2                           150
+                                      14                       2                            58
+                                      20
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                    10
+Use these last two pages ONLY if you were not able to fit your answers into the original
+space or if you wrote an incorrect answer and want to write a new answer here. In that
+case, you must clearly state in the original space for that question that you are
+completing your answer here. Also, specify the question number here.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                            11
+Use these last two pages ONLY if you were not able to fit your answers into the original
+space or if you wrote an incorrect answer and want to write a new answer here. In that
+case, you must clearly state in the original space for that question that you are
+completing your answer here. Also, specify the question number here.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+
+                                            12
+
