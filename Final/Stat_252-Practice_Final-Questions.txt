@@ -1,0 +1,538 @@
+                                       University of Alberta
+                        Department of Mathematical and Statistical Sciences
+
+                                                STAT 252
+                                             PRACTICE FINAL
+
+
+
+
+           Student Signature: ________________________________________________
+
+Instructions: (READ ALL INSTRUCTIONS CAREFULLY.)
+
+   1. Do NOT write on the back sides of the pages (except for rough work).
+      ONLY the front side of the pages will be uploaded and marked on Assign2.
+   2. There should be enough space to write your answers in the spaces provided. However, if you run out
+      of space or if you realize you wrote an incorrect answer and you want to start all over again, there are
+      2 blank pages at the end where you can write your new answers. In that case, clearly state
+      in the original space for that question that you have completed your answer on the last pages.
+
+   3. On the Assign2 cover page (before this instruction page), write your name and student ID number
+      at the top of the page. Then, below that, bubble in your Student ID number (do NOT bubble in your
+      CCID) and again write your Student ID from top to bottom on the left-hand side.
+
+   4. Do NOT pull the exam booklet apart. (You may only pull formula sheets/tables apart, if you wish).
+
+   5. Write you signature at the top of this instruction page.
+
+   6. Please turn off your cell phones and put them in your bags under the desk.
+
+   7. This is a closed book exam.
+
+   8. You are ONLY permitted to use a NON-PROGRAMMABLE calculator, and the formula sheets and
+      statistical tables provided. Do NOT use your own formula sheets/tables.
+
+   9. You have 3 hours to complete the exam.
+
+   10. The exam is out of a total of 72 marks.
+
+   11. Besides the cover page with the bubble sheet, this exam has 16 pages (including this instruction
+       page and the 2 extra blank pages at the end). Please ensure that you have all pages.
+
+   12. For questions that state, “show ALL steps”, be sure that you do this in order to obtain full credit.
+       Conclusions must also be clearly stated. Your answers must have adequate justification.
+
+   13. For other questions that say, “you do NOT need to show all steps”, read the question carefully
+       and follow the exact instructions regarding what is required. Where calculations are required, you
+       must show your work for those steps in order to obtain full credit.
+
+   14. When referring to “log”, this is always referring to the natural log.
+
+                                              BEST WISHES!
+
+
+
+                                                      1
+Question 1 (Two parts; 10 marks in total): A randomized experiment was conducted on washing hands
+using four different methods and determining subsequent bacterial counts. At the 1% significance level,
+single-factor ANOVA resulted in rejecting the null hypothesis and showing that there is a difference in the
+subsequent bacterial counts between the four methods of washing hands. Assume that all assumptions
+are met for the required analyses. Use the incomplete SPSS output in the tables below to answer parts
+(a) and (b).
+
+  SUMMARY
+          Groups             Count       Sum     Average       Variance
+  Just water                         8    936         117        969.1429
+  Alcohol (65%)                      8    300         37.5       705.4286
+  Anti-bacterial soap                8    740         92.5       1760.857
+  Regular soap                       8    848         106        2205.143
+
+  ANOVA
+   Source of Variation         SS         df        MS               F           P-value
+  Between Groups              29882
+  Within Groups               39484
+  Total                       69366
+
+
+(a) (4 marks): Using the Bonferroni method at the 94% confidence level, determine the individual
+    comparison-wise error rate (  I ), find the critical value (two-sided) from the appropriate statistical
+    table and calculate the margin of error. You do NOT need to perform all the steps. [Note: You only
+    have to calculate the margin of error once since the sample sizes are equal for all treatment groups.]
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+
+                                                       2
+(b) (6 marks): Develop a linear combination (contrast) to test whether there is a difference in bacterial
+     counts between using Alcohol (65%) (by itself) in comparison with the other three methods combined
+     (Just water, Anti-bacterial soup, and Regular soap). Then, test this contrast at the 1% significance
+     level. Show all steps of the hypothesis test.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                    3
+Question 2 (Four parts; 18 marks in total): The average saturated fat consumption (in grams) and
+cholesterol level (in mg/100 ml of blood) of a random a sample of 8 men were recorded. The data obtained
+fit the assumptions of the required analysis. Use the incomplete SPSS output in the tables below (with
+some values missing) to answer parts (a) to (d).
+
+                      Descriptive Statistics
+                          Mean        Std. Deviation              N
+Cholesterol level          189.250            28.263              8
+Fat Consumption             52.625            15.061              8
+
+
+                         Model Summaryb
+
+Model           R      R Square       Adjusted R          Std. Error of the
+                                       Square                Estimate
+
+1
+
+a. Predictors: (Constant), Fat_consumption
+b. Dependent Variable: Cholesterol_level
+
+
+                                             ANOVAa
+
+Model                   Sum of Squares           df         Mean Square          F          Sig.
+
+        Regression              5089.335
+
+1       Residual                  502.165
+
+        Total                   5591.500
+
+a. Dependent Variable: Cholesterol_level
+b. Predictors: (Constant), Fat_consumption
+
+
+                                                 Coefficientsa
+
+Model                      Unstandardized             t           Sig.        99.0% Confidence Interval for B
+                             Coefficients
+
+                            B       Std. Error                                Lower Bound      Upper Bound
+    (Constant)             95.036      12.507                    0.000270
+1
+    Fat_consumption         1.790        .230                    0.000234
+a. Dependent Variable: Cholesterol_level
+
+
+Note: The numbers highlighted in yellow were not given in the question paper.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                            4
+(a) (6 marks): Using a simple linear regression ANOVA F-test, at the1% significance level, test whether
+    there is a relationship between saturated fat consumption and cholesterol level in men. In other words,
+    test for the significance of the slope of the regression line. Perform ALL steps of the hypothesis test.
+    Give both the exact P-value from the computer output and the P-value obtained from the F-table.
+
+
+
+
+(b) (2 marks): Calculate the linear correlation coefficient for the relationship between saturated fat
+    consumption and cholesterol level in men. Then, state the exact P-value for the r-test based on the
+    computer output. You do NOT need to do all the steps of a hypothesis test.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                     5
+(c) (5 marks): Since it is fairly common knowledge that high saturated fat consumption increases
+    cholesterol level, perform a regression t-test, at the 1% significance level, to test the hypothesis that
+    there is a positive relationship between saturated fat consumption and cholesterol level in men.
+    Perform ALL steps of the hypothesis test. State both the exact P-value based on the computer output
+    and also the P-value obtained from the t-table.
+
+
+
+
+(d) (5 marks): Calculate a 95% confidence interval for the mean response of cholesterol level for men
+    whose average fat consumption is 60 g/day.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                      6
+Question 3 (Two parts; 8 marks in total): An experiment was conducted to test the ultimate strength (in
+MPa’s) of random samples of three types of metals (steel, alloy and titanium) produced by two methods
+(Method 1 and Method 2). The following is incomplete SPSS output. [Note: This is a balanced design
+where n = 42 and there are 7 replicates for each combination of the two factors.] Assume that all
+assumptions are met for the required analyses.
+
+
+                        Tests of Between-Subjects Effects
+Dependent Variable: Strength
+Source             Type III Sum      df      Mean Square             F           Sig.
+                    of Squares
+Corrected Model
+Intercept         31037405.357
+Method                    48.214
+Metal                  30389.286
+Method * Metal         10246.429
+Error                  53485.714
+Total
+Corrected Total        94169.643
+a. R Squared = .432 (Adjusted R Squared = .353)
+
+Note: The numbers highlighted in yellow were not given in the question paper.
+
+(a) (6 marks): Perform a hypothesis test, at the 1% significance level, to determine whether the overall
+    model is significant.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                    7
+(b) (2 marks): The table below shows the results of multiple comparisons for the difference in strength
+    between the three types of metals (Steel, Alloy and Titanium), both separately for Methods 1 and 2
+    and overall for the two methods combined. Firstly, construct a means comparison diagram
+    summarizing the results of multiple comparisons for the difference between the three types of metals,
+    regardless of the method used (that is, based on the means for the totals). Secondly, write a
+    conclusion in words about what the multiple comparisons show.
+
+                     Descriptive Statistics
+Dependent Variable: Strength
+Method     Metal           Mean      Std. Deviation       N
+           Alloy             820.00          40.415            7
+           Steel             864.29          36.904            7
+Method 1
+           Titanium          891.43          36.710            7
+           Total             858.57          47.041           21
+           Alloy             824.29          41.975            7
+           Steel             903.57          39.761            7
+Method 2
+           Titanium          854.29          35.051            7
+           Total             860.71          49.932           21
+           Alloy             822.14          39.648           14
+           Steel             883.93          42.116           14
+Total
+           Titanium          872.86          39.502           14
+           Total             859.64          47.925           42
+
+
+                   Multiple Comparisons (Combining the two methods)
+Dependent Variable: Strength
+ Tukey HSD
+(I) Metal (J) Metal         Mean          Std. Error     Sig.     95% Confidence Interval
+                        Difference (I-                          Lower Bound Upper Bound
+                              J)
+            Steel               -61.79*      14.569        .000       -97.40         -26.18
+Alloy
+            Titanium            -50.71*      14.569        .004       -86.32         -15.10
+            Alloy                61.79*      14.569        .000        26.18          97.40
+Steel
+            Titanium              11.07      14.569        .730       -24.54          46.68
+            Alloy                50.71*      14.569        .004        15.10          86.32
+Titanium
+            Steel                -11.07      14.569        .730       -46.68          24.54
+Based on observed means.
+ The error term is Mean Square (Error) = 1485.714.
+*. The mean difference is significant at the 0.05 level.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+
+                                                      8
+Question 4 (Five parts; 17 marks in total): A marine ecologist wanted to examine the relationship
+between water depth, light intensity, and diatom density (response variable). At 9 different depths in the
+ocean, he recorded depth (in meters), light intensity (as percentage of the surface intensity) and diatom
+density (in cells per milliliter of ocean water). The first table below shows the raw data recorded. Below that
+is incomplete SPSS output of the data analysis. Assume that all assumptions are met for the required
+analyses.
+
+     Water depth             Light intensity               Interaction            Diatom density
+         (m)                 (% of surface                                           (cells/ml)
+                               intensity)
+            1                      95                           95                      96
+            5                      84                          420                      85
+           10                      69                          690                      77
+           20                      53                         1060                      60
+           30                      44                         1320                      52
+           40                      37                         1480                      45
+           60                      22                         1320                      28
+           80                      14                         1120                      18
+          100                       5                          500                       7
+                             Model Summary
+
+Model            R         R Square         Adjusted R        Std. Error of the
+                                             Square               Estimate
+
+1
+
+a. Predictors: (Constant), Interaction, Depth, Light_intensity
+                                                   ANOVAa
+
+Model                       Sum of Squares            df          Mean Square           F          Sig.
+
+         Regression               7510.626
+
+1        Residual                         9.374
+
+         Total
+
+a. Dependent Variable: Diatoms
+b. Predictors: (Constant), Interaction, Depth, Light_intensity
+                                                   Coefficientsa
+
+Model                           Unstandardized Coefficients           Standardized           t            Sig.
+                                                                         Coefficients
+
+                                      B              Std. Error              Beta
+
+         (Constant)                   35.208                14.431
+
+         Depth                             -.306              .118
+1
+         Light_intensity                   .639               .152
+
+         Interaction                       -.002              .003
+
+a. Dependent Variable: Diatoms
+Note: The numbers highlighted in yellow were not given in the question paper.
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                                  9
+(a) (5 marks): At the 1% significance level, perform a hypothesis test to determine whether the overall
+    multiple regression model is significant or useful for making predictions about diatom density.
+
+
+
+
+(b) (4 marks): Calculate a 95% confidence interval for the slope of the interaction term (representing
+    interaction between depth and light intensity) and interpret the meaning of this confidence interval.
+    Also, based on this confidence interval, what conclusion can you make about the significance of the
+    slope of the interaction term? Explain your answer.
+
+
+
+
+(c) (2 marks): Find the standard error of the model (standard error of the estimate of the model)?
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+
+                                                    10
+(d) (2 marks): At a depth of 70 meters and a light intensity of 18%, suppose that the actual or observed
+    diatom density observed was 19.6 cells per milliliter. What was the residual or error of this
+    observation?
+
+
+
+
+(e) (4 marks): Based on the values of the predictor variables given in part (d) (depth = 70 m, light = 18%,
+    interaction term = 1260), what is the 95% prediction interval for all single observation responses of
+    diatom density at those values of the predictor variables? [Note: SE(Fit) = 0.793]
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                    11
+Question 5 (6 marks): A certain company wanted to analyze their total sales (response variable) as
+affected by advertising through magazines, television and radio. All variables are quantitative and the
+data were recorded in millions of dollars based on a random sample of 10 business transactions. At the
+5% significance level, perform the most appropriate test, showing all steps, to determine whether
+magazines have any effect on sales, after accounting for the effect of TV and radio advertising. Assume
+that all assumptions are met for the required analyses.
+
+Consider the following three models and the corresponding ANOVA tables below them:
+
+Model 1: {Sales | magazines} =  0 + 1magazines
+
+Model 2: {Sales | TV , radio} =  0 +  2TV + 3radio
+
+Model 3: {Sales | magazines, TV , radio} =  0 + 1magazines +  2TV +  3 radio
+
+ANOVA table for Model 1: Effect of magazines
+
+                                        ANOVAa
+Model                       Sum of        df       Mean Square         F         Sig.
+                           Squares
+        Regression            353.361
+1       Residual              958.275
+        Total                1311.636
+a. Dependent Variable: Sales
+b. Predictors: (Constant), Magazines
+
+ANOVA table for Model 2: Effect of Radio and TV
+
+                                        ANOVAa
+Model                       Sum of        df       Mean Square         F         Sig.
+                           Squares
+        Regression           1117.732
+1       Residual              193.904
+        Total                1311.636
+a. Dependent Variable: Sales
+b. Predictors: (Constant), Radio, TV
+
+ANOVA table for Model 3: Effect of Magazines, Radio and TV
+
+                                        ANOVAa
+Model                       Sum of        df       Mean Square         F         Sig.
+                           Squares
+        Regression           1194.529
+1       Residual              117.107
+        Total                1311.636
+a. Dependent Variable: Sales
+b. Predictors: (Constant), Radio, TV, Magazines
+
+Note: The numbers highlighted in yellow were not given in the question paper.
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                   12
+Solution for Question 5:
+
+
+
+
+Question 6: (Two parts; 3 marks in total): Consider the following model:
+
+{Sales | magazines, TV , radio} = 0 + 1magazines +  2TV + 3radio +  4 (magazines  TV )
+                       + 5 (magazines  radio) + 6 (TV  radio) + 7 (magazines  TV  radio)
+(a) (2 marks): What is the effect of magazines on sales? How would you redefine the model? No
+    calculations are necessary.
+
+
+
+
+(b) (1 mark): What would be the null hypotheses for testing for the effect of magazines?
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+
+                                                   13
+Question 7 (2 marks): Suppose the relationship between the annual rate of hip fractures (per 100,000
+people) and age follows the following model: ˆ (ln( fractures ) | age) = −2.09 + 0.0912 age .
+For an increase in age from 40 to 50 years old, what would be your interpretation regarding the rate of hip
+fractures on the original scale?
+
+
+
+
+Question 8 (2 marks): What is an indicator or dummy variable? What is its application in regression?
+
+
+
+
+Question 9 (6 marks): All parametric hypothesis tests have assumptions about normality. However, the
+specific requirements regarding normality differ from one test to the other. For each of the hypothesis
+tests mentioned below, explain what the specific requirement is regarding normality. In answering this
+question, do not make reference to the Central Limit Theorem, assuming that sample sizes are not large
+enough to apply that theorem.
+
+    1. Two-sample t-test (independent samples)
+    2. Paired-sample t-test
+    3. One-way ANOVA
+    4. Two-way ANOVA
+    5. Simple linear regression
+    6. Multiple linear regression
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                    14
+Use these last two pages ONLY if you were not able to fit your answers into the original
+space or if you wrote an incorrect answer and want to write a new answer here. In that
+case, you must clearly state in the original space for that question that you are
+completing your answer here. Also, specify the question number here.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                            15
+Use these last two pages ONLY if you were not able to fit your answers into the original
+space or if you wrote an incorrect answer and want to write a new answer here. In that
+case, you must clearly state in the original space for that question that you are
+completing your answer here. Also, specify the question number here.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+
+                                            16
+
