@@ -1,0 +1,164 @@
+                                             ASSIGNMENT 2
+
+                             ONE-WAY ANALYSIS OF VARIANCE
+The One-Way ANOVA procedure in SPSS produces a one-way analysis of variance for a quantitative
+dependent variable by a single factor (orindependent variable). Analysis of variance is used to test the
+hypothesis that several means are equal. In addition to determining that differences exist among the means, you
+may want to know which means differ. This analysis can be conducted by priori contrasts (set up before
+running the experiment) as well as post-hoc tests run after the experiment.
+
+In this assignment, you will analyze the results of an experiment to compare the quality of six different types of
+carpet fiber. You will use analysis of variance tools in SPSS to see whether some fiber types wear better than
+others. In cases when the experiment will establish that some carpet fibers wear better than others, you will
+estimate the differences.
+
+
+                             Comparison of Carpet Fiber Blends
+
+A textile engineer performs an experiment to investigate which of 6 different types of carpet fiber produce the
+best quality carpet. The six different types of fiber considered are
+
+Type 1: nylon fiber type A,
+Type 2: nylon fiber type B,
+Type 3: nylon-acrylic fiber blend,
+Type 4: polyester fiber blend type A,
+Type 5: polyester fiber blend type B,
+Type 6: polypropylene fiber.
+
+Various strips of carpets made with fibers of these six types are layed out and "walkers" are employed to walk
+up and down them wearing different kinds of footwear. After a suitable amount of time, the worn carpets are
+taken to be examined by a set of experts who score the carpets on the amount of wear observed and on the
+general quality of the carpets. The scores on each strip of carpet are averaged out to produce the SPSS data file.
+
+The data are available in the SPSS file located in the STAT 252 Laboratories section on Canvas. In order to
+download the data for the lab, click on the link Data for Lab 2 and follow the instructions. You do not need to
+copy the data into your lab report.
+
+The following is a description of the variables in the data file:
+
+Variable Name                Description of Variable
+
+Score                        Average score given by the experts on that strip (out of 10 with higher scores
+                             meaning the fibre is in better condition or less worn out, lower scores meaning the
+                             fibre is in worse condition or more worn out).
+Type                         Fiber type (an integer from 1 to 6).
+
+
+
+
+                                                          1
+Use the data set to answer the following questions:
+
+1.       Use the Explore procedure to obtain the descriptive statistics, the side-by-side boxplots, and the
+         normality plots of the scores for the six carpet types. In particular:
+
+         (a)      Obtain the descriptive statistics for each group. Summarize the sample means, sample
+                  standard deviations and sample sizes in a table in your report. Compare the means as well
+                  as the standard deviations of the six distributions. Does there appear to be a violation in
+                  the assumption of equal variability?
+
+         (b)      Obtain and paste the side-by-side boxplots into your report. Comment about the shape
+                  (symmetric, skewness) of each distribution. Do the plots indicate any differences in the
+                  centers and spreads among the six fiber types? Are there any outliers?
+
+         (c)      Obtain and paste the normality plots for the six fiber types into your report. Do any of the
+                  plots indicate any serious deviations from normality?
+
+2.       Is there any evidence that some fiber types wear differently than others? Answer the question by
+         running the one-way ANOVA test in SPSS. In particular:
+
+         (a)      Define the null and alternative hypotheses in terms of the population parameters of
+                  interest that correspond to the question being asked.
+
+         (b)      Paste the ANOVA output into your report. What are the sums of squared residuals from
+                  fitting the full and reduced model? What is the pooled estimate of the variance? What is
+                  the value of the F-statistic and the p-value of the test? Answer the question at a
+                  significance level of 0.05.
+
+         (c)      By hand, demonstrate how to calculate the value of the F-statistic given the sums of
+                  squared residuals and degrees of freedom from fitting the full and reduced model.
+
+3.       Which fibers tend to differ in their wear from the others? Answer the question by carrying out the
+         Tukey’s and Scheffe’s multiple-comparison procedures at the 5% familywise significance level.
+         Summarize significant differences using a means diagram. Compare the conclusions based on the
+         two procedures.
+
+4.       Before conducting the experiment, the researchers decided to compare three groups of fibers:
+         nylon-based fibers (types 1–3), polyester-based fibers (types 4–5), and polypropylene fiber.
+         Answer the following questions by setting up an appropriate contrast in SPSS, pasting the output
+         into your report and interpreting the result. For each of the parts below clearly define the linear
+         combination of means in question. State your individual conclusions at a significance level of
+         0.02.
+
+         (a)      Do nylon-based fibers tend to differ from polyester-based fibers in their wear, on
+                  average?
+
+         (b)      Do nylon-based fibers tend to differ from polypropylene fibers in their wear, on average?
+
+         (c)      Do polyester-based fibers tend to differ from polypropylene fibers in their wear, on
+                  average?
+
+5.       Calculate the 98% confidence intervals for the contrasts defined in question 4. Clearly state the
+         value of the contrast and its standard error from the output. Find the critical value using the t-table.
+         Then calculate the intervals by hand. Do the results agree with your test conclusions in question 4?
+
+
+
+
+                                                       2
+         LAB 2 ASSIGNMENT: MARKING SCHEMA
+Question 1
+
+(a)      Descriptive Statistics (sample means, sample standard deviation and sample sizes
+         summarized in a table for each group): 6 points
+         Comparison of means and standard deviations: 2 points
+         Comments on the assumption of equal variability: 2 points
+(b)      Side-by-side boxplots: 4 points
+         Comments about the differences in center, spread, and skewness: 3 points
+(c)      Normality plot for the 6 fibers: 6 points
+         Comments about normality: 2 points
+
+
+Question 2
+
+(a)      Null and alternative hypotheses: 3 points
+(b)      ANOVA output: 3 points
+         Sums of squares of residuals from fitting the full and reduced model: 4 points
+         Pooled estimate of the variance: 2 points
+         Value of the F-statistic and p-value: 2 points
+         Conclusion in plain language: 2 points
+(c)      Calculating the value of the F-statistic by hand: 2 points
+         Null Distribution of the test statistic: 2 points
+
+Question 3
+
+Tukey’s procedure: 7 points (output 2, comments and means diagram 5)
+Scheffe’s procedure: 7 points (output 2, comments and means diagram 5)
+Comparison of the Tukey’s and Scheffe’s procedures: 2 points
+
+Question 4
+
+Contrast output: 5 points
+
+(a)      Defining the linear combination: 3 points. Conclusion: 2 points
+(b)      Defining the linear combination: 3 points. Conclusion: 2 points
+(c)      Defining the linear combination: 3 points. Conclusion: 2 points
+
+
+Question 5
+
+(a)      Confidence interval and all its components: 5 points.
+         Comparison to the test result in Q4a: 2 points.
+(b)      Confidence interval and all its components: 5 points.
+         Comparison to the test result in Q4b: 2 points.
+(c)      Confidence interval and all its components: 5 points.
+         Comparison to the test result in Q4c: 2 points.
+
+
+TOTAL = 25 + 20 + 16 + 20 + 21 = 102
+
+
+
+
+                                            3
+
