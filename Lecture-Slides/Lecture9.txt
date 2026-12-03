@@ -1,0 +1,1040 @@
+Integrated Regression
+ Review & Problems
+
+
+
+                        1 / 42
+Learning Objectives
+By the end of these notes, students should be able to:
+
+    distinguish a response variable from explanatory variables;
+    write and interpret simple and multiple linear regression models;
+    distinguish population regression parameters from estimated regression
+    coefficients;
+    interpret intercepts and slopes correctly and in context;
+    interpret a regression coefficient using the phrase after accounting for
+    the other variables in a multiple regression model;
+    work with quantitative and categorical explanatory variables;
+    create and interpret indicator variables and identify the reference
+    category;
+    derive group-specific regression equations from indicator-variable
+    models;
+    interpret two-way and three-way interaction terms;
+    recognize when a main-effect coefficient cannot be interpreted as a
+    constant effect because interactions are present;
+    calculate effects and comparisons from models containing interactions;
+    test a single regression coefficient using a t-test;
+    construct confidence intervals for individual regression coefficients;
+    construct confidence intervals for linear combinations of regression
+    coefficients;                                                              2 / 42
+distinguish a confidence interval for a mean response from a prediction
+interval for an individual future response;
+calculate fitted values and prediction intervals;
+construct and interpret the regression ANOVA table;
+perform the overall regression F -test;
+compare nested regression models using an Extra-Sum-of-Squares F -test;
+test a subset of regression coefficients simultaneously;
+formulate reduced and full regression models from verbal research
+questions;
+interpret transformed regression models, including log-log regression;
+check the major assumptions of linear regression;
+read regression output and connect software output to hypotheses, test
+statistics, degrees of freedom, P -values, and conclusions;
+solve integrated regression problems.
+
+
+
+
+                                                                          3 / 42
+Complete Workflow: Single Regression Coefficient
+To test one regression coefficient:
+
+ 1. Identify the parameter βj .
+ 2. State
+
+                                      H0 : βj = 0.
+
+
+ 3. Choose the appropriate alternative:
+
+                     βj ≠ 0,          βj > 0,         or   βj < 0.
+
+
+ 4. Obtain bj and SE(bj ).
+ 5. Calculate
+
+                                                bj
+                                      t =             .
+                                            SE(bj )
+
+
+ 6. Determine
+
+                                      dfE = n − q.
+
+
+
+                                                                     4 / 42
+7 State
+
+                                   T ∼ tdf
+                                             E
+
+
+
+
+under H0 .
+
+8 Obtain the P -value.
+
+9 Compare the P -value with α.
+
+10 State the conclusion in context and include "after accounting for" the
+appropriate predictors.
+
+
+
+
+                                                                            5 / 42
+Complete Workflow: Extra-Sum-of-Squares Regression
+Test
+ 1. Translate the research question into coefficients.
+ 2. Write the full model.
+ 3. Write
+
+                          H0 : tested coefficients = 0.
+
+
+ 4. Write the reduced model implied by H0 .
+ 5. Verify that the models are nested.
+ 6. Obtain SSER and SSEF .
+ 7. Obtain dfR and dfF .
+ 8. Calculate
+
+                           SSextra = SSER − SSEF .
+
+
+ 9. Calculate
+
+                              dfextra = dfR − dfF .
+
+
+
+
+                                                          6 / 42
+10 Calculate
+
+                          (SSER − SSEF )/(dfR − dfF )
+                    F =                                 .
+                                    SSEF /dfF
+
+
+11 State
+
+                               F ∼ Fdf
+                                         R −dfF ,dfF
+
+
+
+
+under H0 .
+
+12 Obtain the P -value.
+
+13 Make the statistical decision.
+
+14 State the conclusion in plain English.
+
+
+
+
+                                                            7 / 42
+Common Mistakes
+Mistake 1: Ignoring "After Accounting For"
+
+If the question asks about X1 after accounting for X2 , X2 must remain in
+both the reduced and full models.
+
+Mistake 2: Interpreting a Main Effect as Constant When Interactions Are
+Present
+
+With an interaction, the effect of one variable may depend on another.
+
+Mistake 3: Forgetting the Reference Category
+
+With k categories and an intercept, use k − 1 indicator variables.
+
+Mistake 4: Using a t-Test for Several Coefficients Simultaneously
+
+Use an Extra-Sum-of-Squares F -test when testing multiple coefficients jointly.
+
+Mistake 5: Confusing a Mean-Response CI with a Prediction Interval
+
+A prediction interval is for an individual future response and is wider.          8 / 42
+Mistake 6: Using SE(fit) Alone for a Prediction Interval
+
+Use
+
+                                         2         2
+                              √SE(fit)       + s .
+
+
+
+
+Mistake 7: Forgetting the Full-Model MSE in a Partial F-Test
+
+The denominator is
+
+                                         SSEF
+                              M SEF =                  .
+                                             dfF
+
+
+
+Mistake 8: Confusing SSR and SSE
+
+SSR   is explained regression variation; SSE is residual variation.
+
+Mistake 9: Claiming Causation from a Significant Regression
+
+Regression significance alone establishes association, not causation.
+
+
+
+                                                                        9 / 42
+Mistake 10: Using a Small-Percentage Approximation for a Large Log-Log
+Change
+
+For a large change, use
+                                            β1
+                                   x2
+                               (        )        .
+                                   x1
+
+
+
+
+                                                                         10 / 42
+Problem 1: Additive Multiple Regression
+Suppose the fitted model is
+
+         ˆ = 120 − 0.80Y ear + 18Rating + 35F ord + 20H anks,
+         Y
+
+
+where Other is the reference actor category.
+
+Assume
+
+                                 dfE = 16.
+
+
+
+Questions
+
+ 1. Interpret the coefficient of Rating.
+ 2. What is the estimated Ford-Other difference?
+ 3. What is the estimated Hanks-Other difference?
+ 4. What is the estimated Ford-Hanks difference?
+ 5. If SE(bF ord ) = 12, construct the general form of a 95% confidence
+    interval for the Ford-Other population mean difference.
+
+
+
+                                                                          11 / 42
+Solution
+
+The Rating coefficient is 18.
+
+Holding Year and Actor fixed, a one-unit increase in Rating is associated with
+an estimated increase of 18 response units in the mean response.
+
+Ford versus Other is
+
+                                        35.
+
+
+Hanks versus Other is
+
+                                        20.
+
+
+Ford versus Hanks is
+
+                                 35 − 20 = 15.
+
+
+The Ford-Other confidence interval is
+
+                                35 ± t0.025,16 (12).
+
+
+
+
+                                                                                 12 / 42
+Problem 2: Interaction Interpretation
+Suppose
+
+             μ(Y ∣ X, Group) = β0 + β1 X + β2 G + β3 XG,
+
+
+where G = 1 for Group A and G = 0 for Group B.
+
+Questions
+
+ 1. Write the regression line for Group B.
+ 2. Write the regression line for Group A.
+ 3. Give the slope for each group.
+ 4. Give the Group A minus Group B difference at X = x.
+ 5. State hypotheses for testing whether the relationship between X and Y
+    depends on group.
+
+
+
+
+                                                                            13 / 42
+Solution
+
+For Group B,
+
+                          G = 0,
+
+
+so
+
+                     μB = β0 + β1 X.
+
+
+For Group A,
+
+                          G = 1,
+
+
+so
+
+               μA = (β0 + β2 ) + (β1 + β3 )X.
+
+
+
+
+                                                14 / 42
+The slopes are
+
+                                         β1
+
+
+for Group B and
+
+                                       β1 + β3
+
+
+for Group A.
+
+The group difference at X = x is
+
+                             μA − μB = β2 + β3 x.
+
+
+
+To test whether the slopes differ,
+
+                                     H 0 : β3 = 0
+
+
+versus
+
+                                     Ha : β3 ≠ 0.
+
+
+
+
+                                                    15 / 42
+Problem 3: Prediction Interval
+Suppose a fitted model gives
+
+                                  y
+                                  ^       = 150,
+                                      0
+
+
+
+                                SE(fit) = 4,
+
+
+                                M SE = 25,
+
+
+and
+
+                                 dfE = 20.
+
+
+Construct the general form of a 90% prediction interval.
+
+
+
+
+                                                           16 / 42
+Solution
+
+First,
+
+                                s = √25 = 5.
+
+
+The prediction standard error is
+
+                                        2         2
+                         SEpred = √4        + 5       = √41.
+
+
+
+Therefore,
+
+                              150 ± t0.05,20 √41.
+
+
+
+This is an interval for one future individual response at the specified predictor
+values.
+
+A confidence interval for the mean response would instead use
+
+                               150 ± t0.05,20 (4),
+
+
+which is narrower.
+
+
+
+                                                                                17 / 42
+Problem 4: Testing a Single Coefficient
+Suppose an additive regression model contains Year, Rating, Ford, and Hanks.
+
+The estimated Year coefficient is
+
+                                    b1 = −2.4
+
+
+with
+
+                               SE(b1 ) = 0.90.
+
+
+There are n = 21 observations and five estimated parameters including the
+intercept.
+
+Test whether mean response has a negative association with Year after
+accounting for the other predictors.
+
+
+
+
+                                                                               18 / 42
+Solution
+
+The hypotheses are
+
+                                 H 0 : β1 = 0
+
+
+versus
+
+                                 Ha : β1 < 0.
+
+
+The test statistic is
+
+                                 −2.4
+                           t =          ≈ −2.667.
+                                 0.90
+
+
+The residual degrees of freedom are
+
+                           dfE = 21 − 5 = 16.
+
+
+Under H0 ,
+
+                                   T ∼ t16 .
+
+
+
+
+                                                    19 / 42
+The one-sided P -value is
+
+                             P (T16 ≤ −2.667).
+
+
+A sufficiently small P -value provides evidence that mean response decreases
+with Year after accounting for Rating and Actor.
+
+
+
+
+                                                                               20 / 42
+Problem 5: Partial F-Test
+Suppose the full model is
+
+          μF = β0 + β1 Y ear + β2 Rating + β3 F ord + β4 H anks,
+
+
+and the research question asks whether Year and Rating contribute after
+accounting for Actor.
+
+Suppose
+
+                               SSER = 520,
+
+
+                               SSEF = 360,
+
+
+                                 dfR = 18,
+
+
+and
+
+                                 dfF = 16.
+
+
+
+
+                                                                          21 / 42
+Solution
+
+The hypotheses are
+
+                                H 0 : β1 = β2 = 0
+
+
+versus
+
+                       Ha : at least one of β1 , β2 ≠ 0.
+
+
+The reduced model is
+
+                       μR = β0 + β3 F ord + β4 H anks.
+
+
+The extra sum of squares is
+
+                         SSextra = 520 − 360 = 160.
+
+
+The extra degrees of freedom are
+
+                                  18 − 16 = 2.
+
+
+Thus,
+
+                                           160
+                              M Sextra =         = 80.
+                                           2
+
+                                                           22 / 42
+The full-model MSE is
+
+                                          360
+                            M SEF =             = 22.5.
+                                          16
+
+
+Therefore,
+
+                                     80
+                             F =             ≈ 3.556.
+                                    22.5
+
+
+Under H0 ,
+
+                                   F ∼ F2,16 .
+
+
+
+The P -value is the upper-tail probability
+
+                               P (F2,16 ≥ 3.556).
+
+
+
+
+                                                          23 / 42
+Problem 6: Three-Way Interaction
+Consider
+
+   μ = β0 + β1 Y ear + β2 Rating + β3 F ord + β4 H anks
+
+           + β5 Y ear × Rating + β6 Y ear × F ord + β7 Y ear × H anks
+
+           + β8 Rating × F ord + β9 Rating × H anks
+
+           + β10 Y ear × Rating × F ord + β11 Y ear × Rating × H anks.
+
+
+
+Questions
+
+ 1. What is the effect of Rating for Other films at Year = y?
+ 2. What is the effect of Rating for Ford films at Year = y?
+ 3. What is the Ford-Other difference at Year = y and Rating = r?
+ 4. State a joint null hypothesis for testing whether the Year relationship
+    depends on Actor after accounting for Rating.
+
+
+
+
+                                                                              24 / 42
+Solution
+
+For Other,
+
+                             Rating effect = β2 + β5 y.
+
+
+
+For Ford,
+
+                    Rating effect = β2 + β5 y + β8 + β10 y.
+
+
+
+Ford minus Other is
+
+                             β3 + β6 y + β8 r + β10 yr.
+
+
+
+A joint null hypothesis is
+
+                        H0 : β6 = β7 = β10 = β11 = 0.
+
+
+
+The alternative is that at least one of these coefficients is nonzero.
+
+
+
+
+                                                                         25 / 42
+Problem 7: Log-Log Regression
+Suppose
+
+                    μ̂                    = 2.5 + 0.60 log(X).
+                         log(Y )∣log(X)
+
+
+
+
+Estimate the multiplicative change in the geometric mean response when X
+increases from 20 to 80.
+
+
+
+
+                                                                           26 / 42
+Solution
+
+The predictor changes by a factor of
+
+                                    80
+                                            = 4.
+                                    20
+
+
+Therefore, the response is multiplied by
+
+                                           0.60
+                                       4          .
+
+
+The corresponding percentage change is
+
+                                       0.60
+                               100(4          − 1)%.
+
+
+
+This is an exact multiplicative interpretation.
+
+
+
+
+                                                       27 / 42
+Practice Questions
+Question 1
+
+Explain the difference between the interpretations of β1 in simple regression
+and multiple regression.
+
+Question 2
+
+A categorical predictor has five levels. How many indicator variables are
+needed when the model contains an intercept?
+
+Question 3
+
+In a model with three actor categories, Other is the reference category. The
+coefficients for Ford and Hanks are 30 and 18. Find Ford minus Hanks.
+
+
+
+
+                                                                                28 / 42
+Question 4
+
+Consider
+
+                        μ = β0 + β1 X + β2 G + β3 XG.
+
+
+Find the effect of X when G = 0 and when G = 1.
+
+Question 5
+
+Explain why β2 by itself is not generally the overall effect of G in the
+preceding interaction model.
+
+Question 6
+
+A regression model has n = 50 observations and q = 7 estimated parameters
+including the intercept. What are the residual degrees of freedom?
+
+Question 7
+
+State the test statistic and reference distribution for testing
+
+                                   H0 : β4 = 0.
+
+
+
+                                                                            29 / 42
+Question 8
+
+Explain when a partial F -test should be used instead of a single-coefficient t-
+test.
+
+Question 9
+
+Write full and reduced models to test whether X1 and X2 contribute after
+accounting for X3 and X4 .
+
+Question 10
+
+Why is SSEF ≤ SSER for nested regression models?
+
+Question 11
+
+Explain the difference between SE(fit) and
+
+                                          2      2
+                               √SE(fit)       + s .
+
+
+
+
+                                                                                   30 / 42
+Question 12
+
+Why is a prediction interval wider than a confidence interval for the mean
+response?
+
+Question 13
+
+In a log-log regression with slope 0.7, what is the exact multiplicative
+response change when X doubles?
+
+Question 14
+
+Why should a statistically significant regression coefficient not automatically
+be interpreted causally?
+
+Question 15
+
+What residual-plot patterns might indicate nonlinearity or nonconstant
+variance?
+
+
+
+
+                                                                                  31 / 42
+Formula Summary
+Multiple Regression Model
+
+                      μ = β0 + β1 X 1 + ⋯ + βp X p .
+
+
+
+Single-Coefficient Test
+
+                                     bj − βj,0
+                               t =               .
+                                     SE(bj )
+
+
+
+Confidence Interval for a Coefficient
+
+                            bj ± tα/2,df SE(bj ).
+                                        E
+
+
+
+
+Residual Degrees of Freedom
+
+                               dfE = n − q,
+
+
+where q is the number of estimated parameters including the intercept.
+
+                                                                         32 / 42
+Regression Decomposition
+
+                            SST = SSR + SSE.
+
+
+
+Mean Square Error
+
+                                       SSE
+                              M SE =         .
+                                       dfE
+
+
+
+Residual Standard Deviation
+
+                               s = √M SE.
+
+
+
+Overall Regression F-Test
+
+                                   SSR/p
+                        F =                      .
+                               SSE/(n − p − 1)
+
+
+
+Extra-Sum-of-Squares F-Test
+
+                       (SSER − SSEF )/(dfR − dfF )
+                 F =                                 .
+                                 SSEF /dfF
+
+                                                         33 / 42
+Mean-Response Confidence Interval
+
+                          y
+                          ^       ± tα/2,df SE(fit).
+                              0                E
+
+
+
+
+Individual Prediction Interval
+
+                                                            2      2
+                      ^ ± tα/2,df √SE(fit)
+                      y                                         + s .
+                        0             E
+
+
+
+
+Log-Log Exact Multiplicative Change
+
+                                                   β1
+                                          x2
+                                    (          )        .
+                                          x1
+
+
+
+
+                                                                        34 / 42
+Final Decision Framework
+When faced with a regression question, first identify what is being asked.
+
+One coefficient?
+
+Use a regression t-test or coefficient confidence interval.
+
+Several coefficients simultaneously?
+
+Use an Extra-Sum-of-Squares F -test.
+
+Any regression effects at all?
+
+Use the overall regression ANOVA F -test.
+
+Comparison between categories?
+
+Translate indicator coding carefully and form the appropriate coefficient or
+linear combination.
+
+
+
+
+                                                                               35 / 42
+Interactions present?
+
+Do not interpret main-effect coefficients in isolation. Derive the requested
+conditional effect.
+
+Mean response at specified predictors?
+
+Use a confidence interval for the mean response.
+
+One future observation?
+
+Use a prediction interval.
+
+Log-transformed model?
+
+Determine whether the fitted comparison is additive on the log scale and
+multiplicative on the original scale.
+
+
+
+
+                                                                               36 / 42
+Final Summary
+Multiple regression models the conditional population mean using several
+explanatory variables:
+
+                         μ = β0 + β1 X 1 + ⋯ + βp X p .
+
+
+A coefficient is interpreted conditionally, holding the other predictors fixed.
+
+Categorical variables are represented using indicator variables, with one
+category serving as the reference category.
+
+Interactions mean that the effect of one predictor depends on another
+predictor. With interactions present, effects should be derived from the
+complete model rather than read from a single main-effect coefficient.
+
+A single coefficient is tested using
+
+                                        bj − βj,0
+                                  t =               ,
+                                        SE(bj )
+
+
+whereas several coefficients are tested simultaneously using an Extra-Sum-of-
+Squares F -test.
+                                                                                  37 / 42
+A confidence interval for a mean response and a prediction interval for an
+individual response answer different questions, with the prediction interval
+incorporating both uncertainty in the fitted mean and individual residual
+variation.
+
+Finally, regression questions are often tests of translation:
+
+            research question → model → parameters
+
+            → statistical procedure → contextual conclusion.
+
+
+
+Mastering that translation is the key to solving both routine and challenging
+regression problems.
+
+
+
+
+                                                                                38 / 42
+Mean Response versus Individual Prediction
+
+Mean-response confidence interval:
+
+                            ^ ± tα/2,df SE(Fit).
+                            y 0         E
+
+
+
+
+Individual prediction interval:
+
+                                                2      2
+                       ^ ± tα/2,df √SE(Fit)
+                       y                            + s .
+                         0         E
+
+
+
+
+The prediction interval is wider because it includes individual residual
+variation.
+
+
+
+
+                                                                           39 / 42
+Interaction Construction
+
+For quantitative predictors,
+
+                               I nteraction = X1 X2 .
+
+
+
+For indicator variables, use the same multiplication of their 0/1 values.
+
+
+
+
+                                                                            40 / 42
+Normality Requirements
+
+The quantity assumed approximately Normal depends on the procedure:
+
+    paired t: paired differences;
+    ANOVA: errors within groups or cells;
+    regression: conditional errors given predictors.
+
+Predictors themselves need not be Normal.
+
+
+
+
+                                                                      41 / 42
+Hierarchical Interaction Testing
+
+When a predictor appears in interactions, determine the full effect from all
+relevant terms.
+
+For
+
+                       μ = β0 + β1 X + β2 Z + β3 XZ,
+
+
+the effect of X is
+
+                                  β1 + β3 Z.
+
+
+Testing whether the effect depends on Z uses
+
+                                 H0 : β3 = 0,
+
+
+whereas testing whether X has any effect uses
+
+                              H0 : β1 = β3 = 0.
+
+
+This distinction is essential for solving more challenging regression questions
+involving interactions.
+
+
+
+                                                                                  42 / 42
+
