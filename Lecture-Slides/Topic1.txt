@@ -1,0 +1,2740 @@
+Foundations of Statistics
+and Statistical Reasoning
+
+
+
+                            1 / 142
+Learning Objectives
+By the end of this topic, students should be able to:
+
+    explain the purpose of statistics and distinguish descriptive from
+    inferential statistics;
+    distinguish populations, samples, parameters, and statistics;
+    identify the major components of a statistical research design;
+    classify variables by measurement scale and role in a study;
+    distinguish common random sampling methods;
+    distinguish observational studies from experiments;
+    explain the different roles of random selection and random assignment;
+    identify common statistical research designs;
+    describe quantitative distributions using graphical and numerical
+    summaries;
+    calculate and interpret z-scores;
+    explain sampling distributions and the Central Limit Theorem;
+    explain confidence intervals and hypothesis testing;
+    formulate null and alternative hypotheses;
+    explain test statistics, critical values, rejection regions, significance levels,
+    and P -values;
+    explain Type I errors, Type II errors, and statistical power; and
+    select an appropriate broad statistical procedure from the research
+    question and design.
+                                                                                        2 / 142
+Populations, Samples, Parameters, and
+              Statistics
+
+
+
+
+                                        3 / 142
+Definition and Purpose of Statistics
+Statistics is the science of learning from data.
+
+Statistical methods help researchers design studies, collect data, summarize
+observations, quantify uncertainty, estimate unknown population
+characteristics, test scientific claims, and make evidence-based decisions.
+
+
+
+
+                                                                               4 / 142
+Population
+The population, target population, or population of interest is the complete
+collection of units about which the researcher wants to draw conclusions.
+
+Examples include:
+
+    all undergraduate students at a university;
+    all trees of a species in a forest;
+    all patients satisfying specified eligibility criteria;
+    all items produced by a manufacturing process.
+
+The target population should be stated precisely.
+
+
+Population Size
+The size of a finite population is denoted by
+
+                                         N.
+
+
+For example, if a population contains 8,500 students,
+
+                                    N = 8500.
+
+                                                                               5 / 142
+Census
+A census attempts to collect information from every member of a population.
+
+A census can be expensive, slow, or impractical. A carefully selected sample
+may provide adequate information at much lower cost.
+
+
+Sample and Sample Size
+A sample is a subset of the population that is actually observed.
+
+The number of observations in the sample is denoted by
+                                      n.
+
+
+Do not confuse
+
+                            N = population size
+
+
+with
+
+                              n = sample size.
+
+
+
+
+                                                                               6 / 142
+Parameters versus Statistics
+A parameter is a numerical characteristic of a population.
+
+A statistic is a numerical characteristic calculated from a sample.
+
+            Population parameter                Sample statistic
+       Population mean μ                 Sample mean ȳ
+       Population standard deviation σ Sample standard deviation s
+
+       Population regression slope β1                               ^
+                                         Estimated regression slope β 1
+
+
+
+
+Parameters are usually unknown. Statistics are observed from the sample and
+are often used to estimate parameters.
+
+
+
+
+                                                                              7 / 142
+Population Mean
+For a finite population,
+
+                                           N
+                                      1
+                              μ =         ∑ Yi .
+                                      N
+                                          i=1
+
+
+
+
+The population standard deviation σ measures population variability.
+
+
+Sample Mean
+The sample mean is
+                                           n
+                                      1
+                               ȳ =       ∑ yi .
+                                      n
+                                          i=1
+
+
+
+
+                                                                       8 / 142
+Learning from Data
+
+
+
+
+                     9 / 142
+Learning from Data
+Learning from data has two major components:
+
+ 1. Descriptive statistics: describing and summarizing the data that were
+    observed.
+
+ 2. Inferential statistics: using the observed data to draw conclusions about
+    a larger population or process.
+
+
+
+
+                                                                            10 / 142
+Inferential Statistics
+Inferential statistics uses sample information to draw conclusions about a
+population.
+
+The inferential process can be represented as
+
+
+
+
+                                                                             11 / 142
+Research Design
+
+
+
+
+                  12 / 142
+Research Design
+Research design is the plan for obtaining data that can answer a research
+question.
+
+A design should specify:
+
+    who or what will be studied;
+    what will be measured;
+    where observations will be made;
+    when observations will be collected;
+    why the study is being conducted;
+    how units will be selected;
+    how variables will be measured; and
+    whether treatments will be assigned.
+
+Good analysis begins with good design.
+
+
+
+
+                                                                            13 / 142
+Research Design
+Why Design Matters
+
+Before selecting a statistical procedure, ask:
+
+    What population is being studied?
+    What are the study units?
+    How were units selected?
+    What variables were measured?
+    Was a treatment imposed?
+    Was treatment assignment randomized?
+    Are observations independent?
+    Where and when were observations obtained?
+
+The design determines what conclusions are justified.
+
+
+
+
+                                                        14 / 142
+Who, What, Where, When, Why, and How
+A useful framework is:
+
+Who? Who or what are the study units?
+
+What? What variables are measured?
+
+Where? Where does the study take place?
+
+When? When are observations collected?
+
+Why? What is the research objective?
+
+How? How are units selected, treatments assigned, and measurements
+obtained?
+
+
+
+
+                                                                     15 / 142
+Study Units
+Study units are the entities involved in the study. Examples include people,
+animals, plants, plots, schools, hospitals, lakes, communities, or manufactured
+objects.
+
+Units of Analysis or Cases
+
+The unit of analysis is the unit treated as a case in the statistical analysis.
+
+If 20 schools are studied and one average score is analyzed per school, the
+school may be the unit of analysis rather than the individual student.
+
+Experimental Units
+
+An experimental unit is the smallest unit to which a treatment is
+independently assigned.
+
+If fertilizer treatments are assigned to entire plots and several plants are
+measured within each plot, the plot is the experimental unit.
+
+
+
+
+                                                                                  16 / 142
+Units of Observation
+A unit of observation is the unit on which a measurement is taken.
+
+The unit of observation and experimental unit may be the same, but they
+need not be.
+
+
+
+
+                                                                          17 / 142
+Spatial Aspects
+Spatial aspects include:
+
+    geographic region;
+    study site;
+    sampling location;
+    distance among sampling units; and
+    regional or environmental differences.
+
+Nearby observations may be more similar than distant observations, which
+can affect independence.
+
+
+Temporal Aspects
+Time may enter a design through:
+
+    repeated measurements;
+    before-and-after observations;
+    seasonal sampling;
+    longitudinal follow-up; or
+    trends across years.
+
+                                                                           18 / 142
+Data-Collection Techniques
+Data may be obtained using:
+
+    questionnaires;
+    interviews;
+    laboratory measurements;
+    field observations;
+    sensors;
+    administrative records; or
+    direct physical measurements.
+
+Measurement quality directly affects statistical quality.
+
+
+
+
+                                                            19 / 142
+Variables and Data Types
+
+
+
+
+                           20 / 142
+Data, Datum, Variable, and Distribution
+
+A datum is one observed value.
+
+Data are a collection of observed values.
+
+A variable is a characteristic that varies among units.
+
+The distribution of a variable describes the values the variable takes and
+how frequently those values occur.
+
+
+
+
+                                                                             21 / 142
+Categorical Variables
+A categorical or qualitative variable places observations into categories.
+
+Examples include species, blood type, province, and treatment group.
+
+Nominal Scale
+
+Nominal categories have no natural order. Examples:
+
+    eye colour;
+    blood type;
+    country.
+
+Ordinal Scale
+
+Ordinal categories have a meaningful ordering. Examples:
+
+    low, medium, high;
+    mild, moderate, severe;
+    strongly disagree through strongly agree.
+
+The distances between categories are not necessarily equal.
+
+                                                                             22 / 142
+Quantitative Variables
+A quantitative variable records numerical amounts for which arithmetic
+operations are meaningful.
+
+Discrete Quantitative Variables
+
+Discrete variables typically take countable values. Examples:
+
+    number of children;
+    number of defects;
+    number of hospital visits.
+
+Continuous Quantitative Variables
+
+Continuous variables can, in principle, take any value within an interval.
+Examples:
+
+    height;
+    weight;
+    time;
+    temperature.
+
+
+                                                                             23 / 142
+Indicator or Dummy Variables
+A categorical variable can be represented by an indicator:
+
+                          1,   if the condition is present,
+                  X = {
+                          0,   otherwise.
+
+
+
+For example,
+
+                                  1,     treatment,
+                          X = {
+                                  0,     control.
+
+
+
+The values 0 and 1 are category codes.
+
+
+
+
+                                                              24 / 142
+Derived Variables
+A derived variable is calculated from other variables.
+
+Examples include
+
+                                    weight in kg
+                          BMI =
+                                                   2
+                                   (height in m)
+
+
+and
+
+        Change = Post-treatment value − Pre-treatment value.
+
+
+
+
+                                                               25 / 142
+Indices
+An index combines several measurements into one summary variable.
+
+Examples include socioeconomic, diversity, or composite health indices.
+
+
+
+
+                                                                          26 / 142
+Roles of Variables
+Explanatory, Predictor, or Independent Variable
+
+An explanatory variable is used to explain or predict variation in a response.
+
+Response or Dependent Variable
+
+The response variable is the outcome being explained or predicted.
+
+For example,
+
+                           X = fertilizer amount
+
+
+and
+
+                             Y = plant growth.
+
+
+
+
+                                                                                 27 / 142
+Extraneous Variable
+
+An extraneous variable is another variable that may influence the response.
+
+Confounding Variable
+
+A confounding variable is associated with both the explanatory variable and
+response in a way that makes their effects difficult to separate.
+
+Hidden or Lurking Variable
+
+A lurking variable is an unmeasured or unrecognized variable that may help
+explain an observed relationship.
+
+Factor and Factor Levels
+
+In an experiment, a factor is an explanatory variable being investigated.
+
+Its categories or values are called levels.
+
+For example:
+
+    Factor: fertilizer type.
+    Levels: A, B, C.
+
+                                                                            28 / 142
+Sampling and Randomness
+
+
+
+
+                          29 / 142
+Sampling Strategy and Randomness
+The sampling strategy describes how units are selected from the population.
+
+Randomness may enter through:
+
+    random selection, and/or
+    random assignment.
+
+These serve different purposes.
+
+
+
+
+                                                                              30 / 142
+Sampling and Randomness
+Random Sampling
+
+A random sample uses a random mechanism to select units.
+
+Random sampling helps protect against systematic selection bias.
+
+Representative Samples
+
+A representative sample reflects important characteristics of the target
+population.
+
+Random sampling helps produce representative samples, although no single
+random sample is guaranteed to perfectly resemble the population.
+
+
+
+
+                                                                           31 / 142
+Sampling Bias
+Sampling bias occurs when the sampling procedure systematically favours
+some members of the population.
+
+Possible sources include:
+
+    undercoverage;
+    convenience sampling;
+    voluntary response;
+    nonresponse.
+
+A very large biased sample can still give misleading results.
+
+
+
+
+                                                                          32 / 142
+Independence
+Observations are independent when information about one observation does
+not systematically determine another.
+
+Dependence may arise from:
+
+   repeated observations on the same unit;
+   family relationships;
+   spatial clustering;
+   temporal clustering.
+
+
+
+
+                                                                       33 / 142
+Simple Random Sampling
+A simple random sample (SRS) of size n is selected so that every possible
+sample of size n has the same chance of selection.
+
+
+Systematic Random Sampling
+A systematic sample uses a random start and then selects every kth unit.
+
+This can be efficient, but periodic structure in the population ordering can
+cause problems.
+
+
+Stratified Random Sampling
+In stratified sampling:
+
+ 1. divide the population into meaningful subgroups called strata;
+ 2. randomly sample from each stratum.
+
+Stratification ensures representation of important subgroups and can
+improve precision.
+                                                                               34 / 142
+Cluster Random Sampling
+In cluster sampling:
+
+ 1. divide the population into natural groups called clusters;
+ 2. randomly select some clusters;
+ 3. observe all or some units within the selected clusters.
+
+Examples include classrooms, schools, hospitals, and neighbourhoods.
+
+
+Stratified versus Cluster Sampling
+In stratified sampling, observations are selected from each stratum.
+
+In cluster sampling, only a subset of clusters is selected.
+
+
+
+
+                                                                       35 / 142
+Observational Studies, Experiments, and
+           Research Designs
+
+
+
+
+                                          36 / 142
+Observational Studies versus Experiments
+Observational Studies
+
+In an observational study, researchers measure variables without deliberately
+assigning the explanatory variable.
+
+Examples include surveys, cohort studies, and ecological observations.
+
+Observational studies can identify associations, but uncontrolled confounding
+limits causal conclusions.
+
+Random selection can support generalization to a target population, but it
+does not establish causation.
+
+Experiments
+
+In an experiment, researchers deliberately impose treatments or manipulate
+explanatory variables.
+
+
+
+
+                                                                             37 / 142
+Treatment Groups
+A treatment group receives a particular intervention.
+
+
+Control Group
+A control group provides a baseline for comparison.
+
+
+Placebo
+A placebo resembles the treatment but lacks its active component.
+
+
+Random Assignment
+Random assignment allocates experimental units to treatments using a
+random mechanism.
+
+Its purpose is to make treatment groups comparable with respect to known
+and unknown extraneous variables.
+
+Random assignment supports causal inference.                               38 / 142
+Random Selection versus Random Assignment
+
+      Random             Random
+                                           Main inference supported
+      selection         assignment
+Yes               Yes                Population + causal inference
+Yes               No                 Population inference only
+                                     Causal inference; population
+No                Yes
+                                     generalization limited
+No                No                 Neither strongly supported
+
+A useful summary is
+
+                   Random selection ⇒ Generalization
+
+
+and
+
+                    Random assignment ⇒ Causation .
+
+
+
+
+                                                                      39 / 142
+Association versus Causation
+An association means that values of two variables vary together.
+
+Association alone does not prove causation.
+
+Possible explanations include:
+
+ 1. X causes Y ;
+ 2. Y causes X;
+ 3. a third variable influences both;
+ 4. bias produces the apparent relationship;
+ 5. random variation produces the pattern.
+
+
+
+
+                                                                   40 / 142
+Replication
+Replication means applying treatments independently to multiple
+experimental units.
+
+Replication:
+
+    provides information about variability;
+    permits estimation of experimental error;
+    improves precision; and
+    generally increases statistical power.
+
+Repeated measurements on one experimental unit are not automatically
+independent replicates.
+
+
+
+
+                                                                       41 / 142
+Replication, Sample Size, and Power
+All else equal,
+
+More independent replication ⇒ n ↑⇒ SE ↓⇒ Precision ↑⇒ Power ↑.
+
+
+
+
+                                                              42 / 142
+Statistical Research Designs Introduced
+Completely Randomized Single-Factor Design
+
+There is one factor with two or more levels, and experimental units are
+randomly assigned to treatments.
+
+For two levels, an independent-samples comparison may be appropriate. For
+more than two levels, one-way ANOVA is commonly used.
+
+Independent-Sample Design
+
+Two samples are independent when observations in one group are not
+naturally paired with observations in the other.
+
+Paired Design
+
+A paired design contains naturally linked observations. Examples include:
+
+    before-and-after measurements;
+    matched patients;
+    twins;
+    matched locations.
+
+The analysis focuses on within-pair differences.                            43 / 142
+Randomized Block Design
+
+Experimental units are divided into relatively homogeneous blocks.
+Treatments are randomized within blocks.
+
+Blocking is used to control variation associated with a known nuisance
+variable.
+
+Completely Randomized Two-Factor Design
+
+Two factors are studied simultaneously.
+
+This permits investigation of:
+
+    the effect of factor A;
+    the effect of factor B; and
+    possible interaction between the factors.
+
+
+
+
+                                                                         44 / 142
+Simple Linear Regression
+Simple linear regression studies the relationship between one quantitative
+response and one predictor.
+
+A common model is
+
+                             Y = β0 + β1 X + ε.
+
+
+
+
+Multiple Linear Regression
+Multiple regression uses several predictors:
+
+                Y = β0 + β1 X1 + β2 X2 + ⋯ + βp Xp + ε.
+
+
+
+
+                                                                             45 / 142
+Describing Data
+
+
+
+
+                  46 / 142
+Descriptive Statistics
+Descriptive statistics consists of methods for organizing, summarizing, and
+displaying observed data.
+
+Examples include:
+
+    frequency tables;
+    histograms;
+    dotplots;
+    boxplots;
+    means;
+    medians;
+    modes;
+    variances;
+    standard deviations;
+    quartiles; and
+    interquartile ranges.
+
+Descriptive statistics answers questions such as:
+
+    What is the shape of the distribution?
+    Where is its center?
+    How much variability is present?
+    Are there unusual observations?                                           47 / 142
+Descriptive Statistics
+Describing a Distribution
+
+For a quantitative variable, consider:
+
+    shape;
+    center;
+    spread;
+    unusual observations.
+
+
+
+
+                                         48 / 142
+Shape
+Symmetry
+
+A symmetric distribution has approximately mirror-image left and right sides.
+
+Right Skewness
+
+A right-skewed distribution has a longer right tail. The mean is often greater
+than the median.
+
+Left Skewness
+
+A left-skewed distribution has a longer left tail. The mean is often less than the
+median.
+
+Modality
+
+A distribution can be:
+
+    unimodal;
+    bimodal;
+    multimodal.
+                                                                                 49 / 142
+Measures of Center
+Mean
+
+                                          n
+                                      ∑         yi
+                                          i=1
+                               ȳ =                  .
+                                          n
+
+
+The mean uses every observation and is sensitive to extreme values.
+
+Median
+
+The median is the middle value after ordering the observations.
+
+The median is resistant to extreme values.
+
+Mode
+
+The mode is the most frequently occurring value or category.
+
+
+
+
+                                                                      50 / 142
+Resistant versus Non-resistant Measures
+The median and IQR are resistant.
+
+The mean and standard deviation are not resistant.
+
+For
+
+                               2, 3, 4, 5, 6,
+
+
+the mean and median are both 4.
+
+If 6 is replaced by 60,
+
+                              2, 3, 4, 5, 60,
+
+
+the median remains 4, while
+
+                                     74
+                              ȳ =        = 14.8.
+                                     5
+
+
+
+
+                                                     51 / 142
+Variance and Standard Deviation
+Sample variance:
+                                                       2
+                                         ∑(yi − ȳ )
+                                 2
+                             s       =                     .
+                                            n − 1
+
+
+Sample standard deviation:
+
+                                               2
+                                     s = √s .
+
+
+The standard deviation is in the same units as the original observations.
+
+
+
+
+                                                                            52 / 142
+Quartiles and IQR
+The quartiles are:
+
+    Q1 : first quartile;
+    Q2 : median;
+
+    Q3 : third quartile.
+
+
+The interquartile range is
+
+                             I QR = Q3 − Q1 .
+
+
+
+
+                                                53 / 142
+Five-Number Summary
+The five-number summary is
+
+                 Minimum, Q1 , Q2 , Q3 , Maximum .
+
+
+
+
+                                                     54 / 142
+Outliers
+A common rule identifies possible outliers using
+
+                               Q1 − 1.5(I QR)
+
+
+and
+
+                               Q3 + 1.5(I QR).
+
+
+Observations outside these fences are potential outliers.
+
+Outliers should be investigated rather than automatically removed.
+
+
+
+
+                                                                     55 / 142
+Graphical Methods
+Histogram
+
+Useful for shape, skewness, modality, spread, and possible outliers.
+
+Dotplot
+
+Displays individual observations and is useful for small or moderate samples.
+
+Stemplot
+
+Preserves individual values while showing distributional shape.
+
+Boxplot
+
+Displays the median, quartiles, IQR, spread, and possible outliers.
+
+
+
+
+                                                                            56 / 142
+Normal Probability Plot
+
+A Normal probability plot or Q-Q plot assesses approximate Normality. Points
+near a straight line support approximate Normality.
+
+Scatter Diagram
+
+A scatterplot displays paired observations (xi , yi ) and helps assess direction,
+form, strength, and outliers in a relationship.
+
+
+
+
+                                                                                    57 / 142
+Categorical Displays
+Common categorical summaries include:
+
+   frequencies;
+   pie charts;
+   simple bar graphs;
+   multiple bar graphs;
+   stacked bar graphs.
+
+
+
+
+                                        58 / 142
+The Normal Distribution
+
+
+
+
+                          59 / 142
+Normal Distribution
+Shape
+
+A Normal distribution is:
+
+    bell-shaped;
+    symmetric;
+    unimodal.
+
+For a perfectly Normal distribution,
+
+                            mean = median = mode.
+
+
+Parameters and Notation
+
+A Normal distribution is determined by its mean μ and standard deviation σ.
+
+Using the notation in the course material,
+
+                                Y ∼ N (μ, σ).
+
+
+The mean controls location; the standard deviation controls spread.
+
+Standardization                                                               60 / 142
+Example
+If
+
+                     μ = 70,      σ = 8,      Y = 86,
+
+
+then
+
+                                  86 − 70
+                            Z =             = 2.
+                                     8
+
+
+Thus 86 is two standard deviations above the mean.
+
+
+
+
+                                                        61 / 142
+Standard Normal Distribution
+The standard Normal distribution has
+
+                                 μZ = 0
+
+
+and
+
+                                 σZ = 1.
+
+
+Thus
+
+                              Z ∼ N (0, 1).
+
+
+
+
+                                              62 / 142
+Empirical Rule
+For an approximately Normal distribution,
+
+                      P (μ − σ < Y < μ + σ) ≈ 0.6826,
+
+
+                     P (μ − 2σ < Y < μ + 2σ) ≈ 0.9544,
+
+
+and
+
+                     P (μ − 3σ < Y < μ + 3σ) ≈ 0.9974.
+
+
+This is the 68.26--95.44--99.74 rule.
+
+
+
+
+                                                         63 / 142
+Sampling Distributions and the Central Limit
+                 Theorem
+
+
+
+
+                                           64 / 142
+Sampling Distribution of the Sample Mean
+Sampling Distribution
+
+A sampling distribution is the probability distribution of a statistic over all
+possible random samples of a fixed size from a population.
+
+Different random samples generally produce different sample means.
+
+Mean of the Sampling Distribution
+
+For independent observations from a population with mean μ,
+
+                                       ¯) = μ .
+                               μ ¯ = E(Y
+                                 Y
+
+
+
+
+Thus the sampling distribution of Y¯ is centered at the population mean.
+
+Standard Deviation of the Sampling Distribution
+
+If the population standard deviation is σ,
+
+                                             σ
+                                     σY¯ =        .
+                                             √n
+                                                                                  65 / 142
+Standard Error
+
+The standard deviation of a statistic's sampling distribution is called its
+standard error.
+
+For the sample mean,
+                                              σ
+                                   ¯
+                                SE(Y ) =          .
+                                             √n
+
+
+If σ is unknown, it is commonly estimated by
+                                              s
+                                ˆ ¯
+                                SE(Y ) =          .
+                                             √n
+
+
+
+
+                                                                              66 / 142
+Effect of Sample Size
+Since
+                                             σ
+                                    ¯) =
+                                 SE(Y                ,
+                                             √n
+
+
+larger samples produce smaller standard errors.
+
+If the sample size is multiplied by 4,
+
+                                         σ       1
+                          SEnew =            =       SEold .
+                                     √4n         2
+
+
+
+
+                                                               67 / 142
+Normal Population
+If
+
+                                  Y ∼ N (μ, σ),
+
+
+then for every sample size n,
+
+                                            σ
+                                ¯
+                                Y ∼ N (μ,        ).
+                                            √n
+
+
+
+
+Standardizing the Sample Mean
+                                        ¯ − μ
+                                        Y
+                                  Z =            .
+                                        σ/√n
+
+
+
+
+                                                      68 / 142
+Example
+Suppose
+
+               μ = 50,        σ = 12,        n = 36.
+
+
+Then
+
+                              μY¯ = 50
+
+
+and
+
+                                 12
+                         σ¯ =         = 2.
+                          Y
+                                 6
+
+
+For Y¯ = 54,
+
+                              54 − 50
+                     Z =                 = 2.
+                                 2
+
+
+
+
+                                                       69 / 142
+Central Limit Theorem
+Statement
+
+The Central Limit Theorem (CLT) states that, under appropriate conditions,
+the sampling distribution of the sample mean becomes approximately Normal
+as the sample size increases, even when the population distribution is not
+Normal.
+
+For sufficiently large n,
+
+                                         σ
+                            ¯
+                            Y ≈ N (μ,        ).
+                                        √n
+
+
+Equivalently,
+
+                            ¯
+                            Y − μ
+                                    ≈ N (0, 1).
+                            σ/√n
+
+
+
+Why the CLT Matters
+
+The CLT helps explain why Normal-based inference for means can often be
+used even when raw observations are not Normal.
+                                                                          70 / 142
+Effect of Increasing n
+As n increases:
+
+ 1. the sampling distribution of Y¯ tends to become more nearly Normal; and
+ 2. the standard error decreases.
+
+
+The n ≥ 30 Rule
+The course material presents
+
+                                   n ≥ 30
+
+
+as a useful introductory rule of thumb for applying the CLT.
+
+It is not a universal law. Highly skewed populations or severe outliers may
+require larger samples.
+
+
+
+
+                                                                              71 / 142
+Population Distribution versus Sampling Distribution
+The CLT does not say that the raw observations become Normally distributed.
+
+It concerns the distribution of the statistic Y¯ across repeated samples.
+
+
+
+
+                                                                            72 / 142
+Statistical Inference
+
+
+
+
+                        73 / 142
+Statistical Inference
+Statistical inference uses sample data to learn about unknown population
+parameters.
+
+The two major forms of statistical inference are:
+
+ 1. Estimation
+
+        Point estimation
+        Interval estimation (confidence intervals)
+
+ 2. Hypothesis testing
+
+Both rely on sampling distributions.
+
+Inference involves uncertainty because different random samples generally
+produce different statistics.
+
+
+
+
+                                                                            74 / 142
+Estimation
+An estimate uses sample information to approximate an unknown
+population parameter.
+
+A point estimate is a single numerical estimate. For example,
+
+                                   ȳ = 72.4
+
+
+may be used to estimate the population mean μ.
+
+An interval estimate gives a range of plausible values. This leads to a
+confidence interval.
+
+
+
+
+                                                                          75 / 142
+Confidence Intervals
+A general confidence interval has the form
+
+               Estimate ± Critical Value × SE(Estimate) .
+
+
+
+The quantity
+
+                          Critical Value × SE(Estimate)
+
+
+is the margin of error.
+
+
+
+
+                                                            76 / 142
+Hypothesis Tests
+A hypothesis test compares competing claims about a parameter and
+evaluates how compatible the observed data are with the null hypothesis.
+
+Connection Between Confidence Intervals and Tests
+
+For many standard two-sided procedures, a (1 − α)100% confidence interval
+and a two-sided test at level α agree.
+
+    If the null value is outside the interval, reject H0 .
+    If the null value is inside the interval, do not reject H0 .
+
+
+
+
+                                                                           77 / 142
+Hypothesis Testing
+
+
+
+
+                     78 / 142
+Research Questions, Objectives, and Hypotheses
+Research Question
+
+Example:
+
+      Is mean plant growth different under fertilizer A and fertilizer B?
+
+Research Objective
+
+Example:
+
+      To compare mean plant growth under fertilizer A and fertilizer B.
+
+Research Hypothesis
+
+Example:
+
+      Plants receiving fertilizer A will have greater mean growth than
+      plants receiving fertilizer B.
+
+
+
+
+                                                                            79 / 142
+Statistical Hypotheses
+
+The scientific claim is translated into statements about population
+parameters.
+
+For example,
+
+                                H 0 : μA = μB
+
+
+versus
+
+                                H a : μA > μB .
+
+
+
+
+                                                                      80 / 142
+Null Hypothesis
+The null hypothesis often represents:
+
+      no difference;
+      no effect;
+      no relationship;
+      a specified reference value.
+
+Examples:
+
+                                H 0 : μ1 − μ2 = 0
+
+
+and
+
+                                     H0 : β1 = 0.
+
+
+
+
+                                                    81 / 142
+Alternative Hypothesis
+Examples include
+
+                         Ha : μ1 − μ2 ≠ 0,
+
+
+                         Ha : μ1 − μ2 > 0,
+
+
+and
+
+                           Ha : β1 ≠ 0.
+
+
+
+
+                                             82 / 142
+Difference-Between-Groups Questions
+Methods introduced for such questions include:
+
+    two-sample t-test;
+    ANOVA.
+
+
+Relationship-Between-Variables Questions
+Methods introduced include:
+
+    correlation;
+    regression.
+
+A positive relationship means larger values of one variable tend to accompany
+larger values of another.
+
+A negative or inverse relationship means larger values of one variable tend to
+accompany smaller values of another.
+
+
+
+
+                                                                             83 / 142
+Mechanics of Hypothesis Testing
+Test Statistic
+
+A test statistic summarizes how far the observed data are from what is
+expected under H0 .
+
+A common general form is
+
+                                    Estimate − Null Value
+                 Test Statistic =                           .
+                                         SE(Estimate)
+
+
+
+Examples include:
+
+    z statistic;
+    t statistic;
+    F statistic;
+    correlation coefficient r in appropriate tests.
+
+
+
+
+                                                                         84 / 142
+Observed Test Statistic
+The observed or calculated test statistic is the numerical value obtained from
+the sample.
+
+Before observing the data, the test statistic is a random variable.
+
+Null Distribution
+
+The null distribution is the theoretical sampling distribution of the test
+statistic when H0 is true.
+
+Examples include:
+
+    standard Normal;
+    t;
+    F.
+
+
+
+Critical Value
+
+A critical value separates test-statistic values considered sufficiently unusual
+under H0 from less unusual values.
+
+It depends on the significance level, direction of the test, sampling
+distribution, and sometimes degrees of freedom.                                  85 / 142
+P-value
+The P -value is the probability, assuming H0 is true, of obtaining a test statistic
+at least as extreme as the observed statistic in the direction specified by Ha .
+
+Smaller P -values indicate stronger evidence against H0 .
+
+A P -value is not:
+
+    the probability that H0 is true;
+    the probability that the results happened "by chance";
+    the magnitude of an effect.
+
+
+
+
+                                                                                 86 / 142
+Statistical Significance
+At significance level α,
+
+                           P ≤ α ⇒ Reject H0 .
+
+
+If
+
+                                 P > α,
+
+
+do not reject H0 .
+
+
+
+
+                                                 87 / 142
+Degrees of Freedom
+Many test distributions depend on degrees of freedom.
+
+For example, a one-sample t statistic commonly has
+
+                                df = n − 1.
+
+
+An F distribution generally has two degrees of freedom:
+
+                                  Fdf ,df .
+                                     1   2
+
+
+
+
+                                                          88 / 142
+Type I and Type II Errors
+A hypothesis test can produce correct or incorrect decisions.
+
+                 Reality Do not reject H0        Reject H0
+                 H0   true Correct decision   Type I error
+                 H0   false Type II error     Correct decision
+
+Type I Error
+
+A Type I error occurs when H0 is true but is rejected.
+
+                             α = P (Type I error) .
+
+
+
+Type II Error
+
+A Type II error occurs when H0 is false but is not rejected.
+
+                            β = P (Type II error) .
+
+
+
+
+                                                                 89 / 142
+Example
+Suppose
+
+                 H0 : The new treatment has no effect.
+
+
+Then:
+
+   Type I error: conclude there is an effect when there is none;
+   Type II error: fail to detect an effect that truly exists.
+
+
+
+
+                                                                   90 / 142
+Trade-off Between α and β
+
+For fixed sample size and effect size, reducing α generally makes rejection
+harder and may increase β.
+
+Increasing sample size can improve power while retaining the selected Type I
+error rate.
+
+
+
+
+                                                                              91 / 142
+Statistical Power
+Definition
+
+Power is the probability of correctly rejecting a false null hypothesis.
+
+                                Power = 1 − β .
+
+
+
+Interpretation
+
+If a test has power 0.90 under a specified alternative, then when that
+alternative is true the procedure has a 90% probability of rejecting H0 .
+
+
+
+
+                                                                            92 / 142
+Factors Affecting Power
+
+Power generally increases when:
+
+   sample size increases;
+   the true effect becomes larger;
+   unexplained variability decreases;
+   a more efficient design is used;
+   an appropriate statistical procedure is used.
+
+Thus,
+
+                          n ↑⇒ SE ↓⇒ Power ↑
+
+
+under otherwise comparable conditions.
+
+
+
+
+                                                   93 / 142
+P-values and Statistical Evidence
+The course material gives the following descriptive guidelines:
+
+                        P   -value     Evidence against H0
+                  P > 0.10             Weak
+                  0.05 < P ≤ 0.10      Moderate
+                  0.01 < P ≤ 0.05      Strong
+                  0.001 < P ≤ 0.01     Very strong
+                  P ≤ 0.001            Extremely strong
+
+These categories are guidelines and do not replace scientific interpretation.
+
+
+
+
+                                                                                94 / 142
+α   versus the P -value
+The significance level α is selected as a decision threshold.
+
+The P -value is calculated from the observed data.
+
+For example, if
+
+                                   α = 0.05
+
+
+and
+
+                                  P = 0.032,
+
+
+then
+
+                                     P < α
+
+
+and H0 is rejected at the 5% significance level.
+
+
+
+
+                                                                95 / 142
+Statistical versus Practical Importance
+A statistically significant result need not represent a large or practically
+important effect.
+
+Interpretation should consider:
+
+    effect size;
+    uncertainty;
+    context;
+    statistical significance.
+
+
+
+
+                                                                               96 / 142
+Five-Step Hypothesis-Testing Procedure
+Step 1: Choose the Appropriate Statistical Test
+
+Consider the research question, variable types, number of groups, study
+design, and assumptions.
+
+Step 2: State H0 and Ha and Choose α
+
+For example,
+
+                                H0 : μ = 50
+
+
+versus
+
+                                Ha : μ ≠ 50,
+
+
+with
+
+                                 α = 0.05.
+
+
+
+
+                                                                          97 / 142
+Step 3: Calculate the Test Statistic
+
+A generic form is
+
+                                       Estimate − Null Value
+                    Test Statistic =                           .
+                                          SE(Estimate)
+
+
+
+Step 4: Obtain the P-value and Decide
+
+                             P ≤ α ⇒ Reject H0 ,
+
+
+while
+
+                          P > α ⇒ Do not reject H0 .
+
+
+
+Step 5: Interpret in Context
+
+Do not stop with "reject H0 ."
+
+State what the statistical evidence means for the research question.
+
+
+
+
+                                                                       98 / 142
+Choosing an Appropriate Statistical
+            Procedure
+
+
+
+
+                                      99 / 142
+Choosing an Appropriate Statistical Procedure
+Type of Data
+
+Ask whether the response is:
+
+    categorical;
+    ordinal;
+    quantitative.
+
+Research Design
+
+Ask whether the study is:
+
+    observational or experimental;
+    independent or paired;
+    blocked;
+    single-factor or multifactor.
+
+
+
+
+                                                100 / 142
+Sampling Design
+
+Ask:
+
+    Was random sampling used?
+    Is the sample representative?
+    Are observations independent?
+    Was stratification or clustering used?
+
+Type of Hypothesis
+
+Is the question about:
+
+    one population parameter;
+    differences between groups;
+    relationships between variables?
+
+
+
+
+                                             101 / 142
+Broad Procedure Selection
+
+                Research question                      Possible procedure
+                                                       One-sample t
+Compare one mean with a reference value
+                                                       procedure
+                                                       Two-sample t
+Compare two independent means
+                                                       procedure
+Compare paired measurements                            Paired t procedure
+Compare more than two means                            ANOVA
+Study a linear relationship between two quantitative   Correlation /
+variables                                              regression
+Predict a quantitative response from several
+                                                       Multiple regression
+predictors
+
+
+
+
+                                                                             102 / 142
+Statistical Assumptions
+Depending on the method, assumptions may concern:
+
+   random sampling;
+   independence;
+   Normality;
+   equal variances;
+   linearity;
+   absence of severe outliers.
+
+
+
+
+                                                    103 / 142
+Parametric Methods
+Parametric methods make model or distributional assumptions and
+commonly make inference about parameters such as means and regression
+coefficients.
+
+
+Transformations
+When assumptions are not adequately satisfied, a transformation may
+sometimes help.
+
+Examples include
+
+                                  log(Y )
+
+
+and
+
+                                   √Y .
+
+
+The transformed scale must be considered when interpreting results.
+
+
+
+                                                                        104 / 142
+Nonparametric Methods
+Nonparametric methods generally make fewer distributional assumptions
+and may be appropriate when parametric assumptions are seriously violated.
+
+General Procedure-Selection Flow
+
+A broad sequence is:
+
+               Choose an appropriate parametric procedure
+
+
+                                       ↓
+
+
+                                Check assumptions
+
+
+If assumptions are adequately satisfied,
+
+                    Perform the parametric procedure.
+
+
+If not,
+
+               Consider a transformation and check again.
+
+
+If serious violations remain,
+
+           Consider an appropriate nonparametric procedure.             105 / 142
+Integrated Concept Map
+ Research Question ⟶ Research Design ⟶ Population and Sample
+
+
+                                       ↓
+
+
+        Variables and Data Collection ⟶ Descriptive Statistics
+
+
+                                       ↓
+
+
+             Sampling Distributions ⟶ Statistical Inference
+
+
+                                       ↓
+
+
+Confidence Intervals and Hypothesis Tests ⟶ Scientific Interpretation.
+
+
+The central lesson is that valid inference depends not only on calculations but
+also on how the data were generated.
+
+
+
+
+                                                                             106 / 142
+Common Mistakes to Avoid
+ 1. Confusing a population with a sample.
+ 2. Confusing a parameter with a statistic.
+ 3. Treating numerical category codes as quantitative measurements.
+ 4. Confusing random selection with random assignment.
+ 5. Claiming causation from an observational study without justification.
+ 6. Treating repeated measurements on one unit as independent
+    observations.
+ 7. Assuming a large sample automatically eliminates bias.
+ 8. Confusing the distribution of observations with the sampling distribution
+    of Y¯.
+ 9. Interpreting a P -value as P (H0 is true).
+10. Saying "accept H0 " after a nonsignificant test.
+11. Assuming statistical significance implies practical importance.
+12. Ignoring study design when selecting a procedure.
+13. Automatically deleting outliers.
+14. Using a parametric method without considering assumptions.
+15. Confusing standard deviation with standard error.
+
+
+
+
+                                                                           107 / 142
+Practice and Review
+
+
+
+
+                      108 / 142
+Question 1: Population, Sample, Parameter, and Statistic
+A university administrator wants to estimate the mean number of hours per
+week that all 18,400 undergraduate students spend studying outside class. A
+simple random sample of 250 students has mean study time 14.6 hours and
+standard deviation 6.2 hours.
+
+a. Identify the target population.
+
+b. State the population size.
+
+c. Identify the sample.
+
+d. State the sample size.
+
+e. Identify the parameter of interest using notation.
+
+f. Identify a point estimate of the parameter.
+
+g. Is 6.2 a parameter or a statistic? Explain.
+
+
+
+
+                                                                          109 / 142
+Question 2: Variable Classification
+Classify each variable as categorical or quantitative. If categorical, state
+nominal or ordinal. If quantitative, state discrete or continuous.
+
+a. Blood type.
+
+b. Number of siblings.
+
+c. Body temperature.
+
+d. Satisfaction: very dissatisfied, dissatisfied, neutral, satisfied, very satisfied.
+
+e. Province of residence.
+
+f. Number of emergency-room visits in the past year.
+
+g. Time required to complete an examination.
+
+
+
+
+                                                                                    110 / 142
+Question 3: Roles of Variables
+Researchers investigate whether weekly exercise hours are associated with
+resting heart rate. They also record age and smoking status.
+
+a. Identify the primary explanatory variable.
+
+b. Identify the response variable.
+
+c. Explain how age could be an extraneous variable.
+
+d. Explain how smoking could potentially be a confounding variable.
+
+e. Is the study necessarily experimental? Explain.
+
+
+
+
+                                                                            111 / 142
+Question 4: Sampling Methods
+Identify and justify the sampling method.
+
+a. A university labels every student and randomly selects 200 IDs.
+
+b. A researcher randomly selects 10 classrooms and surveys every student in
+those rooms.
+
+c. Employees are divided into management, technical, and administrative
+groups and a random sample is taken from each.
+
+d. After a random start, a store surveys every 25th customer.
+
+
+
+
+                                                                          112 / 142
+Question 5: Sampling Bias
+A television station posts an online poll asking whether municipal taxes
+should be reduced. Of 12,000 responses, 89% say yes.
+
+a. Is the sample necessarily representative of city residents?
+
+b. Identify a likely source of bias.
+
+c. Does the large sample eliminate the bias? Explain.
+
+d. Suggest a better sampling approach.
+
+
+
+
+                                                                           113 / 142
+Question 6: Observational Study or Experiment?
+Researchers recruit 300 adults. Each reports average daily coffee consumption
+and is followed for five years to determine whether hypertension develops.
+
+a. Is this observational or experimental?
+
+b. Identify the explanatory variable.
+
+c. Identify the response variable.
+
+d. Can an observed association establish causation? Explain.
+
+e. Give one possible confounding variable.
+
+
+
+
+                                                                          114 / 142
+Question 7: Random Selection and Random Assignment
+For each case, state whether population inference, causal inference, both, or
+neither is best supported.
+
+a. A random sample is observed without treatment assignment.
+
+b. Volunteers are randomly assigned to two treatments.
+
+c. A random sample is randomly assigned to two treatments.
+
+d. A convenience sample is observed with no random assignment.
+
+Explain your reasoning.
+
+
+
+
+                                                                            115 / 142
+Question 8: Experimental Units and Replication
+A researcher has 12 aquariums. Six are randomly assigned low nutrient
+concentration and six high nutrient concentration. Ten fish are placed in each
+aquarium and growth is measured for every fish.
+
+a. Identify the factor.
+
+b. State its levels.
+
+c. Identify the experimental unit.
+
+d. Is treatment replication 120 fish or 12 aquariums? Explain.
+
+e. Why would treating all 120 fish as independent experimental units be
+problematic?
+
+
+
+
+                                                                            116 / 142
+Question 9: Descriptive Statistics
+Consider
+
+                          4, 5, 5, 6, 7, 8, 10, 15.
+
+
+a. Calculate the mean.
+
+b. Find the median.
+
+c. Identify the mode.
+
+d. Describe the likely skewness.
+
+e. Which measure, mean or median, is more resistant to 15?
+
+f. What happens to the mean and median if 15 is replaced by 150?
+
+
+
+
+                                                                   117 / 142
+Question 10: Quartiles and IQR
+For
+
+                        3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20,
+
+
+a. determine the median;
+
+b. determine Q1 and Q3 using the convention taught in class;
+
+c. calculate the IQR;
+
+d. calculate the lower and upper 1.5(I QR) fences;
+
+e. identify possible outliers.
+
+
+
+
+                                                                118 / 142
+Question 11: Choosing a Graph
+Choose an appropriate graph and explain why.
+
+a. Distribution of body weights for 100 adults.
+
+b. Relationship between height and weight.
+
+c. Comparison of test-score distributions across three classes.
+
+d. A sample of 15 reaction times where individual observations should remain
+visible.
+
+e. Assessing whether a quantitative variable is approximately Normal.
+
+
+
+
+                                                                         119 / 142
+Question 12: z-Scores
+Exam scores are approximately Normal with
+
+                               μ = 72,        σ = 8.
+
+
+a. Calculate the z-score for a score of 88.
+
+b. Interpret it.
+
+c. Find the raw score corresponding to z = −1.5.
+
+d. Using the Empirical Rule, approximately what percentage lies between 56
+and 88?
+
+
+
+
+                                                                         120 / 142
+Question 13: Empirical Rule
+Package weights are approximately Normal with mean 500 g and standard
+deviation 4 g.
+
+a. Approximately what percentage lies between 496 and 504 g?
+
+b. Between 492 and 508 g?
+
+c. Outside 488 and 512 g?
+
+d. Above 508 g?
+
+
+
+
+                                                                        121 / 142
+Question 14: Sampling Distribution
+A population has
+
+                             μ = 80,      σ = 18.
+
+
+Random samples of size
+
+                                    n = 36
+
+
+are selected.
+
+a. Find μY¯ .
+
+b. Find σY¯ .
+
+c. Interpret σY¯ .
+
+d. Find the z-score for Y¯ = 86.
+
+e. Is Y¯ more or less variable than individual observations? Explain.
+
+
+
+
+                                                                        122 / 142
+Question 15: Effect of Sample Size
+A population has
+
+                                  σ = 20.
+
+
+Calculate SE(Y¯) for:
+
+a. n = 25;
+
+b. n = 100;
+
+c. n = 400.
+
+Describe the pattern. How much must n increase to cut the standard error in
+half?
+
+
+
+
+                                                                          123 / 142
+Question 16: Central Limit Theorem
+Household incomes are strongly right-skewed.
+
+a. Do individual incomes become Normal merely because n = 100?
+
+b. What does the CLT say about Y¯?
+
+c. What are the mean and standard deviation of the sampling distribution of
+Y?
+ ¯
+
+
+
+d. Explain why distinguishing the population distribution from the sampling
+distribution matters.
+
+
+
+
+                                                                          124 / 142
+Question 17: From Research Question to Statistical Hypotheses
+A researcher believes a new teaching method produces a higher mean exam
+score than the traditional method.
+
+Let μN denote the new-method population mean and μT the traditional-
+method population mean.
+
+a. Write a research question.
+
+b. Write a research objective.
+
+c. State a research hypothesis in words.
+
+d. Write H0 and Ha .
+
+e. Is the alternative one-sided or two-sided?
+
+
+
+
+                                                                       125 / 142
+Question 18: Hypothesis-Testing Vocabulary
+Explain:
+
+a. null hypothesis;
+
+b. alternative hypothesis;
+
+c. test statistic;
+
+d. null distribution;
+
+e. critical value;
+
+f. rejection region;
+
+g. significance level;
+
+h. P -value;
+
+i. statistical significance;
+
+j. degrees of freedom.
+
+
+                                             126 / 142
+Question 19: Interpreting a P-value
+A test gives
+
+                                  P = 0.037.
+
+
+a. Describe the evidence against H0 using the course guidelines.
+
+b. What is the decision at α = 0.05?
+
+c. What is the decision at α = 0.01?
+
+d. Does P = 0.037 mean there is a 3.7% probability that H0 is true? Explain.
+
+e. Does statistical significance imply an important effect? Explain.
+
+
+
+
+                                                                           127 / 142
+Question 20: Type I and Type II Errors
+A study tests
+
+          H0 : A new screening method provides no improvement
+
+
+against
+
+            Ha : The new screening method improves detection.
+
+
+Describe:
+
+a. a Type I error;
+
+b. a Type II error;
+
+c. a correct decision when H0 is true;
+
+d. a correct decision when Ha is true.
+
+If α = 0.05, interpret this value.
+
+
+
+
+                                                                128 / 142
+Question 21: Power
+A study has
+
+                                 β = 0.18.
+
+
+a. Calculate power.
+
+b. Interpret it.
+
+c. Explain what generally happens to power as n increases.
+
+d. Explain why lower variability can increase power.
+
+e. Explain why an inappropriate procedure may reduce power or invalidate
+conclusions.
+
+
+
+
+                                                                           129 / 142
+Question 22: Selecting a Statistical Procedure
+Identify an appropriate broad procedure.
+
+a. Compare a sample mean with a reference value.
+
+b. Compare mean blood pressure between two independent treatment groups.
+
+c. Compare blood pressure before and after treatment in the same patients.
+
+d. Compare mean plant growth among four fertilizer treatments.
+
+e. Study the linear relationship between temperature and plant growth.
+
+f. Predict house price using floor area, age, and number of bedrooms.
+
+
+
+
+                                                                             130 / 142
+Question 23: Study Design Critique
+A researcher compares final-exam scores of students who choose to attend
+optional tutorials with those who do not. Tutorial attendees have a
+significantly higher mean score.
+
+a. Is this observational or experimental?
+
+b. Identify explanatory and response variables.
+
+c. Give two possible confounders.
+
+d. Does the study establish causation? Explain.
+
+e. How could the design be strengthened for causal inference?
+
+
+
+
+                                                                           131 / 142
+Question 24: Integrated Research Design
+Eighty volunteers are recruited for a diet study and randomly assigned to Diet
+A or Diet B. Weight loss after 12 weeks is recorded.
+
+a. Identify the study units.
+
+b. Identify the experimental units.
+
+c. Identify the explanatory variable.
+
+d. State its levels.
+
+e. Identify the response variable.
+
+f. Is random selection described?
+
+g. Is random assignment described?
+
+h. What inference is most strongly supported?
+
+i. What procedure might later compare the two mean weight losses?
+
+
+
+
+                                                                            132 / 142
+Question 25: Confidence Interval and Hypothesis Test
+A two-sided 95% confidence interval for μ is
+
+                                (48.2, 53.7).
+
+
+For each null hypothesis, state whether the corresponding two-sided test at
+α = 0.05 would reject H0 .
+
+
+a. H0 : μ = 50.
+
+b. H0 : μ = 55.
+
+c. H0 : μ = 48.
+
+Explain the relationship between the interval and test.
+
+
+
+
+                                                                              133 / 142
+Question 26: Large Sample, Poor Sampling
+A newspaper reports:
+
+       "A survey of 50,000 website visitors found that 78% support the
+       proposal. Because the sample is extremely large, this proves that
+       78% of all Canadian adults support the proposal."
+
+Critically evaluate the statement. Discuss:
+
+    target population;
+    sample;
+    sample size;
+    sampling method;
+    representativeness;
+    sampling bias;
+    sample size versus study quality;
+    whether inference to all Canadian adults is justified.
+
+
+
+
+                                                                           134 / 142
+Question 27: Comprehensive Scenario
+A researcher studies whether a new fertilizer increases crop yield. Twenty
+farms volunteer. On each farm, two similar plots are selected. One plot is
+randomly assigned the new fertilizer and the other the standard fertilizer.
+Yield is recorded at harvest.
+
+a. Is the study observational or experimental?
+
+b. What is the factor?
+
+c. What are its levels?
+
+d. What is the response?
+
+e. What creates the pairing or blocking?
+
+f. What role does random assignment play?
+
+g. Was random selection from all farms described?
+
+h. Discuss causal inference.
+
+i. Discuss population inference.
+
+j. Would an independent-samples or paired analysis be more natural?           135 / 142
+Explain.
+Additional Short-Answer Practice
+ 1. Define statistics.
+ 2. Explain why research design comes before analysis.
+ 3. Distinguish a census from a sample.
+ 4. Give one example each of a parameter and statistic.
+ 5. Explain why Y¯ varies across samples while μ does not.
+ 6. Distinguish an experimental unit from a unit of observation.
+ 7. Give an example where these units differ.
+ 8. Distinguish nominal and ordinal variables.
+ 9. Distinguish discrete and continuous variables.
+10. Explain the purpose of an indicator variable.
+11. Distinguish explanatory and response variables.
+12. Define confounding.
+13. Explain why a large sample does not eliminate bias.
+14. Distinguish stratified and cluster sampling.
+15. Explain why random selection and random assignment have different
+    purposes.
+16. Define replication.
+17. Explain why pseudo-replication is problematic.
+18. Distinguish independent and paired designs.
+19. Explain why the median is resistant but the mean is not.
+20. Explain the meaning of the IQR.
+21. State the 68.26--95.44--99.74 rule.
+                                                                        136 / 142
+22 Interpret a z-score of −2.3.
+
+23 Define a sampling distribution.
+
+24 Define standard error.
+
+25 Explain why standard error decreases as n increases.
+
+26 State the CLT in words.
+
+27 Explain why the CLT does not say raw observations become Normal.
+
+28 Distinguish a research hypothesis from a statistical hypothesis.
+
+29 Define a Type I error.
+
+30 Define a Type II error.
+
+31 Define statistical power.
+
+32 Explain why power equals 1 − β.
+
+33 Distinguish α from a P -value.
+
+34 Explain why "do not reject H0 " is preferable to "accept H0 ."
+
+35 Explain why statistical significance does not imply practical significance.
+                                                                                 137 / 142
+Formula and Concept Summary
+Descriptive Statistics
+
+                                                   n
+                                            1
+                                     ȳ =         ∑ yi .
+                                            n
+                                                  i=1
+
+
+                                            n                  2
+                                        ∑         (yi − ȳ )
+                                2           i=1
+                            s       =                              .
+                                                n − 1
+
+
+                                                       2
+                                        s = √s .
+
+
+                                I QR = Q3 − Q1 .
+
+
+Potential outlier fences:
+
+                                    Q1 − 1.5(I QR)
+
+
+and
+
+                                    Q3 + 1.5(I QR).
+
+
+
+
+                                                                       138 / 142
+Normal Distribution
+                                    Y − μ
+                              Z =              .
+                                      σ
+
+
+
+Sampling Distribution of Y¯
+
+                               μY¯ = μ.
+
+
+                                      σ
+                              σY¯ =        .
+                                      √n
+
+
+                                    ¯
+                                    Y − μ
+                              Z =              .
+                                    σ/√n
+
+
+
+
+                                                   139 / 142
+Hypothesis Testing
+                       α = P (Type I error).
+
+
+                       β = P (Type II error).
+
+
+                          Power = 1 − β.
+
+
+                        P ≤ α ⇒ Reject H0 .
+
+
+                     P > α ⇒ Do not reject H0 .
+
+
+                                 Estimate − Null Value
+              Test Statistic =                           .
+                                    SE(Estimate)
+
+
+
+
+                                                             140 / 142
+Final Review Checklist
+Before moving to later topics, make sure you can answer yes to these
+questions.
+
+    Can I distinguish descriptive and inferential statistics?
+    Can I distinguish population and sample?
+    Can I distinguish parameter and statistic?
+    Can I identify study units and experimental units?
+    Can I classify variables correctly?
+    Can I identify explanatory and response variables?
+    Can I explain confounding?
+    Can I distinguish SRS, systematic, stratified, and cluster sampling?
+    Can I distinguish random selection from random assignment?
+    Can I determine whether a study is observational or experimental?
+    Can I explain what conclusions each design supports?
+    Can I distinguish independent, paired, blocked, and factorial designs?
+
+
+
+
+                                                                             141 / 142
+Can I describe a quantitative distribution by shape, center, spread, and
+outliers?
+Can I calculate and interpret a z-score?
+Can I state the Empirical Rule?
+Can I explain a sampling distribution?
+Can I calculate the mean and standard error of Y¯?
+Can I explain the Central Limit Theorem?
+Can I distinguish research and statistical hypotheses?
+Can I explain a test statistic, critical value, and rejection region?
+Can I correctly interpret a P -value?
+Can I distinguish α from a P -value?
+Can I describe Type I and Type II errors in context?
+Can I calculate and interpret power?
+Can I explain why sample size affects precision and power?
+Can I select a reasonable broad statistical procedure?
+Can I explain why assumptions must be checked?
+
+
+
+
+                                                                           142 / 142
+
