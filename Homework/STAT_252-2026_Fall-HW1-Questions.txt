@@ -1,0 +1,195 @@
+                                Statistics 252 – 2026 Fall – Homework # 1 – Questions
+
+STAT 252 Homework 1 (69 marks) – Due Wednesday, September 23 by 9:59 pm
+
+For questions that state “SHOW ALL STEPS”, write all the steps of a hypothesis test or confidence interval as
+indicated below. For other questions that say do “NOT” show all steps, read the question carefully and follow
+the exact instructions regarding what is required.
+
+Whenever you are asked to “carry out the most appropriate test” and “SHOW ALL STEPS”:
+
+i)      Select the most appropriate hypothesis test and define the parameter(s) of interest, unless they are
+        already defined in the question.
+ii)     State clearly the null and alternative hypothesis in terms of the parameter(s).
+iii)    Calculate the test statistic, being sure to state its components (estimate and standard error).
+iv)     Calculate df. Determine the P-value for the test AND state the strength of the evidence against H0. State
+        whether P is less than or greater than alpha and, based on this comparison, decide whether to reject or
+        not reject H0. If the exact P-value is given in output, then report it as is. If not, then you must estimate
+        the P-value (within a range of values) using the appropriate statistical table.
+v)      Based on the research problem and referring to the significance level given, write a conclusion in words.
+
+Whenever you are asked to calculate a “confidence interval” and “SHOW ALL STEPS”:
+
+i)      State the critical value of the test statistic.
+ii)     Calculate the confidence interval, stating its components (estimate and standard error).
+iii)    Interpret the interval.
+
+Other: If you need to use the t-table and the t-distribution you need is NOT on the table, round your degrees
+of freedom DOWN to the nearest one.
+
+
+1. (Eight parts; 13 marks in total): An experiment was conducted to compare the effectiveness of two teaching
+   styles for instructing grade 12 mathematics students in a particular province. The individuals in the
+   experiment were grade 12 math students chosen from one particular high school. The students were
+   randomly assigned to the two treatment groups, each taught with a different teaching style, but by the same
+   teacher. After a three-week course, all students took an identical standardized exam, and their exam scores
+   were recorded.
+
+(a) (1 mark): Identify the study units.
+(b) (1 mark): What is the population of interest?
+(c) (2 marks): Identify the explanatory variable(s) and response variable(s) and state whether each is a
+    categorical or quantitative variable.
+(d) (1 mark): What precaution was taken in order to control extraneous variables as much as possible?
+(e) (2 marks): Though no data set is given, state a parametric test and a nonparametric test that could be
+     applied for analysis based on the research design.
+(f) (2 marks): Will it be possible to make population inferences, based on this study?
+(g) (2 marks): Will it be possible to make causal inferences, based on this study? That is, can we conclude that
+     any difference in exam scores was caused by the difference in teaching styles?
+(h) (2 marks): Is there any weakness in the way this experiment was conducted? If so, what is that weakness and
+     how could it have been corrected.
+
+
+
+
+                                                                                                                  1
+                                Statistics 252 – 2026 Fall – Homework # 1 – Questions
+
+2. (Seven parts; 34 marks in total) Experiments on the Effects of Vit K2 on Blood Platelet Levels
+   Thrombocytopenia is a condition of having a blood platelet count less than 150 (in 1000 cells per microliter),
+   which can lead to unexpected bruising and nose bleeds. A team of researchers conducted experiments on
+   the effect of Vit K2 supplements on platelet counts in females.
+
+   Experiment 1
+   Out of a population of one thousand females having blood platelet counts less than 150, the researchers
+   randomly sampled 60 of them for this experiment. Then, they randomly assigned them to two groups (30 to
+   each group). The treatment group was given one Vit K2 capsule (90 mcg) daily. The control group was given
+   one placebo (of the same appearance) daily. After a period of one month, the blood platelet counts of all
+   participants were recorded. Analysis of the data resulted in the statistics shown below. Note: To answer
+   parts (a) – (c) below (related to Experiment 1), you may not need all of the statistics provided.
+
+        Difference between means: ( yTreatment − yControl ) = 113.4000 −107.3333 = 6.0667
+        Pooled standard deviation: s p = 19.8537
+
+        Mean difference: d =
+                                d = 182 = 6.0667
+                                 n      30
+        Standard deviation of the differences: sd = 26.5745
+
+   (a) (4 marks) Based on the research design described in Experiment 1, what would be the most appropriate
+       hypothesis test to determine if Vit K2 treatment is effective in raising blood platelet counts? Explain why
+       you have chosen this test. State the assumptions for the test you have selected and verify that they are
+       met. (If you think the samples are independent, then assume equal variances.)
+
+   (b) (6 marks) Carry out the most appropriate test, which you selected in part (a) (at the 1% significance level),
+       in order to determine if Vit K2 treatment is effective in raising blood platelet counts. SHOW ALL STEPS of
+       the hypothesis test.
+
+   (c) (5 marks) Calculate a 95% confidence interval for the difference in mean blood platelet count between
+       the treatment and control groups (SHOW ALL STEPS). Based only on this confidence interval, conclude
+       whether there is a difference in mean blood platelet count between the treatment and control groups
+       and explain the logic of your answer.
+
+   Experiment 2
+   The researchers were not convinced that the results of the first experiment were reliable. Therefore, out of
+   the same population of one thousand females having blood platelet counts less than 150, the researchers
+   took a different random sample of 30 participants for a second experiment. This time, all individuals were
+   given one Vit K2 capsule (90 mcg) daily for a period of one month. For each participant, blood platelet counts
+   were recorded at the beginning of the experiment and again at the end of the experiment. Analysis of the
+   data resulted in the statistics shown below. Note: To answer parts (d) – (f) below (related to Experiment 2),
+   you may not need all of the statistics provided.
+
+        Difference between means: ( yFinal − yInitial ) = 112.0667 − 108.300 = 3.7667
+        Pooled standard deviation: s p = 19.9914
+
+        Mean difference: d =
+                                d = 113 = 3.7667
+                                 n      30
+        Standard deviation of the differences: sd = 5.6366
+                                                                                                                     2
+                              Statistics 252 – 2026 Fall – Homework # 1 – Questions
+
+(d) (4 marks) Based on the research design described in Experiment 2, what would be the most appropriate
+    hypothesis test to determine if Vit K2 treatment is effective in raising blood platelet counts? Explain why
+    you have chosen this test. State the assumptions for the test you have selected and verify that they are
+    met. (If you think the samples are independent, then assume equal variances.)
+
+(e) (6 marks) Carry out the most appropriate test, which you selected in part (d) (at the 1% significance
+    level), in order to determine if Vit K2 treatment is effective in raising blood platelet counts. SHOW ALL
+    STEPS of the hypothesis test.
+
+(f) (5 marks) Calculate a 95% confidence interval for the difference in mean blood platelet count between
+    the final and initial observations (SHOW ALL STEPS). Based only on this confidence interval, conclude
+    whether there is a difference in mean blood platelet count between the observations taken at the
+    beginning of the experiment and the end of the experiment after taking Vit K2. Explain the logic of your
+    answer.
+
+(g) (4 marks) Did you get the same or different conclusions from the hypotheses tests you conducted in part
+    (b), based on Experiment 1, and part (e), based on Experiment 2. Provide possible reasons why you either
+    got the same conclusions or different conclusions.
+
+
+
+3.    (Three parts; 11 marks in total) Randomized experiments were performed on mice to determine
+     whether two forms of iron, Fe 3+ and Fe 4+ , are retained differently. From a population of 1000 mice, 36
+     mice were randomly selected and then randomly assigned to two groups of 18 mice, each group
+     receiving one of the two forms of iron. If one type is retained especially well, then it may be more useful
+     as a dietary supplement for humans. The mice were given the iron orally. The iron was radioactively
+     labeled so that the initial amount and the amount retained after a fixed time interval could be measured.
+     The measurements of interest are the percentage of iron retained (PIR) in each mouse after the time
+     period had elapsed. A natural log transformation was required. The following table gives the summary
+     statistics on a natural logged scale.
+
+
+
+
+a. (5 marks) Use the information in the above table to calculate a 99% confidence interval for the
+   difference in mean logged percentage of iron retained (LNPIR) between two types of iron.
+b. (4 marks) Interpret the confidence interval in part (a) on the original scale.
+c. (2 marks) Based on the confidence interval you found in part (b), after back transformation, would you
+   conclude that there is a difference between the median percentages of iron retained in the Fe3+ group
+   and the Fe4+ group (with 99% confidence)? Explain the logic of your answer.
+
+
+
+
+                                                                                                                  3
+                               Statistics 252 – 2026 Fall – Homework # 1 – Questions
+
+4. (11 marks) A behavioral psychologist wanted to compare university students with nonstudents with respect
+   to the number of hours per week they spend watching TV. She took a random sample of 10 university
+   students that were 20-25 years old and a random sample of 13 people within the same age group who were
+   not students but were employed, obtaining the data shown below regarding the number of hours they
+   watch TV per week. Below the data set, there is information provided about these two distributions.
+
+   At the 10% significance level, perform the most appropriate test to determine where there is a difference
+   between university students and nonstudents with respect to the number of hours per week they spend
+   watching TV. For this test, based on the information provided below, be sure to explain your reasons for
+   choosing the particular test you selected, quoting specific P-values shown below. Also, verify that the
+   assumptions are met for the selected test.
+
+             Hours per week spent watching TV
+            Students               Nonstudents
+               0                         0
+               0                         0
+               0                         0
+               1                         2
+               2                         3
+               3                         8
+               3                        18
+               4                        19
+               5                        22
+               6                        26
+                                        27
+                                        29
+                                        30
+
+                                                             Students                  Nonstudents
+     Shapiro-Wilk test for normality on the original data    P = 0.3301                P = 0.02958
+     Shapiro-Wilk test for normality on the logged data      P = 0.1051                P = 0.00883
+     Shape of the distribution                               Slightly right skewed     Right skewed
+
+
+
+
+                                                                                                               4
+
