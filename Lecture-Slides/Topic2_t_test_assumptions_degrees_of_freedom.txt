@@ -1,0 +1,217 @@
+t-test assumptions and
+  Degrees of Freedom
+
+
+
+                         1/9
+Learning Objectives
+By the end of these notes, students should be able to:
+
+ 1. Identify when a one-sample, independent two-sample, or paired t
+    procedure is appropriate.
+ 2. State and assess the assumptions for each t procedure.
+ 3. Distinguish independence of observations from independence of groups.
+ 4. Explain how the normality condition differs among the three t
+    procedures.
+ 5. Distinguish the pooled two-sample t-test from Welch's two-sample t-test.
+ 6. Determine the appropriate standard error and degrees of freedom for
+    each procedure.
+ 7. Explain why equal or nearly equal sample sizes are not a general
+    assumption of the independent two-sample t-test.
+ 8. Explain the conservative degrees-of-freedom method
+    df = min(n1 − 1, n2 − 1) and distinguish it from the Welch--
+
+    Satterthwaite approximation.
+ 9. Interpret SPSS output for independent-samples and paired-samples t-
+    tests.
+10. Apply these ideas to exam-style hypothesis tests and confidence intervals.
+
+
+
+                                                                                 2/9
+Overview of t Procedures
+The three procedures emphasized here are:
+
+Research situation                             Appropriate procedure
+Compare one population mean with a specified
+                                               One-sample t-test
+value
+Compare means of two independent               Independent two-sample t-
+populations                                    test
+Compare two measurements that are paired or
+                                               Paired t-test
+matched
+
+
+
+
+Although all three procedures use a t distribution, their assumptions and
+degrees of freedom are not identical.
+
+
+
+
+                                                                            3/9
+Degrees of Freedom for t Procedures
+
+                       Standard
+t Procedure                                         Degrees of Freedom
+                       Error
+                        s
+One-sample t-test                                   df = n − 1
+                       √n
+
+
+
+Pooled two-sample t-                1           1
+                       sp √             +           df = n1 + n2 − 2
+test                            n1          n2
+
+
+                                2           2
+Welch two-sample t-         s
+                                1
+                                        s
+                                            2       Welch--Satterthwaite
+                       √            +
+test                        n1          n2          approximation
+
+Conservative                s
+                                2
+                                        s
+                                            2
+
+
+unpooled two-sample
+                                1           2
+                       √            +               df = min(n1 − 1, n2 − 1)
+
+t-test                      n1          n2
+
+
+                        sd
+                                                    df = n − 1 , where n is the
+Paired t-test
+                       √n                           number of complete pairs
+
+
+
+                                                                                  4/9
+df- Welch--Satterthwaite approximation
+                                             2           2       2
+                                         s           s
+                                             1           2
+                                 (               +           )
+                                         n1          n2
+
+                     df =
+                                     4                           4
+                                 s                           s
+                                     1                           2
+
+                             2
+                                                 +       2
+                            n (n1 −1)                n (n2 −1)
+                             1                           2
+
+
+
+
+                                                                     5/9
+Assumptions
+
+
+
+
+              6/9
+Assumptions
+
+                One-Sample t-     Independent Two-
+Assumption                                         Paired t-Test
+                Test              Sample t-Test
+                                                      Response variable
+                                                      is quantitative and
+                                  Response variable
+Type of         Response                              a meaningful
+                                  is quantitative;
+response        variable is                           quantitative
+                                  grouping variable
+variable        quantitative                          difference can be
+                                  has two groups
+                                                      calculated within
+                                                      each pair
+                                  Data should arise
+                Data should       from an             Pairs should arise
+Random          arise from an     appropriate         from an
+sampling /      appropriate       random sample,      appropriate
+randomization   random sample     randomized          random sample or
+                or study design   experiment, or      study design
+                                  study design
+                                                      Different pairs are
+                                 The two groups       independent of one
+                Observations are are independent,     another; the two
+Independence    independent of   and observations     observations
+                one another      within each group    within each pair
+                                 are independent      are intentionally     7/9
+                                    Independent Two-
+Assumption One-Sample t-Test                         Paired t-Test
+                                    Sample t-Test
+                                                         If sampling pairs
+                                                         without
+                                    If sampling without
+10%           If sampling                                replacement, the
+                                    replacement, apply
+condition,    without                                    number of pairs
+                                    the condition to the
+when          replacement,                               should be no more
+                                    relevant sampled
+applicable    n ≤ 0.10N                                  than about 10% of
+                                    populations
+                                                         the population of
+                                                         pairs
+                                  The response
+              The population      should be               The distribution of
+Normality     distribution of the approximately           the paired
+for small     response should be normally                 differences should
+samples       approximately       distributed within      be approximately
+              normal              each                    normal
+                                  population/group
+What
+                                                          The paired
+should be                           Each group
+              The observations                            differences,
+checked for                         separately
+                                                          di = Xi1 − Xi2
+normality?
+              No                    No                    No
+              serious/influential   serious/influential   serious/influential
+Outliers
+              outliers in the       outliers within       outliers among the
+              observations          either group          paired differences    8/9
+               One-
+                            Independent Two-
+Assumption     Sample t-                             Paired t-Test
+                            Sample t-Test
+               Test
+                            Required for the
+Equal
+               Not          pooled two-sample t-
+population                                           Not applicable
+               applicable   test; not required for
+variances
+                            Welch's t-test
+                                                     Not an assumption.
+Nearly equal   Not          Not required. n1 and     The analysis is based
+sample sizes   applicable   n2 may be different      on the number of
+                                                     complete pairs
+                                                     Observations must be
+Pairing /      Not          Groups must not be
+                                                     meaningfully paired
+matching       applicable   paired or matched
+                                                     or matched
+
+
+
+
+                                                                             9/9
+
