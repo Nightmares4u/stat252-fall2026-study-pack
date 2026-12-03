@@ -1,0 +1,601 @@
+                                 Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+
+STAT 252 Homework 1 (69 marks) – Due Wednesday, September 23 by 9:59 pm
+
+For questions that state “SHOW ALL STEPS”, write all the steps of a hypothesis test or confidence interval as
+indicated below. For other questions that say do “NOT” show all steps, read the question carefully and follow
+the exact instructions regarding what is required.
+
+Whenever you are asked to “carry out the most appropriate test” and “SHOW ALL STEPS”:
+
+i)      Select the most appropriate hypothesis test and define the parameter(s) of interest, unless they are
+        already defined in the question.
+ii)     State clearly the null and alternative hypothesis in terms of the parameter(s).
+iii)    Calculate the test statistic, being sure to state its components (estimate and standard error).
+iv)     Calculate df. Determine the P-value for the test AND state the strength of the evidence against H0. State
+        whether P is less than or greater than alpha and, based on this comparison, decide whether to reject or
+        not reject H0. If the exact P-value is given in output, then report it as is. If not, then you must estimate
+        the P-value (within a range of values) using the appropriate statistical table.
+v)      Based on the research problem and referring to the significance level given, write a conclusion in words.
+
+Whenever you are asked to calculate a “confidence interval” and “SHOW ALL STEPS”:
+
+i)      State the critical value of the test statistic.
+ii)     Calculate the confidence interval, stating its components (estimate and standard error).
+iii)    Interpret the interval.
+
+Other: If you need to use the t-table and the t-distribution you need is NOT on the table, round your degrees
+of freedom DOWN to the nearest one.
+
+
+1. (Eight parts; 13 marks in total): An experiment was conducted to compare the effectiveness of two teaching
+   styles for instructing grade 12 mathematics students in a particular province. The individuals in the
+   experiment were grade 12 math students chosen from one particular high school. The students were
+   randomly assigned to the two treatment groups, each taught with a different teaching style, but by the same
+   teacher. After a three-week course, all students took an identical standardized exam, and their exam scores
+   were recorded.
+
+(a) (1 mark): Identify the study units.
+
+The grade 12 students who participated in the study.
+
+(b) (1 mark): What is the population of interest?
+
+All grade 12 math students in this particular province.
+
+(c) (2 marks): Identify the explanatory variable(s) and response variable(s) and state whether each is a
+    categorical or quantitative variable.
+
+The explanatory variable/factor is teaching style, which is a categorical variable with two categories (the two
+teaching styles). The response variable is exam score which is a quantitative variable.
+
+
+
+                                                                                                                  1
+                                Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+(d) (1 mark): What precaution was taken in order to control extraneous variables as much as possible?
+
+The two treatment groups were taught by the same teacher. Also, the two groups consisted of students from
+the same school to control for the educational environment and socio-economic factors.
+
+(e) (2 marks): Though no data set is given, state a parametric test and a nonparametric test that could be
+     applied for analysis based on the research design.
+
+Two-sample t-test for independent samples (parametric) or the Mann-Whitney U test (nonparametric
+equivalent).
+
+(f) (2 marks): Will it be possible to make population inferences, based on this study?
+
+No, since we do not have random selection from the population of interest. We only have data from grade 12
+math students at one particular high school. They are not necessarily representative of all grade 12 math
+students in this province.
+
+(g) (2 marks): Will it be possible to make causal inferences, based on this study? That is, can we conclude that
+     any difference in exam scores was caused by the difference in teaching styles?
+
+Yes, since we have random assignment to the treatment groups, we can conclude any possible differences in
+exam scores between the two groups were caused by the difference in teaching styles.
+
+(h) (2 marks): Is there any weakness in the way this experiment was conducted? If so, what is that weakness and
+     how could it have been corrected.
+
+The students were not randomly sampled from schools in the province and, therefore, the results do not
+represent the whole province. The study could have been improved by, for example, doing multistage sampling
+by first randomly sampling a few schools in the province and, secondly, randomly sampling students within each
+of the selected schools. Also, they could have improved the study by applying pre-test – post-test, that is giving
+each student a test at the beginning of the study and at the end to see the change in the score for each student.
+
+2. (Seven parts; 34 marks in total) Experiments on the Effects of Vit K2 on Blood Platelet Levels
+   Thrombocytopenia is a condition of having a blood platelet count less than 150 (in 1000 cells per microliter),
+   which can lead to unexpected bruising and nose bleeds. A team of researchers conducted experiments on
+   the effect of Vit K2 supplements on platelet counts in females.
+
+   Experiment 1
+   Out of a population of one thousand females having blood platelet counts less than 150, the researchers
+   randomly sampled 60 of them for this experiment. Then, they randomly assigned them to two groups (30 to
+   each group). The treatment group was given one Vit K2 capsule (90 mcg) daily. The control group was given
+   one placebo (of the same appearance) daily. After a period of one month, the blood platelet counts of all
+   participants were recorded. Analysis of the data resulted in the statistics shown below. Note: To answer
+   parts (a) – (c) below (related to Experiment 1), you may not need all of the statistics provided.
+
+        Difference between means: ( yTreatment − yControl ) = 113.4000 −107.3333 = 6.0667
+        Pooled standard deviation: s p = 19.8537
+
+        Mean difference: d =
+                                d = 182 = 6.0667
+                                 n      30
+        Standard deviation of the differences: sd = 26.5745
+                                                                                                                    2
+                              Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+
+
+
+(a) (4 marks) Based on the research design described in Experiment 1, what would be the most appropriate
+    hypothesis test to determine if Vit K2 treatment is effective in raising blood platelet counts? Explain why
+    you have chosen this test. State the assumptions for the test you have selected and verify that they are
+    met. (If you think the samples are independent, then assume equal variances.)
+
+     The most appropriate test would be the two-sample (or two-mean) t-test for independent samples,
+     specifically, the pooled t-test. This test assumes random sample and this assumption is met since the
+     participants were randomly selected from the population of interest and then randomly assigned to two
+     groups. Another assumption is that the two samples are independent, which is the case in this
+     experiment because there was no link or connection between the participants in the control group and
+     those in the treatment group. This test also requires that both population distributions are either
+     normal or both sample sizes are at least 30, according to the Central Limit Theorem. Since the sample
+     sizes are both 30, this assumption is met. The pooled t-test requires equal variance and, since the
+     samples are independent, then as stated in the question, equal variances are assumed. This test also
+     requires nearly equal sample sizes and, in this case, they are both exactly the same.
+
+(b) (6 marks) Carry out the most appropriate test, which you selected in part (a) (at the 1% significance level),
+    in order to determine if Vit K2 treatment is effective in raising blood platelet counts. SHOW ALL STEPS of
+    the hypothesis test.
+
+     H0 : Treatment = Control (Vit K2 treatment is not effective in raising blood platelet counts.)
+     H a : Treatment  Control (Vit K2 treatment is effective in raising blood platelet counts.)
+     Parameter: Treatment − Control                                                 (1 mark for hypotheses)
+     Estimate: ( yTreatment − yControl ) = 113.4000 −107.3333 = 6.0667
+     Standard error of the estimate of the difference between two means:
+                                   1 1             1 1
+             SE ( y1 − y2 ) = sp     +   = 19.8537   +   = 5.1262                     (1 mark for components)
+                                   n1 n2           30 30
+
+          Estimate − H 0 value ( y1 − y2 ) − 0 6.0667
+     t=                       =               =       = 1.183                         (1 mark for calculating t)
+             SE ( Estimate)     SE ( y1 − y2 ) 5.1262
+
+     df = n1 + n2 − 2 = 30 + 30 − 2 = 58  50
+     P-value: 0.10 < P < 0.15. There is weak evidence against H0.
+     Since P-value > α (0.01), do not reject H0.
+                                                         (2 marks for df, P-value, evidence, and decision)
+     Conclusion: At the 1% significance level, there is insufficient evidence to conclude that Vit K2 treatment
+     is effective in raising blood platelet counts.
+                                                                                   (1 mark for conclusion)
+
+
+
+
+                                                                                                                   3
+                                 Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+(c) (5 marks) Calculate a 95% confidence interval for the difference in mean blood platelet count between
+    the treatment and control groups (SHOW ALL STEPS). Based only on this confidence interval, conclude
+    whether there is a difference in mean blood platelet count between the treatment and control groups
+    and explain the logic of your answer.
+
+    For a 95% confidence interval, α = 1 – 0.95 = 0.05 and the critical value (CV) is:
+     CV = tn1 +n2 −2, /2 = t30+30−2,0.05/2 = t58,0.025  t50,0.025 = 2.009                (1 mark for CV)
+    Parameter: Treatment − Control
+
+    Estimate: ( yTreatment − yControl ) = 113.4000 −107.3333 = 6.0667
+    Standard error of the estimate of the difference between two means:
+             SE ( y1 − y2 ) = 5.1262 (calculated in part (b))     (0.5 marks for restating components)
+    Calculation of the confidence interval:
+             Estimate  CV  SE ( Estimate)
+              ( y1 − y2 )  tn1 +n2 −2, /2  SE ( y1 − y2 )
+              6.0667  2.009  5.1262
+              6.0667 10.2985
+              (−4.232,16.365)                                                 (1 mark for calculation of CI)
+    It is estimated with 95% confidence that the difference in mean blood platelet count between the
+    treatment and control groups is between -4.232 and 16.365.
+    OR
+    It is estimated with 95% confidence that the mean blood platelet count in the treatment group is
+    between 4.232 lower and 16.365 higher than the mean blood platelet count in the control group.
+                                                                                 (1 mark for interpretation)
+    Since this confidence interval contains 0, we can be 95% confident that there is insufficient evidence to
+    conclude that there is a difference in mean blood platelet count between the treatment and control
+    groups.
+                                                          (1.5 marks for stating no difference and the logic)
+
+NOTE: If students chose to analyze Experiment 1 (parts (a), (b), and (c)) based on paired samples, mark
+the question using the same marking guide as described above with calculated results below. Then dock
+5 marks from the total for these 3 parts. For example, if everything was done correctly, but based on
+paired samples, they should be awarded 10/15.
+(a) If the t-test for paired samples is selected, then the assumptions of this test are that there must be
+    paired random samples and that the differences between the paired observations must be normally
+    distributed or the paired sample size must be large, that is, at least 30.
+
+(b) Estimate: d =
+                      d = 182 = 6.0667
+                       n        30
+                                sd
+    SE(Estimate): SE (d ) =               = 26.5745
+                                              = 4.8518
+                                      n    30
+       Estimate − H 0 value d − 0 6.0667 − 0
+    t=                       =         =          = 1.250
+          SE ( Estimate)       SE (d )   4.8518
+    df = n − 1 = 30 − 1 = 29
+    P-value: 0.10 < P < 0.15. There is weak evidence against H0.
+    P-value > α (0.01), therefore do not reject H0.
+    Conclusion: At the 1% significance level, there is insufficient evidence to conclude that Vit K2 treatment
+    is effective in raising blood platelet counts.
+                                                                                                                 4
+                              Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+(c) CV = tn−1, /2 = t29,0.025 = 2.045
+     95% C.I.  6.0667  2.045  4.8518  (-3.855, 15.989)
+
+
+Experiment 2
+The researchers were not convinced that the results of the first experiment were reliable. Therefore, out of
+the same population of one thousand females having blood platelet counts less than 150, the researchers
+took a different random sample of 30 participants for a second experiment. This time, all individuals were
+given one Vit K2 capsule (90 mcg) daily for a period of one month. For each participant, blood platelet counts
+were recorded at the beginning of the experiment and again at the end of the experiment. Analysis of the
+data resulted in the statistics shown below. Note: To answer parts (d) – (f) below (related to Experiment 2),
+you may not need all of the statistics provided.
+
+     Difference between means: ( yFinal − yInitial ) = 112.0667 − 108.300 = 3.7667
+     Pooled standard deviation: s p = 19.9914
+
+     Mean difference: d =
+                              d = 113 = 3.7667
+                               n         30
+      Standard deviation of the differences: sd = 5.6366
+(d) (4 marks) Based on the research design described in Experiment 2, what would be the most appropriate
+    hypothesis test to determine if Vit K2 treatment is effective in raising blood platelet counts? Explain why
+    you have chosen this test. State the assumptions for the test you have selected and verify that they are
+    met. (If you think the samples are independent, then assume equal variances.)
+
+     The most appropriate test would be the paired-sample t-test. This test should be chosen because this
+     experiment is a paired design since it tests for the differences between initial and final blood platelet
+     counts on each participant. The assumptions of this test are that there must be a random sample, and
+     this is the case because the participants were randomly sample from the population. In addition, the
+     random samples must be paired, which is the case here because there is a link or connection between
+     the observations of blood platelet counts, since they were recorded on each individual participant at the
+     start and end of the experiment. Another assumption is that the differences between the paired
+     observations (or paired differences) must be normally distributed, or the paired sample size must be
+     large, that is, at least 30 (according to the Central Limit Theorem. In this study there are 30 paired
+     observations, so the assumption is met.
+
+(e) (6 marks) Carry out the most appropriate test, which you selected in part (d) (at the 1% significance
+    level), in order to determine if Vit K2 treatment is effective in raising blood platelet counts. SHOW ALL
+    STEPS of the hypothesis test.
+
+     H 0 : d = 0 (Vit K2 treatment is not effective in raising blood platelet counts.)
+     H a : d  0 (Vit K2 treatment is effective in raising blood platelet counts.)
+     Parameter: The mean difference, d = Final − Initial                           (1 mark for hypotheses)
+
+     Estimate: d =
+                      d = 113 = 3.7667
+                      n       30
+     Standard error of the estimate of the mean difference:
+                                       s
+             SE ( Estimate) = SE (d ) = d          = 5.6366        = 1.0291            (1 mark for components)
+                                               n              30
+
+                                                                                                                  5
+                              Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+
+
+          Estimate − H 0 value d − 0 3.7667 − 0
+     t=                       =         =        = 3.660                              (1 mark for calculating t)
+             SE ( Estimate)     SE (d )   1.0291
+
+         df = n − 1 = 30 − 1 = 29
+     P-value: P < 0.0005. There is extremely strong evidence against H0.
+     Since P-value < α (0.01), reject H0.             (2 marks for df, P-value, evidence, and decision)
+
+Conclusion: At the 1% significance level, there is sufficient evidence to conclude that Vit K2 treatment is
+effective in raising blood platelet counts.
+                                                                                  (1 mark for conclusion)
+
+(f) (5 marks) Calculate a 95% confidence interval for the difference in mean blood platelet count between
+    the final and initial observations (SHOW ALL STEPS). Based only on this confidence interval, conclude
+    whether there is a difference in mean blood platelet count between the observations taken at the
+    beginning of the experiment and the end of the experiment after taking Vit K2. Explain the logic of your
+    answer.
+
+     For a 95% confidence interval, α = 1 – 0.95 = 0.05 and the critical value (CV) is:
+     CV = tn−1, /2 = t30−1,0.05/2 = t29,0.025 = 2.045                                           (1 mark for CV)
+     Parameter: The mean difference,
+     Estimate: d = 3.7667
+     Standard error of the estimate of the mean difference: SE (d ) = 1.0291
+                                      (calculated in part (e))       (0.5 marks for restating components)
+     Calculation of the confidence interval:
+              Estimate  CV  SE ( Estimate)
+             d  tn−1, /2  SE (d )
+             3.7667  2.045 1.0291
+             3.7667  2.1045
+               (1.662,5.871)                                                 (1 mark for calculation of CI)
+     It is estimated with 95% confidence that the difference in mean blood platelet count between the final
+     and initial observations is between 1.662 and 5.871.
+
+     OR
+     It is estimated with 95% confidence that the mean blood platelet count after taking Vit K2 is between
+     1.662 lower and 5.871 higher than the mean blood platelet count at the start of the experiment.
+                                                                                 (1 mark for interpretation)
+     Since this confidence interval does NOT contain 0, we can be 95% confident that there is sufficient
+     evidence to conclude that there is a difference in mean blood platelet count between the observations
+     taken at the beginning of the experiment and the end of the experiment after taking Vit K2.
+                                                          (1.5 marks for stating a difference and the logic)
+
+
+
+
+                                                                                                                   6
+                                Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+
+
+
+NOTE: If students chose to analyze Experiment 2 (parts (d), (e), and (f)) based on independent samples,
+mark the question using the same marking guide as described above with calculated results below. Then
+dock 5 marks from the total for these 3 parts. For example, if everything was done correctly, but based
+on independent samples, they should be awarded 10/15.
+(d) If the t-test for independent samples is selected (specifically the pooled t-test), then the assumptions are
+    that there are two independent random samples, both samples come from normally distributed
+    populations or both sample sizes are large (at least 30), and, since the samples are independent, then as
+    stated in the question, equal variances are assumed.
+
+(e) Estimate: ( yFinal − yInitial ) = 112.0667 − 108.300 = 3.7667
+                                          1 1             1   1
+    SE(Estimate): SE ( y1 − y2 ) = s p      +   = 19.9914   +   = 5.16176
+                                          n1 n2           30 30
+        Estimate − H 0 value 3.7667 − 0
+    t=                        =             = 0.7297
+           SE ( Estimate)         5.16176
+     df = n1 + n2 − 2 = 30 + 30 − 2 = 58  50
+    P-value: 0.20 < P < 0.25. There is weak evidence against H0.
+    P-value > α (0.01), therefore do not reject H0.
+    Conclusion: At the 1% significance level, the data do not provide sufficient evidence to conclude that Vit
+    K2 treatment is effective in raising blood platelet counts.
+
+(f) CV = tn1 + n2 −2, /2 = t30+30−2,0.05/2 = t58,0.025  t50,0.025 = 2.009
+     95% C.I.  3.7667  2.009  5.16176  (-6.603, 14.137)
+
+(g) (4 marks) Did you get the same or different conclusions from the hypotheses tests you conducted in part
+    (b), based on Experiment 1, and part (e), based on Experiment 2. Provide possible reasons why you either
+    got the same conclusions or different conclusions.
+
+    Different conclusions are obtained in parts (b) and (e). One possible reason could be that these were
+    two separate experiments based on two different random samples.
+
+    However, another possible reason is that, in studies that have different experimental designs
+    (independent vs. paired), the paired-sample design is often more powerful in rejecting the null
+    hypothesis than a design based on two independent samples. In this study, it is likely that the variation
+    in blood platelet counts between participants was greater than the difference in platelet counts due to
+    treatment with Vit K2. The paired design tests only for the difference between paired observations and
+    thus eliminates the effect of variation between individuals.
+
+
+
+
+                                                                                                                7
+                                   Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+3.    (Three parts; 11 marks in total) Randomized experiments were performed on mice to determine
+     whether two forms of iron, Fe 3+ and Fe 4+ , are retained differently. From a population of 1000 mice, 36
+     mice were randomly selected and then randomly assigned to two groups of 18 mice, each group
+     receiving one of the two forms of iron. If one type is retained especially well, then it may be more useful
+     as a dietary supplement for humans. The mice were given the iron orally. The iron was radioactively
+     labeled so that the initial amount and the amount retained after a fixed time interval could be measured.
+     The measurements of interest are the percentage of iron retained (PIR) in each mouse after the time
+     period had elapsed. A natural log transformation was required. The following table gives the summary
+     statistics on a natural logged scale.
+
+
+
+
+a. (5 marks) Use the information in the above table to calculate a 99% confidence interval for the
+   difference in mean logged percentage of iron retained (LNPIR) between two types of iron.
+   Let group 1 be Fe3+ and group 2 Fe3+ . The variable Y represents the percentage of iron retained
+      (original scale). The variable Z will be ln Y , the log percentage of iron retained.
+      Parameter: ln Y1 − ln Y2 =  Z1 −  Z 2
+       Estimate : z1 − z2 = 1.1609 − 1.6801 = −0.5192                  (1 mark for correct estimate)
+
+
+                (n1 − 1) s12 + (n2 − 1) s22   (18 − 1)(0.585482 ) + (18 − 1)(0.464552 )
+      s p =                                =                                           = 0.528485
+                      n1 + n2 − 2                           18 + 18 − 2
+                                                         1 1               1 1
+        S .E.( Estimate) = S .E.( Z1 − Z 2 ) = s p         +   = 0.528485   +   = 0.17617
+                                                         n1 n2            18 18
+                                                                           (1 mark for correct standard error)
+
+       For 99% confidence,  = 0.01.
+        C.V . = tn*1 + n2 − 2, /2 = t34,0.005
+                                      *           *
+                                                t30,0.005 = 2.750            (1 mark for correct critical value)
+
+
+      (1 mark for correct C.I. calculation given the values above)
+      A 99% confidence interval for  Z1 −  Z 2 is:
+      Estimate  {C.V .  S .E.( Estimate)}
+       −0.5192  {2.750  0.17617}
+       −0.5192  0.48447
+       (−1.0037, −0.0347)
+
+      (1 mark for correct interpretation given the calculated interval above)
+      It is estimated with 99% confidence that the difference in average logged percentage of iron retained
+      between the two types of iron (Fe3+ vs. Fe4 + ) is between − 1.0037 and − 0.0347.
+
+                                                                                                                    8
+                             Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+
+
+
+b. (4 marks) Interpret the confidence interval in part (a) on the original scale.
+
+    (2 marks for the back-transformation)
+    By taking the antilog of the lower and upper bounds of the confidence interval in part (a),
+                                                                                              Median(Y1 )
+    we can interptet (e−1.0037 , e−0.0347 ) = (0.367, 0.966) as a 99% confidence interval for             .
+                                                                                              Median(Y2 )
+
+
+    (2 marks for some correct interpretation of the calculated interval above)
+    It is estimated with 99% confidence that the median percentage of iron retained in the Fe3+ group
+    is between 0.367 to 0.966 times the median percentage of iron retained in the Fe4+ group.
+    OR
+    It is estimated with 99% confidence that the median percentage of iron retained in the Fe3+ group
+    is between 36.7% to 96.6% of the median percentage of iron retained in the Fe4+ group.
+    OR
+    It is estimated with 99% confidence that the median percentage of iron retained in the Fe3+ group
+    is between 3.4% to 63.3% less than the median percentage of iron retained in the Fe4+ group.
+
+    Note: alternative solution on next page.
+
+c. (2 marks) Based on the confidence interval you found in part (b), after back transformation, would you
+   conclude that there is a difference between the median percentages of iron retained in the Fe3+ group
+   and the Fe4+ group (with 99% confidence)? Explain the logic of your answer.
+
+    After back transformation to the original scale, since the confidence interval, which is (0.367, 0.966) or
+    (1.0353, 2.728), does not contain 1, that means we can be 99% confident that there is a difference
+    between the median percentages of iron retained in the Fe3+ group and the Fe4+ group.
+
+
+
+
+                                                                                                                 9
+                                Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+        Alternatively, if the parameter was chosen to be ln Y2 − ln Y1 =  Z 2 −  Z1 , use the same grading scheme
+        with the following results:
+         Estimate : z2 − z1 = 0.5192
+
+
+         S .E.( Estimate) = 0.17617
+
+         C.V .  2.750
+
+        A 99% confidence interval for  Z 2 −  Z1 is: (0.0347,1.0037).
+
+
+        Then, we can interpret (e0.0347 , e1.0037 ) = (1.0353, 2.728) as a 99% confidence interval
+            Median(Y2 )
+        for             .
+            Median(Y1 )
+
+
+        It is estimated with 99% confidence that the median percentage of iron retained in the Fe4 + group
+        is between 1.0353 to 2.728 times the median percentage of iron retained in the Fe3+ group.
+        OR
+        It is estimated with 99% confidence that the median percentage of iron retained in the Fe4 + group
+        is between 103.53% to 272.80% of the median percentage of iron retained in the Fe3+ group.
+        OR
+        It is estimated with 99% confidence that the median percentage of iron retained in the Fe4 + group
+        is between 3.53% to 172.80% more than the median percentage of iron retained in the Fe3+ group.
+
+
+
+
+4. (11 marks) A behavioral psychologist wanted to compare university students with nonstudents with respect
+   to the number of hours per week they spend watching TV. She took a random sample of 10 university
+   students that were 20-25 years old and a random sample of 13 people within the same age group who were
+   not students but were employed, obtaining the data shown below regarding the number of hours they
+   watch TV per week. Below the data set, there is information provided about these two distributions.
+
+   At the 10% significance level, perform the most appropriate test to determine where there is a difference
+   between university students and nonstudents with respect to the number of hours per week they spend
+   watching TV. For this test, based on the information provided below, be sure to explain your reasons for
+   choosing the particular test you selected, quoting specific P-values shown below. Also, verify that the
+   assumptions are met for the selected test.
+
+
+
+
+                                                                                                               10
+                                Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+
+
+
+              Hours per week spent watching TV
+             Students               Nonstudents
+                0                         0
+                0                         0
+                0                         0
+                1                         2
+                2                         3
+                3                         8
+                3                        18
+                4                        19
+                5                        22
+                6                        26
+                                         27
+                                         29
+                                         30
+
+                                                              Students                  Nonstudents
+      Shapiro-Wilk test for normality on the original data    P = 0.3301                P = 0.02958
+      Shapiro-Wilk test for normality on the logged data      P = 0.1051                P = 0.00883
+      Shape of the distribution                               Slightly right skewed     Right skewed
+
+Selecting the most appropriate test
+According to just the research design, a two-sample t-test for independent samples could be appropriate.
+Although the distribution for “students” is slightly right skewed, the Shapiro-Wilk test for normality shows that
+the distribution fits the assumption of normality, both on the original data (P = 0.3301, which is greater than an
+alpha of 0.05) and on the logged data (P = 0.1051, also greater than 0.05). However, the distribution for
+“nonstudents” is right skewed and the Shapiro-Wilk test shows that the distribution does not fit the assumption
+of normality, neither on the original data (P = 0.02958, which is less than an alpha of 0.05) nor on the logged
+data (P = 0.00883, also less than 0.05). Also, sample sizes are less than 30 so we cannot apply the Central Limit
+Theorem. Therefore, the two-sample t-test cannot be performed unless both groups are either normal or
+lognormal.
+
+[Note: Since one of the assumptions is violated, there is no need to check other assumptions.]
+
+Therefore, the Mann-Whitney U test should be selected. The assumptions are met since the samples are
+random and independent and the shapes of the two distributions are similar enough (both right-skewed).
+                                                                                                 (4 marks)
+Performing the test
+Ho: There is no difference between the distributions for university students and nonstudents with respect to the
+     number of hours per week they spend watching TV [Or there is no difference in the median number of
+     hours per week watching TV between university students and nonstudents.]
+Ha: There is a difference between the distributions for university students and nonstudents with respect to the
+     number of hours per week they spend watching TV [Or there is a difference in the median number of hours
+     per week watching TV between university students and nonstudents.]                          (1 mark)
+
+
+
+
+                                                                                                                11
+                                  Statistics 252 – 2026 Fall – Homework # 1 – Solutions
+
+
+
+                Hours per week spent watching TV
+       Students      Rank       Nonstudents      Rank
+          0           3.5             0           3.5
+          0           3.5             0           3.5
+          0           3.5             0           3.5
+          1            7              2           8.5
+          2           8.5             3           11
+          3           11              8           16
+          3           11             18           17
+          4           13             19           18
+          5           14             22           19
+          6           15             26           20
+                                     27           21
+                                     29           22
+                                     30           23
+      Sum            90.0
+        M = 90.0                                                                          (2 marks for ranking)
+               n (1 + n1 + n2 )
+           M− 1
+        Z=             2
+            n1n2 (1 + n1 + n2 )
+                    12
+                      10(1 + 10 + 13)
+                90.0 −
+                              2         90.0 − 120
+        Z=                            =            = −1.8605  −1.86             (1.5 marks for calculating Z)
+                 (10)(13)(1 + 10 + 13) 16.124516
+                          12
+
+Examining the Z-table, P = (0.0314 x 2) = 0.0628
+There is moderate evidence against Ho.
+Since P < α (0.10), reject Ho.                              (1.5 marks for P-value, evidence, and decision)
+
+Conclusion: At the 10% significance level, the data provide sufficient evidence to conclude that there is a
+difference between the distributions for university students and nonstudents with respect to the number of
+hours per week they spend watching TV [Or there is a difference in the median number of hours per week
+watching TV between students and nonstudents.]
+                                                                                  (1 marks for conclusion)
+NOTE: If students sum up the second column, they will get: M = 186.0
+              13(1 + 13 + 10)
+      186.0 −
+                     2          186.0 − 156
+ Z=                           =             = 1.8605  1.86 with the same P-value and conclusion.
+        (13)(10)(1 + 13 + 10) 16.124516
+                 12
+
+
+
+
+                                                                                                                  12
+
