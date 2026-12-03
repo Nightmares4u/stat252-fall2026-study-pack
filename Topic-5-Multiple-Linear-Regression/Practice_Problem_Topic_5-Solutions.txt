@@ -1,0 +1,312 @@
+Practice Problem Topic 5: Multiple Linear Regression
+
+Continuing on the Theme of Different Factors/Variables Affecting Blood Pressure
+
+Do age, gender, and interaction (explanatory variables) have an effect on blood pressure
+(response variable)?
+
+Do age (in years), gender (coded as: gender = 1 for females, and gender = 0 for males), and the
+interaction between age and gender have an effect on systolic blood pressure (SBP) (in mmHg)?
+Measurements are based on a random sample of 24 people (12 females and 12 males) between the
+ages of 50 and 79. Use the analysis shown in the SPSS output below (with some values missing), to
+answer parts (a) – (d). All assumptions are met for the required analysis. [This is a hypothetical data set,
+but it is patterned after real data collected by Canadian Health Measures Survey, 2009 to 2011.]
+
+
+     Age          Gender                        SBP
+   (years)      (F=1,M=0)     Interaction     (mm Hg)
+          50             1             50           107
+          52             1             52           110
+          55             1             55           115
+          58             1             58           112
+          60             1             60           114
+          63             1             63           121
+          65             1             65           127
+          67             1             67           122
+          70             1             70           124
+          72             1             72           128
+          76             1             76           136
+          79             1             79           132
+          50             0              0           114
+          52             0              0           117
+          55             0              0           118
+          58             0              0           121
+          60             0              0           119
+          63             0              0           117
+          65             0              0           119
+          67             0              0           123
+          70             0              0           118
+          72             0              0           123
+          76             0              0           125
+          79             0              0           122
+
+
+
+
+                                                      1
+                             Age Residual Plot                                    Gender Residual Plot
+                        10                                                       10
+            Residuals
+
+
+
+
+                                                                     Residuals
+
+
+
+
+                         5                                                        5
+                         0                                                        0
+                             0             50              100                        0   0.5            1   1.5
+                        -5                                                       -5
+                                           Age                                                  Gender
+
+
+
+               10        Interaction Residual
+                                  Plot
+Residuals
+
+
+
+
+                   0
+                         0       20   40         60   80   100
+            -10
+                                      Interaction
+
+
+
+                                                                 2
+                            Model Summary
+                                           Adjusted R               Std. Error of the
+ Model              R       R Square         Square                      Estimate
+ 1                  .933a          .871                  .852                    2.589
+ a. Predictors: (Constant), Interaction, Age, Gender
+
+
+Model 1:
+
+                                                  ANOVAa
+ Model                       Sum of Squares              df           Mean Square                F          Sig.
+ 1          Regression                 905.244                  3               301.748          45.007     <.001b
+            Residual                   134.089                 20                 6.704
+            Total                    1039.333                  23
+ a. Dependent Variable: SBP
+ b. Predictors: (Constant), Interaction, Age, Gender
+
+
+                                                          Coefficientsa
+                              Unstandardized              Stand.
+                                Coefficients              Coeff.                                     95.0% Confidence Interval for B
+ Model                         B          Std. Error          Beta          t             Sig.        Lower Bound         Upper Bound
+ 1    (Constant)              102.987            5.413                    19.025            <.001             91.696          114.279
+      Age                          .261           .084                     3.111             .006                  .086          .436
+      Gender                   -42.129           7.655                     -5.503           <.001            -58.098           -26.160
+      Interaction                  .675           .119                     5.688            <.001                  .427          .922
+      (Age*gender)
+ a. Dependent Variable: SBP
+
+
+
+
+(a) Find the standard error of the model.
+
+     Standard error of the model is:
+                                 SS ERROR       134.089
+         ˆ = MS ERROR =                     =              = 6.70445 = 2.58930
+                                n − ( p + 1)   24 − (3 + 1)
+
+
+
+
+                                                                     3
+(b) What percentage of variation in blood systolic blood pressure (SBP) is explained by this regression
+    model? (Determine the adjusted percentage.)
+
+         SST = SSR + SSE = 905.244 + 134.089 = 1039.333
+
+              SST 1039.333                                   SS ERROR     134.089
+      MST =       =            = 45.188391       MS ERROR =             =             = 6.70445
+             n −1      24 − 1                               n − ( p + 1) 24 − (3 + 1)
+               MSE         6.70445
+     2
+    Radj = 1−       = 1−             = 1 − 0.148367 = 0.85163
+               MST       45.188391
+
+Therefore, 85.2% of the variation in SBP is explained by the regression model.
+
+
+
+(c) Find the predicted blood systolic blood pressure (SBP) for an individual who is 60 years old and
+    female. Then, determine a 95% prediction interval for all single observation responses of SBP at the
+    given values of the predictor variables. Note: SE(Fit) = 0.816. Show ALL steps.
+
+
+The point estimate for the SBP an individual who is 60 years old and female is:
+“Fit” = ŷ = 102.987 + 0.261(60) – 42.129 (1) + 0.675(60)(1) = 117.018 mmHg
+
+At df = n − (k + 1) = 24 − (3 + 1) = 20 , t /2 = t0.05/2 = t0.025 = 2.086
+
+        The endpoints of the prediction interval are:
+                  yˆ  t /2  ˆ 2 + [SE ( Fit )]2
+                 117.018  2.086  (2.58930) 2 + (0.816) 2
+                 117.018  2.086  6.70445 + 0.665856
+                 117.018  2.086  2.71483
+                 117.018  5.6631
+                 (111.355, 122.681) mmHg
+
+We can be 95% confident that the prediction interval for all single observation responses of SBP at the
+given values of the predictor variables is between 111.36 and 122.68 mmHg.
+
+
+
+
+                                                        4
+(d) Suppose the systolic blood pressure (SBP) for an individual who is 60 years old and female (as given
+    in part (c)) was actually 110 mmHg. What is the residual or error of this observation? Is this observed
+    (actual) blood hemoglobin of this woman within the prediction interval you calculated in part (c)? Does
+    it have to be within the prediction interval? Explain.
+
+Residual = actual – predicted = yi − yˆ (determined in part (c))
+           = 110 – 117.018 = -7.018 mmHg
+
+No, the actual value of blood hemoglobin level was NOT within the prediction interval calculated in part
+(c). However, it does not have to be within the prediction interval because we are only 95% confident that
+it will be within that interval.
+
+
+(e) For this part of the question, refer to the SPSS output at the start of this question as well as any of the
+    output below. Note: You will NOT need to use all of the tables. At the 5% significance level, perform
+    the most appropriate test, to determine whether gender and/or the interaction between gender and
+    age have an effect on systolic blood pressure (SBP), after accounting for age.
+    Show ALL steps.
+
+Model 1:  ( SBP | age, gender ,interaction) =  0 + 1age +  2 gender + 3 (age  gender )
+Model 2:  ( SBP | age, gender ) =  0 + 1age +  2 gender
+Model 3:  ( SBP | age) =  0 + 1age
+Model 4:  ( SBP | gender ) =  0 +  2 gender
+
+Model 1: [Note: The SPSS output for Model 1 is given at the start of this question]
+
+
+Model 2:
+                                              ANOVAa
+ Model                    Sum of Squares           df          Mean Square          F              Sig.
+ 1         Regression               688.305                2           344.153      20.589          <.001
+           Residual                 351.028              21            16.7156
+           Total                   1039.333              23
+ a. Dependent Variable: SBP
+ b. Predictors: (Constant), Age, Gender
+
+
+                                           Coefficientsa
+                                                                   Standardized
+                          Unstandardized Coefficients              Coefficients
+ Model                         B              Std. Error              Beta              t           Sig.
+ 1         (Constant)           81.423              6.101                            13.345           <.001
+           Age                      .598                .094                 .810       6.389         <.001
+           Gender                  1.000            1.669                    .076           .599          .556
+ a. Dependent Variable: SBP
+
+
+
+
+                                                               5
+Model 3:
+
+
+                                                ANOVAa
+Model                    Sum of Squares              df          Mean Square           F              Sig.
+1          Regression                 682.305                1           682.305      42.044           <.001
+           Residual                   357.028              22             16.229
+           Total                     1039.333              23
+a. Dependent Variable: SBP
+b. Predictors: (Constant), Age
+
+
+                                             Coefficientsa
+                                                                     Standardized
+                         Unstandardized Coefficients                 Coefficients
+Model                            B              Std. Error              Beta               t           Sig.
+1          (Constant)             81.923              5.955                            13.757            <.001
+           Age                        .598                .092                 .810        6.484         <.001
+a. Dependent Variable: SBP
+
+
+Model 4:
+
+                                                ANOVAa
+Model                    Sum of Squares              df          Mean Square           F              Sig.
+1          Regression                   6.000                1              6.000      0.128             .724
+           Residual                  1033.333              22             46.970
+           Total                     1039.333              23
+a. Dependent Variable: SBP
+b. Predictors: (Constant), Gender
+
+
+                                             Coefficientsa
+                                                                     Standardized
+                         Unstandardized Coefficients                 Coefficients
+Model                            B              Std. Error              Beta               t           Sig.
+1          (Constant)            119.667              1.978                            60.486            <.001
+           Gender                    1.000            2.798                    .076            .357          .724
+a. Dependent Variable: SBP
+
+
+
+
+                                                                 6
+>>>>>>>>>>
+Solution for (e):
+H0:  2 = 3 = 0 (Reduced model) Gender and/or the interaction have no effect on SBP.
+   OR:  ( SBP | age) =  0 + 1age (Model 3)
+Ha: At least one of the i  0, i = 2,3 (Full model model)
+   OR:  ( SBP | age, gender ,interaction) =  0 + 1age +  2 gender + 3 (age  gender ) (Model 1)
+         df E (reduced ) = n − ( p + 1) = 24 − (1 + 1) = 22
+         df E ( full ) = n − ( p + 1) = 24 − (3 + 1) = 20
+            [ SSE (reduced ) − SS E ( full )] [df E (reduced ) − df E ( full )]
+       F=
+                                  SSE ( full ) / df E ( full )
+            [357.028 − 134.089] [22 − 20] 222.939 / 2 111.4695
+         =                                        =             =               = 16.626
+                        134.089 / 20                    6.70445   6.70445
+F-distribution, with df = [ Extra df , df ERROR ( Full )] = [Number of selected i ' s, n − ( p + 1)] = (2, 20)
+P-value: P < 0.001, which provides extremely strong evidence against the null hypothesis.
+Since P < α (0.05), reject H0
+
+Conclusion: At the 5% significance level, the data provide sufficient evidence to conclude that gender
+and/or the interaction between gender and age have an effect on systolic blood pressure (SBP), after
+accounting for age.
+
+(f) For this part of the question, refer to the four models defined in part (e) and any of the SPSS output
+    shown above. At the 5% significance level, perform the most appropriate test, to determine whether
+    the interaction between gender and age has an effect on systolic blood pressure (SBP), after
+    accounting for age and gender. Show ALL steps.
+
+H0: 3 = 0 (Reduced model) Interaction has no effect on SBP.
+   OR:  ( SBP | age, gender ) =  0 + 1age +  2 gender (Model 2)
+Ha:  3  0 (Full model model)
+   OR:  ( SBP | age, gender ,interaction) =  0 + 1age +  2 gender + 3 (age  gender ) (Model 1)
+         df E (reduced ) = n − ( p + 1) = 24 − (2 + 1) = 21
+         df E ( full ) = n − ( p + 1) = 24 − (3 + 1) = 20
+            [ SSE (reduced ) − SS E ( full )] [df E (reduced ) − df E ( full )]
+       F=
+                                  SSE ( full ) / df E ( full )
+            [351.028 − 134.089] [21 − 20] 216.939 /1
+         =                                        =            = 32.357464  32.357
+                       134.089 / 20                    6.70445
+F-distribution, with df = [ Extra df , df ERROR ( Full )] = [Number of selected i ' s, n − ( p + 1)] = (1, 20)
+P-value: P < 0.001, which provides extremely strong evidence against the null hypothesis.
+Since P < α (0.05), reject H0
+Conclusion: At the 5% significance level, the data provide sufficient evidence to conclude that the
+interaction between gender and age has an effect on systolic blood pressure (SBP), after accounting for
+                          F and compare it with the Full Model Table of Coefficients:
+age and gender. [Note: Take
+  F = 32.357464 = 5.688 = t for testing the slope of the interaction term in the full MLR model.]
+>>>>>>>>
+
+
+                                                        7
+
