@@ -1,0 +1,561 @@
+                           Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+STAT 252 Homework 2 (57 marks) – Due Wednesday, October 14 by 9:59 pm
+
+For questions that state, “SHOW ALL STEPS”, write all the steps of a hypothesis test or confidence
+interval as indicated below. For other questions that say do “NOT” show all steps, read the question
+carefully and follow the exact instructions regarding what is required.
+
+Whenever you are asked to “carry out the most appropriate test” and “SHOW ALL STEPS”:
+
+i)      Select the most appropriate hypothesis test and define the parameter(s) of interest (unless the
+        parameters are defined in the question).
+ii)     State clearly the null and alternative hypothesis in terms of the parameter(s).
+iii)    Calculate the test statistic being sure to state its components (estimate and standard error).
+iv)     Calculate df. Determine the P-value for the test AND state the strength of the evidence against
+        H0. State whether P is less than or greater than alpha and, based on this comparison, decide
+        whether to reject or not reject H0. If the exact P-value is given in output, then report it as is. If
+        not, then you must estimate the P-value (within a range of values) using the appropriate
+        statistical table.
+v)      Based on the research problem and referring to the significance level given, write a conclusion in
+        words.
+
+Whenever you are asked to calculate a “confidence interval” and “SHOW ALL STEPS”:
+
+i)      State the critical value of the test statistic.
+ii)     Calculate the confidence interval, stating its components (estimate and standard error).
+iii)    Interpret the interval.
+
+Other: If you need to use the t-table and the t-distribution you need is NOT on the table, round your
+degrees of freedom DOWN to the nearest one.
+
+
+
+Question 1 (Seven parts; 36 marks in total) The managers in a certain shopping mall wanted to compare
+the sales of 5 clothing stores (A, B, C, D, and E) in the mall, particularly on Saturdays. They determined
+the total daily sales (in thousands of dollars) of each store on 6 randomly selected Saturdays during the
+year. Assume all the assumptions for the required analyses are satisfied. Use the SPSS output in Tables
+1-3 below to answer parts (a) to (g).
+
+Parameters are defined as follows:
+        A = the mean of total sales per day in Store A
+         B = the mean of total sales per day in Store B
+        C = the mean of total sales per day in Store C
+         D = the mean of total sales per day in Store D
+         E = the mean of total sales per day in Store E
+
+
+
+
+                                                     1
+                             Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+
+
+Table 1: Summary statistics of sales (in 1000’s of $ per day) for the five stores.
+
+                                                  Descriptives
+Sales
+                                                                          95% Confidence Interval for Mean
+Store            N        Mean         Std. Deviation      Std. Error     Lower Bound       Upper Bound
+Store A              6      1.883                 .4262          .1740             1.436                2.331
+Store B              6      1.783                 .5382          .2197             1.219                2.348
+Store C              6      1.183                 .3869          .1579               .777               1.589
+Store D              6      1.333                 .5750          .2348               .730               1.937
+Store E              6        .900                .4147          .1693               .465               1.335
+Total                30     1.417                 .5784          .1056             1.201                1.633
+
+
+
+Table 2: The overall ANOVA table for comparison of mean sales between the five stores.
+
+                                              ANOVA
+Sales
+                      Sum of Squares         df           Mean Square          F            Sig.
+Between Groups                   4.083               4           1.0208        4.542          .006779
+Within Groups                    5.618             25             .2247
+Total                            9.702             29
+
+
+
+
+                                                             2
+                              Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+
+
+Table 3: The results of Tukey multiple comparisons for pairwise difference in mean sales between stores.
+
+                                            Multiple Comparisons
+Dependent Variable: Sales
+Tukey HSD
+                          Mean Difference                                      95% Confidence Interval
+(I) Index1   (J) Index1          (I-J)            Std. Error       Sig.      Lower Bound    Upper Bound
+Store A      Store B                     .1000         .2737          .996          -.704            .904
+             Store C                     .7000         .2737          .110          -.104           1.504
+             Store D                     .5500         .2737          .291          -.254           1.354
+             Store E                     .9833*        .2737          .011           .180           1.787
+Store B      Store A                     -.1000        .2737          .996          -.904            .704
+             Store C                     .6000         .2737          .215          -.204           1.404
+             Store D                     .4500         .2737          .485          -.354           1.254
+             Store E                     .8833*        .2737          .026           .080           1.687
+Store C      Store A                     -.7000        .2737          .110         -1.504            .104
+             Store B                     -.6000        .2737          .215         -1.404            .204
+             Store D                     -.1500        .2737          .981          -.954            .654
+             Store E                     .2833         .2737          .837          -.520           1.087
+Store D      Store A                     -.5500        .2737          .291         -1.354            .254
+             Store B                     -.4500        .2737          .485         -1.254            .354
+             Store C                     .1500         .2737          .981          -.654            .954
+             Store E                     .4333         .2737          .521          -.370           1.237
+Store E      Store A                 -.9833*           .2737          .011         -1.787           -.180
+             Store B                 -.8833*           .2737          .026         -1.687           -.080
+             Store C                     -.2833        .2737          .837         -1.087            .520
+             Store D                     -.4333        .2737          .521         -1.237            .370
+*. The mean difference is significant at the 0.05 level.
+
+
+
+
+                                                               3
+                              Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+(a) (5 marks) At the 5% significance level, carry out the most appropriate test to determine if there is
+    any difference in mean sales between the five stores. SHOW ALL STEPS.
+
+Solution:
+Parameters:  A ,  B , C ,  D ,  E (stated in the question), k = 5, n = 30
+H 0 :  A =  B = C =  D =  E (One-mean model)
+   There is no difference in mean sales between the five stores.
+H a :  A , B , C ,  D ,  E (Five-mean model)
+    Not all mean sales are equal for the five groups. (Or there is a difference in mean sales between at
+    least two of the five stores.)
+                                                                            (1 mark for hypotheses)
+
+        MSBetween    SSTreatments / (k − 1) MSTreatments    4.083 / (5 − 1) 1.02075
+F0* =             or                       =             =                 =        = 4.542
+        MSError       SSError / (n − k )     MSError       5.618 / (30 − 5) 0.22472
+                                                                (1.5 marks for calculating the test statistic)
+
+df = (k – 1, n – k) = (4, 25) OR The test statistic is an Fnk−−k1 = F254 distribution.
+                                   (              )
+P-value: 0.005 < P < 0.01 OR P F254  4.542  (0.005,0.01)
+There is very strong evidence against H0.
+Since P < α (0.05), reject H0.                                                                     (1.5 marks)
+
+Conclusion:
+At the 5% significance level, the data provide sufficient evidence to conclude that there is a difference in
+mean sales between at least two of the five stores.
+                                                                                           (1 mark)
+
+
+(b) (1 mark) What is the best estimate for the common or pooled standard deviation of the 5 populations?
+
+                                                 SS Error   5.618
+    ˆ = s p = MSWithin or MS Error =                     =        = 0.22472 = 0.474046
+                                                  n−k       30 − 5
+
+
+(c) (2 marks) Based on the SPSS output for Tukey’s multiple comparisons performed at the 95%
+    confidence level (Table 3), construct a means comparisons diagram to illustrate the results.
+
+        Means Comparisons Diagram
+         Store E      Store C                  Store D            Store B                Store A
+          0.900        1.183                    1.333              1.783                  1.883
+
+
+
+
+                                                           4
+                            Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+(d) (10 marks) At the 95% confidence level, perform the Bonferroni method of multiple comparisons to
+    determine which pairs of stores have different mean sales. SHOW ALL STEPS, including compilation
+    of the results in a matrix and giving the conclusion both in a means comparisons diagram and in
+    words. Note: You only have to calculate the margin of error once since sample sizes are equal for all
+    groups.
+
+                                                           k (k − 1) 5(5 − 1)
+        Number of multiple comparisons (m) is: m =                   =          = 10
+                                                               2          2
+                                                                   0.05
+        Individual comparison-wise error rate is:  I = F =              = 0.005
+                                                              m      10
+        Critical value of t at df = n – k = 30 – 5 = 25 for  I /2 = 0.0025 is: t25,0.0025 = 3.078
+                                                                                                 (2 marks)
+        Since n1 = n2 = n3 = n4 = n5 = 6 , the margin of error for all comparisons is:
+
+
+                                     1 1
+        MEij = tn−k , I /2  MS E     +
+                                     ni n j
+        MS E = SSE / (n − k ) = 5.618 / (30 − 5) = 0.22472
+                                      1 1
+        ME = 3.078  0.22472           + = 3.078  0.474046  0.577350 = 0.842                   (2 marks)
+                                      6 6
+
+        i −  j  0 , if yi − y j  MEij           Matrix                                       (2 marks)
+
+
+                                 A                    B                  C                  D                E
+                A
+                B         0.100 < 0.842
+                C         0.700 < 0.842       0.600 < 0.842
+                D         0.550 < 0.842       0.450 < 0.842       0.150 < 0.842
+                E         0.983 > 0.842*      0.883 > 0.842*      0.283 < 0.842      0.433 < 0.842
+
+
+        Means Comparisons Diagram
+        Store E      Store C                Store D            Store B            Store A
+         0.900        1.183                  1.333              1.783              1.883
+
+
+                                                                                                 (2 marks)
+
+    Conclusion in words: It is estimated with 95% confidence that there is insufficient evidence of a
+    difference in mean sales between Stores E, C and D, nor between C, D, B, and A. All other pairs of
+    means can be declared different.
+                                                                                          (2 marks)
+
+
+
+
+                                                          5
+                            Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+(e) (2 marks) Compare the means comparisons diagrams you constructed in parts (c) and (d). Do they
+    show the same results? Regardless of whether they show the same or different result, state whether
+    they could have shown different results, explaining the reasons for potential differences.
+
+The means comparisons diagrams in parts (c) and (d) show the same results. However, potentially they
+could have shown different results. The reason is that the Bonferroni method calculates an individual
+comparison-wise error rate by dividing the overall error rate by the number of comparisons. This results
+in wider confidence intervals than the Tukey method. Since the Tukey method does not calculate
+individual error rate, it gives shorter confidence intervals. Thus, the Bonferroni method is more
+conservative, while the Tukey method is more precise. This can sometimes lead to the Bonferroni
+method not showing a difference between some means, while the Tukey method might show a
+difference.
+
+(f) (8 marks) The managers of the mall were interested in comparing the sales of Stores A and B, which
+    are on the west side of the mall near the food court, with the sales of Stores C and D, which are on
+    the east side of the mall. Develop a linear combination (contrast) to test the hypothesis that there is
+    a difference in the mean sales between Stores A and B (combined) in comparison with Stores C and D
+    (combined). Then, test this contrast at the 5% significance level. SHOW ALL STEPS.
+
+                        (  A +  B ) ( C +  D )
+                    =               −
+                              2             2
+                        1        1       1      1
+                    =  A +  B − C −  D                                                (1 mark)
+                        2        2       2      2
+                   H0 :  = 0                Ha :   0                                    (0.5 marks)
+                        1        1      1       1
+                   ˆ = y A + yB − yC − yD
+                        2        2      2       2
+                             1            1          1   1
+                          = (1.883) + (1.783) − (1.183) − (1.333) = 0.575                  (1 mark)
+                             2            2          2   2
+                   C12 C22        C2
+  SE (ˆ ) = s p      +    + ... + k                                      (sp was calculated in part (b))
+                   n1 n2          nk
+
+
+                         (1/ 2) 2 (1/ 2) 2 (−1/ 2) 2 ( −1/ 2) 2
+         = 0.474046              +        +         +           = (0.474046)(0.408248) = 0.193528
+                            6        6        6          6
+                                                                                           (2 mark)
+                                ˆ − 0 0.575 − 0
+        The t-statistic is: t =         =         = 2.971                          (1 mark)
+                                SE (ˆ ) 0.193528
+        df = n − k = 30 − 5 = 25
+        P-value: (0.0025 < P < 0.005) x 2 = (0.005 < P < 0.01). There is very strong evidence against H0.
+        Since P < α (0.05), reject H0.                                              (1.5 marks)
+
+    At the 5% significance level, the data provide sufficient evidence to conclude that there is a
+    difference in the mean sales between Stores A and B (combined) in comparison with Stores C and D
+    (combined).                                                                   (1 mark)
+
+
+                                                     6
+                             Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+(g) (8 marks) Store E is at the far northern end of the mall away from the busy area. Develop a linear
+    combination (contrast) to test the hypothesis that there is a difference in the mean sales between
+    Store E (by itself) in comparison with Stores A and B (combined). Then, test this contrast at the 5%
+    significance level. SHOW ALL STEPS of the hypothesis test.
+
+                      (E ) ( A + B )
+                  =        −
+                        1         2
+                            1      1
+                  = E −  A − B                          (1 mark)
+                            2      2
+                 H0 :  = 0             Ha :   0                                        (0.5 marks)
+                            1     1
+                 ˆ = yE − y A − yB
+                            2     2
+                                    1          1
+                        = (0.900) − (1.883) − (1.783) = −0.933     (1 mark)
+                                    2          2
+                         C12 C22         Ck2
+        SE (ˆ ) = s p      +    + ... +                                  (sp was calculated in part (b))
+                         n1 n2           nk
+                                        (1)2 (−1/ 2) 2 (−1/ 2) 2
+                         = 0.474046         +         +          = (0.474046)(0.5) = 0.237023
+                                          6     6         6
+                                                                                          (2 mark)
+                                 ˆ − 0 −0.933 − 0
+       The t-statistic is: t =           =         = −3.936                               (1 mark)
+                                 SE (ˆ ) 0.237023
+       df = n − k = 30 − 5 = 25
+       P-value: (P < 0.0005) x 2 = (P < 0.001). There is extremely strong evidence against H0.
+       Since P < α (0.01), reject H0.                                                    (1.5 marks)
+
+   At the 5% significance level, the data provide sufficient evidence to conclude that there is a
+   difference in the mean sales between Store E (by itself) in comparison with Stores A and B
+   (combined).                                                                            (1 mark)
+
+
+
+
+                                                     7
+                           Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+Question 2 (Two parts; 9 marks in total) The managers of the mall, mentioned in Question 1, wanted to
+compare sales on Saturdays and Sundays in just 3 of the stores (A, B, and E). They determined the total
+daily sales (in thousands of dollars) for each of Stores A, B, and E on 6 randomly selected Saturdays and
+6 randomly selected Sundays during the year. This resulted in a comparison of 6 groups, which are
+defined in the parameters as listed below. Therefore, there are 6 groups X 6 randomly selected days, so
+sample size (n) = 36. Assume all the assumptions for the required analyses are satisfied. Use the SPSS
+output in Tables 1-3 below to answer parts (a) and (b).
+
+Parameters are defined as follows:
+        A− Sa = the mean of total sales per day in Store A on Saturdays
+         A− Su = the mean of total sales per day in Store A on Sundays
+         B − Sa = the mean of total sales per day in Store B on Saturdays
+         B − Su = the mean of total sales per day in Store B on Sundays
+         E − Sa = the mean of total sales per day in Store E on Saturdays
+         E − Su = the mean of total sales per day in Store E on Sundays
+
+Table 1: The overall ANOVA table for comparison of mean sales between the six groups.
+                                       ANOVA
+Sales
+                    Sum of Squares       df        Mean Square        F          Sig.
+Between Groups                7.692            5      1.538444        7.219 0.000153
+Within Groups                 6.393           30      0.213111
+Total                        14.086           35
+
+Table 2: ANOVA table for comparison of mean sales between Saturdays and Sundays (ignoring the
+different stores).
+                                       ANOVA
+Sales
+                    Sum of Squares       df        Mean Square        F          Sig.
+Between Groups                0.934            1      0.934444        2.416 0.129373
+Within Groups                13.151           34      0.386797
+Total                        14.086           35
+
+Table 3: ANOVA table for comparison of mean sales between Stores A, B, and E (ignoring whether it is
+Saturday or Sunday).
+                                         ANOVA
+Sales
+                    Sum of Squares       df        Mean Square        F           Sig.
+Between Groups                6.749            2      3.374444      15.178    0.0000212
+Within Groups                 7.337           33      0.222323
+Total                        14.086           35
+
+                                                     8
+                                       Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+(a) (7 marks) At the 5% significance level, perform the most appropriate test, showing all steps, to
+    determine whether there is a difference in mean sales between Saturdays and Sundays, after
+    accounting for the different stores.
+
+Solution:
+If there is no difference in mean sales between Saturdays and Sundays at Store A, then:  A− Sa =  A− Su
+If there is no difference in mean sales between Saturdays and Sundays at Store B, then:  B − Sa =  B − Su
+If there is no difference in mean sales between Saturdays and Sundays at Store E, then:  E − Sa =  E − Su
+                                                        (The above is not required for full marks)
+H 0 :  A− Sa =  A− Su and  B − Sa =  B − Su and  E − Sa =  E − Su
+           [Reduced model: Three-mean model]
+H a :  A− Sa ,  A− Su ,  B − Sa ,  B − Su ,  E − Sa ,  E − Su
+        [Full model: Six-mean model]                                                  (1 mark)
+Using the ANOVA table for comparison of all six means (full model) (Table 1)
+And the ANOVA table for comparison of year of study (reduced model) (Table 3), we get:
+            df E ( full ) = n − k = 36 − 6 = 30
+          df E (reduced ) = n − k = 36 − 3 = 33
+           [ SSE (reduced ) − SS E ( full )] [df E (reduced ) − df E ( full )]
+      F=
+                               SSE ( full ) / df E ( full )
+           [7.337 − 6.393] [33 − 30] 0.944 / 3 0.314667
+         =                              =               =            = 1.477                      (3 marks)
+                    6.393 / 30              0.2131          0.2131
+F-distribution, with df = [ Extra df , df E ( Full )] = [df E (reduced ) − df E ( full ), n − k ]
+                     df = [(n − 3) − (n − 6), n − 6] = [(36 − 3) − (36 − 6),36 − 6] = [3,30] (1 mark)
+Thus, 0.10 < P < 0.25, which provides weak evidence against the null hypothesis.
+Since P > α (0.05), do not reject H0.                                                            (1 mark)
+
+Conclusion: At the 5% significance level, the data do not provide sufficient evidence to conclude that
+there is a difference in mean sales between Saturdays and Sundays, after accounting for the different
+stores.                                                                                   (1 mark)
+
+
+
+(b) (2 marks) Suppose a pooled t-test was performed to test for the difference in mean sales between
+    Saturdays and Sundays. What would be the df, the t-statistic and the exact P-value?
+
+This t-test would be testing the same thing as the F-test shown in the SPSS output in Table 2, which also
+tests for the difference in mean sales between Saturdays and Sundays. Therefore, the required values
+can be obtained from that table. The df of the t-test would be the same as the denominator df of that F-
+test, that is, df = n − k = 36 − 2 = 34 . The t-statistic would be t =          F = 2.416 = 1.554 , with an
+exact P-value of P = 0.129373 as shown in Table 2.
+
+
+
+
+                                                                      9
+                              Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+
+Question 3 (12 marks): Green Sea Turtles are generally quite slow swimmers. However, a few learn to
+swim very fast, creating outliers in swimming speeds. Below is a table of data showing the swimming
+speeds of random samples of Green Sea Turtles in three countries and histograms illustrating the three
+distributions. Below that are the results of the Shapiro-Wilk, first based on the original data and, second,
+based on natural log transformed data (ln). At the 10% significance level, perform the most appropriate
+test to determine whether there is a difference in swimming speeds of the sea turtles between the three
+countries. For this test, be sure to explain your reasons for choosing the particular hypothesis test that
+you selected, quoting specific P-values shown below. Also, verify that the assumptions are met for the
+test you select.
+
+
+                              Green Sea Turtle swimming speeds (km/day)
+               Cuba                            Nicaragua                                 Costa Rica
+                5.5                               25.6                                       1
+               23.8                                 2                                        2
+                9.7                                 1                                      14.2
+               11.4                                 1                                       8.7
+                0.5                                1.5                                      4.7
+                3.6                                2.3
+               15.3
+                1.3
+
+
+
+                        Cuba                                                      Nicaragua
+                                                         6
+                                                         5
+                                                         4
+                                                         3
+                                                         2
+                                                         1
+                                                         0
+                                                                  [1, 7.15]   (7.15, 13.3]   (13.3, 19.45]   (19.45, 25.6]
+
+                   (6.325,…                  (17.975,…
+    [0.5, 6.325]                (12.15,…
+
+
+                   Costa Rica
+  2.5
+    2
+  1.5
+    1
+  0.5
+    0
+        [1, 4.3]   (4.3, 7.6] (7.6, 10.9] (10.9, 14.2]
+
+
+
+
+                                                             10
+                               Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+Normality tests based on Original Data
+                                          Tests of Normality
+                                 Kolmogorov-Smirnova                                       Shapiro-Wilk
+           Country         Statistic        df                Sig.           Statistic          df                Sig.
+Speed      CostaRic             .203                  5         .200*             .922                    5          .540
+           Cuba                 .166                  8         .200*             .925                    8          .476
+           Nicaragu             .464                  6        <.001              .545                    6        <.001
+*. This is a lower bound of the true significance.
+a. Lilliefors Significance Correction
+
+Normality tests based on Logged Data
+                                          Tests of Normality
+                                   Kolmogorov-Smirnova                                      Shapiro-Wilk
+             Country         Statistic           df            Sig.            Statistic             df            Sig.
+lnSpeed      CostaRic              .158                   5          .200*           .968                     5          .864
+             Cuba                  .184                   8          .200*           .934                     8          .550
+             Nicaragu              .343                   6          .026            .743                     6          .017
+*. This is a lower bound of the true significance.
+a. Lilliefors Significance Correction
+
+
+
+
+Selecting the most appropriate test
+According to just the research design, single-factor ANOVA would be appropriate. However, the original
+data do not fit the assumption of normality as indicated by the fact that the Shapiro-Wilk test gives P-
+values less than 0.05 for Nicaragua (P < 0.001). The data for Nicaragua are also not lognormal since the
+Shapiro-Wilk test for logged data gives P = 0.017 (< 0.05). Even any one of the populations is not normal
+or lognormal, ANOVA cannot be performed. Also, we cannot apply the Central Limit Theorem since all
+sample sizes are less than 30.
+
+Therefore, the Kruskal-Wallis test should be selected. The assumptions are met since the samples are
+random and independent, all sample sizes are at least 5, and the shapes of the three distributions are
+similar enough (all right-skewed) as indicated by the histograms.
+
+
+
+
+                                                                 11
+                           Statistics 252 – Homework # 2 Solutions – Fall 2026
+
+
+Performing the test
+Ho: There is no difference in swimming speeds of the sea turtles between the three countries.
+Ha: There is a difference in swimming speeds of the sea turtles between the three countries.
+
+                          Cuba                        Nicaragua                    Costa Rica
+                          Speed          Rank         Speed       Rank             Speed         Rank
+                                   5.5     12                25.6    19                      1       3
+                                  23.8     18                   2    7.5                     2      7.5
+                                   9.7     14                   1     3                   14.2      16
+                                  11.4     15                   1     3                    8.7      13
+                                   0.5      1                 1.5     6                    4.7      11
+                                   3.6     10                 2.3     9
+                                  15.3     17
+                                   1.3      5
+  Sum of ranks ( R j )                      R1 = 92                  R2 =47.5                      R3=50.5
+  Sample size ( n j )                            8                             6                          5
+
+        n = 8 + 6 + 5 = 19
+                             2
+               12 k R j
+        H=            − 3(n + 1)
+             n(n + 1) j =1 n j
+              12        922 47.52 50.52 
+        H=                  +     +        − 3(19 + 1)
+           19(19 + 1)  8     6     5 
+            = (0.0315789)(1944.091667) – 60 = 1.392
+
+df = k – 1 = 3 – 1 = 2 Examining the Chi-square table, P > 0.20
+There is weak evidence against H0. P > α (0.10), therefore do not reject H0.
+
+Conclusion: At the 10% significance level, the data do not provide sufficient evidence to conclude that
+there is a there is a difference in swimming speeds of the sea turtles between the three countries.
+
+
+
+
+                                                      12
+
