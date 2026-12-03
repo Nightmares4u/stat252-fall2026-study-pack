@@ -1,0 +1,423 @@
+                                       Statistics 252 – Course Outline – Fall 2026
+
+                     University of Alberta – Department of Mathematical and Statistical Sciences
+                             STATISTICS 252 – INTRODUCTION TO APPLIED STATISTICS II
+                         Stat 252 Canvas Website: https://canvas.ualberta.ca/courses/36087
+
+                                The term runs from September 1 to December 8, 2026
+                  All times mentioned in the Syllabus are according to Mountain Standard Time (MT)
+
+ Section      Class Time           Room          Instructor      Office Hours*                Email
+ A1           MWF 1000–1050        CCIS L1-140   Wagner, G       Cameron Library 3-03         gmwagner@ualberta.ca
+                                                                 MWF: 1130-1230               gmwagner@ualberta.ca
+ C1           TR 1100–1220         CCIS 1-160    Wagner, G
+                                                                 T: 1230-1300
+                                                                 UCOMMON 1-180                agronah@ualberta.ca
+ B1           MWF 1300-1350        CCIS 1-140    Agronah, M.
+                                                                 MW: 1015-1215
+ Lab Coordinator: Kowalski, M.                                                                kowalski@ualberta.ca
+
+*Office Hours: If the specified times do not work for you, send an email to your instructor and a time can be set up
+that works for you and your instructor.
+
+Email Rules:
+   1) Please put “Stat 252” in the subject line.
+   2) Emails must be sent from your ualberta account (emails not sent using your ualberta email will likely be
+       treated as suspect and probably deleted).
+   3) Please allow for up to 48 hours for email replies.
+
+Course Delivery: All lectures and exams will be conducted in-person in the classroom/exam room.
+
+Calendar Description: Units 3, Approved Hours 3-0-0. Methods in applied statistics including regression techniques,
+analysis of variance and covariance, and methods of data analysis. Applications are taken from Biological, Physical
+and Social Sciences, and Business. Prerequisite: One of STAT 141, 151, 161, 235 or SCI 151. Notes: (1) Credit can be
+obtained in at most one of STAT 252, 319, 337 or 341, or AREC 313. (2) This course may not be taken for credit if
+credit has already been obtained in STAT 368 or 378.
+Prerequisite: One of STAT 141, 151, 161, 235 or SCI 151. Stat 252 students are assumed to have a good
+understanding of the pre-requisite material.
+
+Course Objectives and Expected Learning Outcomes:
+This course provides an extension of statistical methods discussed in Stat 141/151/161 with additional focus on study
+design and data production. Statistical inferences with corresponding measures of uncertainty will be examined for a
+variety of real-world problems. In particular, one-way and two-way analysis of variance with linear regression will be
+discussed in detail. A recent version of SPSS software will be used in lectures and/or labs. The lab component uses
+real data and scenarios extracted from news articles, and journals to reinforce the statistical concepts discussed in
+lectures.
+
+Learning Materials:
+Online notes and practice exams/materials will be posted on the Canvas website. These cover the necessary
+material and include important examples that we will cover in class to demonstrate application of the material. No
+textbook is required. However, it is important that you print off the notes and bring them to class (or optionally,
+download the notes to your laptops or iPads) and we will work through and write out the examples together to
+promote active learning which will enable you to gain a thorough understanding of all the concepts and their
+application.
+
+       Course Outline Policy: Policy about course outlines can be found in §23.4(2) of the University Calendar.        1
+      Copyright: Department of Mathematical and Statistical Sciences, Faculty of Science, University of Alberta.
+                                     Statistics 252 – Course Outline – Fall 2026
+
+
+
+Syllabus: The following is a breakdown of the tentative topics we will cover (including the estimated number of
+classes needed to cover each topic).
+
+  Topic Description                                MWF         TR
+  1     Intro + Design Concepts                     2           1
+  2     Inferences for One or Two                   5           4
+        Populations
+  3     Inferences for Several Populations           7          5
+  4     Simple Linear Regression                     6          5
+  5     Multiple Linear Regression                   7          5
+  6     Two-Factor ANOVA                             6          4
+        Final Review                                 2          2
+
+Grade Assessment:
+   Lab Assignments (4)        10%     See Canvas for the lab assignments and full details.
+   Homework (5)               10%     See Canvas for the homework assignments and full details.
+   Midterm Exam        15% or 30%     The midterm will be 90-minute consolidated exam for all Sections (A1, B1, &
+                                      C1) to be held on Saturday, October 31, 2:30-4:00 pm (more information on
+                                      the venue and seating arrangements will be available before the midterm).
+   Final Exam            65% or 50% A 180-minute consolidated exam. Date and time are TBD. (See Beartracks to
+                                    confirm the date, time, and location of the final exam.)
+
+Final score (100%): Your final score will be a weighted average of all course components. There will be two weighting
+schemes used for the two lecture exams (midterm and final) to calculate the final score given as follows:
+        1) Midterm (30%), Final (50%),
+        2) Midterm (15%), Final (65%).
+Your final score will be the higher of the two scores.
+
+Marking Policy: Your final grade will be determined based on your overall score out of 100. Here is the tentative
+distribution that will be used to assign grades (depending on the actual results, the grades may be adjusted to
+account for unusual grade distributions):
+  Score                   < 50 50-        53-     56-    60-    65-     70-      75-     80-    85-     90-     95-
+                                  52      55      59     64     69      74       79      84     89      94      100
+  Grade                   F       D       D+      C-     C      C+      B-       B       B+     A-      A       A+
+  Grade Point Value       0.0     1.0     1.3     1.7    2.0    2.3     2.7      3.0     3.3    3.7     4.0     4.0
+              Grades are unofficial until approved by the Department and/or Faculty offering the course.
+
+Note: The overall mark for homework assignments will be calculated by dividing the sum of all marks that you
+earned from the 5 assignments by the sum of the total possible marks. Likewise, the overall mark for lab assignments
+will be calculated by dividing the sum of all marks that you earned from the 4 assignments by the sum of the total
+possible marks.
+
+
+
+
+    Course Outline Policy: Policy about course outlines can be found in §23.4(2) of the University Calendar.          2
+   Copyright: Department of Mathematical and Statistical Sciences, Faculty of Science, University of Alberta.
+                                       Statistics 252 – Course Outline – Fall 2026
+Exams:
+• Midterm Exam: The midterm (covering Topics 1-3, inclusive) will be a 90-minute exam to be held on Saturday,
+   October 31, 2:30-4:00 pm. The format of the midterm exam will be part short answer and part long answer.
+   More details will be available closer to the exam.
+• Final Exam: The final exam will be a 180-minute exam. Date and time are TBD (see Beartracks to confirm the
+   date, time, and location). The final exam will be part short answer and part long answer. More details will be
+   available closer to the exam. The final exam is cumulative. The Registrar sets the time, date and place of the
+   final exam.
+• Midterm and Final Exam Rules (Conduct): The midterm exam and final exam are CLOSED book exams. Exams
+    will be done in person (NOT online). You will be provided with the necessary formula sheets, tables, and SPSS
+    output. A copy of the formula sheet and tables can be found on Canvas. You must bring your own NON-
+    PROGRAMMABLE calculator (you cannot use a programmable calculator, even if you clear the memory). You are
+    not permitted to share a calculator. All other electronic equipment is prohibited. Your student photo I.D. is
+    required at exams to verify your identity. Once the exam has started, students must remain in the exam room
+    until at least 30 minutes have elapsed. Students will not be allowed to begin an examination after it has been in
+    progress for 30 minutes. In such a case, students may apply for a deferred examination if there was a valid
+    reason for being late. All cell phones must be turned off and stored in your bags. Also, do not wear smart
+    watches or smart glasses during exams.
+
+Assignments:
+• Homework Assignments (10%): You will have 5 homework assignments. See the Canvas course website for the
+   assignments, due dates, and solutions. Questions may come from a variety of sources. SPSS output will be
+   provided if necessary. When answering questions, be as clear and precise as possible. Show all your work to
+   receive full credit for a solution. Single numerical answers (unless indicated) will not receive any marks. All
+   questions must be submitted according to the question numbers shown on Assign2. You must submit your
+   assignments online via Assign2 by 9:59 pm (Mountain Standard Time) on their respective due dates.
+
+   Due Dates: Sept. 23, Oct. 14, Oct. 28, Nov. 20, and Nov. 30
+
+• Labs and Lab Assignments (10%): https://canvas.ualberta.ca/courses/25056
+  - You can find all the lab instructions, assignments, data files, due dates, solutions, and all other general information
+     on the Canvas website (there is no lab manual).
+  - The labs will be completed using SPSS. You can access SPSS in several computer labs throughout campus. A schedule
+     of times that are booked for Stat 252 will be posted.
+  - Introductory Lab (self study): You can find an introduction to SPSS in the lab section on Canvas. All students must
+     work through the Introductory Lab Instructions. Videos are available to further help your understanding in using
+     SPSS. Students are not to submit anything from this introduction.
+  - There are 4 type-written lab assignments.
+  - Lab assignments will be submitted online via Assign2.
+  - For each lab, you will be given a dataset, and you will be required to use SPSS to generate appropriate statistical
+     output. You will then use that output to answer the questions given in the lab assignment.
+  - Before you start working on the lab assignment problems, you should first familiarize yourself with the relevant
+     lecture material and go through the lab instructions corresponding to the lab assignment.
+  - It is your responsibility to keep a backup of your work.
+  - All labs are due by 9:59 pm (Mountain Standard Time) on their respective due dates.
+  - You MUST do your own work! http://www.stat.ualberta.ca/statslabs/ethicalconduct/index.htm
+  - For each lab there will be instructional videos posted for you to go over on your own to get started.
+  - Lab Help Sessions: In the week the lab is due there will be several drop-in help sessions. Please see the course
+     schedule on Canvas for the dates of the help sessions. The schedule with specific times is posted on Canvas.
+
+   Due Dates: Sept. 28, Oct. 20, Nov. 3, and Nov. 26
+     Course Outline Policy: Policy about course outlines can be found in §23.4(2) of the University Calendar.            3
+    Copyright: Department of Mathematical and Statistical Sciences, Faculty of Science, University of Alberta.
+                                    Statistics 252 – Course Outline – Fall 2026
+   Submitting Lab and Homework Assignments: Submit your lab assignments and homework assignments online via
+   Assign2 by 9:59 pm (Mountain Standard Time) on their respective due dates.
+   *** Late assignments will not be accepted.
+   *** The labs and the homework assignments are not short. Please do not expect to be able to complete an
+   assignment in a single day.
+
+Access to Representative Evaluative Material
+Practice Midterms and Practice Final Exams will be posted on Canvas. Instructors will also post Practice Problems and
+include examples in the notes that are similar to the homework assignments and exams.
+
+Missed Components: http://www.registrar.ualberta.ca/files/What_to_do_when_you_are_sick%5B1%5D.pdf
+Term Exams and Assignments: There are no deferred term exams or term assignments. A student who cannot write
+a term examination or complete an assignment due to incapacitating illness, severe domestic affliction or other
+compelling reasons can apply for an excused absence. If approved, the weight of a midterm exam will be transferred
+to the final exam, while the weight of missed assignments will be transferred to the other corresponding
+assignments, that is, the weight of a missed lab will be transferred to the other lab assignments and the weight of a
+missed homework assignment will be transferred to the other homework assignments. To apply for an excused
+absence, a student must inform the instructor within two working days following the scheduled date of the term
+work or term exam missed, or as soon as the student is able, having regard to the circumstances underlying the
+absence. In all cases, instructors may request adequate documentation to substantiate the reason for the absence at
+their discretion.
+
+Missed Term Work or Final Exam Due to Non-medical Protected Grounds (e.g., religious beliefs):
+When a term assessment or final exam presents a conflict based on non-medical protected grounds, students must
+apply to the Academic Success Centre for accommodations via their Register for Accommodations website. Students
+can review their eligibility and choose the application process specific for Accommodations Based on Non-medical
+Protected Grounds.
+It is imperative that students review the dates of all course assessments upon receipt of the course syllabus and
+apply AS SOON AS POSSIBLE to ensure the timely application of the accommodation. Students who apply later in the
+term may experience unavoidable delays in the processing of the application, which can affect the accommodation.
+
+Deferred Final Examination:
+A student who cannot write the final examination due to incapacitating illness, severe domestic affliction, or other
+compelling reasons can apply for a deferred final examination. Such an application must be made to the student's
+home Faculty Office within two working days of the missed exam and must be supported by appropriate
+documentation or a Statutory Declaration (see calendar on Attendance). Deferred examinations are a privilege and
+not a right; there is no guarantee that a deferred examination will be granted. The Faculty may deny deferral
+requests in cases where less than 50% of term work has been completed. Misrepresentation of facts to gain a
+deferred examination is a serious breach of the Student Academic Integrity Policy.
+The deferred final exam will be held on Saturday, 9 January 2027. The time and location of the deferred exam are
+TBA. Students must carry their photo ID.
+
+Re-evaluation of Term Work: Requests for any re-evaluation of term work (midterm and assignments) should be
+made as soon as possible after they are marked and no later than the last day of classes.
+
+Reexamination: A student who writes the final examination and fails the course may apply for a re-examination. Re-
+examinations are rarely granted in the Faculty of Science. Re-examinations are governed by university-wide
+Academic Regulations and Faculty of Science Academic Regulations. Misrepresentation of facts to gain a re-
+examination is a serious breach of the Student Academic Integrity Policy.
+
+    Course Outline Policy: Policy about course outlines can be found in §23.4(2) of the University Calendar.           4
+   Copyright: Department of Mathematical and Statistical Sciences, Faculty of Science, University of Alberta.
+                                     Statistics 252 – Course Outline – Fall 2026
+
+Student Responsibilities:
+
+Academic Integrity and Student Conduct
+The University of Alberta is committed to the highest standards of academic integrity and honesty, as well as
+maintaining a learning environment that fosters the safety, security, and the inherent dignity of each member of the
+community, ensuring students conduct themselves accordingly. Students are expected to be familiar with the
+standards of academic honesty and appropriate student conduct, and to uphold the policies of the University in this
+respect.
+
+Students are particularly urged to familiarize themselves with the provisions of the Student Academic Integrity Policy
+and the Student Conduct Policy, and avoid any behaviour that could potentially result in suspicions of academic
+misconduct (e.g., cheating, plagiarism, misrepresentation of facts, participation in an offence) and non-academic
+misconduct (e.g., discrimination, harassment, physical assault). Academic and non-academic misconduct are taken
+very seriously and can result in suspension or expulsion from the University.
+
+All students are expected to consult the Academic Integrity website for clarification on the various academic
+offences. All forms of academic dishonesty are unacceptable at the University. Unfamiliarity of the rules,
+procrastination or personal pressures are not acceptable excuses for committing an offence. Listen to your
+instructor, be a good person, ask for help when you need it, and do your own work -- this will lead you toward a path
+to success. Any academic integrity concern in this course will be reported to the College of Natural and Applied
+Sciences. Suspected cases of non-academic misconduct will be reported to the Office of Student Success and
+Experience (formerly the Office of the Dean of Students). The College, Faculty, and Dean of Students are committed
+to student rights and responsibilities, and adhere to due process and administrative fairness, as outlined in the
+Student Academic Integrity Policy and the Student Conduct Policy. Please refer to the policies for details on
+inappropriate behaviours and possible sanctions.
+
+The College of Natural and Applied Sciences (CNAS) has created an Academic Integrity for CNAS Students website.
+Website content includes the importance of academic integrity, examples of academic misconduct & possible
+sanctions, and the academic misconduct & appeal process. Students can also access this material as an online, self-
+directed Canvas course and complete assessments to test their knowledge.
+
+"Integrity is doing the right thing, even when no one is watching." -- C.S. Lewis
+
+Contract Cheating and Misuse of University Academic Materials or Other Assets:
+Contract cheating describes the form of academic dishonesty where students get academic work completed on their
+behalf, which they then submit for academic credit as if they had created it themselves.
+
+Contract cheating may or may not involve the payment of a fee to a third party, who then creates the work for the
+student.
+Examples include:
+    1. Getting someone to write an essay or research paper for you.
+    2. Getting someone to complete your assignment or exam for you.
+    3. Posting an essay, assignment or exam question to a tutorial or study website; the question is answered by a
+        “content expert”, then you copy it and submit it as your own answer.
+    4. Posting your solutions to a tutorial/study website, public server or group chat and/or copying solutions that
+        were posted to a tutorial/study website public server or group chat.
+    5. Sharing your login credentials to the course management system (e.g. Canvas) and allowing someone else to
+        complete your assignment or exam remotely.
+
+
+    Course Outline Policy: Policy about course outlines can be found in §23.4(2) of the University Calendar.          5
+   Copyright: Department of Mathematical and Statistical Sciences, Faculty of Science, University of Alberta.
+                                       Statistics 252 – Course Outline – Fall 2026
+    6. Using an artificial intelligence bot or text generator tool to complete your essay, research paper, assignment
+       or exam solutions for you (without the instructor’s permission).
+    7. Using an online grammar checker to “fix” your essay, research paper, assignment or exam solutions for you
+       (without the instructor’s permission).
+
+Contract cheating companies thrive on making students believe that they cannot succeed without their help; they
+attempt to convince students that cheating is the only way to succeed.
+
+Uploading the instructor's teaching materials (e.g., course outlines, lecture slides, assignment, or exam questions,
+etc.) to tutorial, study, or note-sharing websites or public servers is a copyright infringement and constitutes the
+misuse of University academic materials or other assets. Receiving assignment solutions or answers to exam
+questions from an unauthorized source puts you at risk of receiving inaccurate information.
+
+
+AI Use is Not Permitted in Assessed Work
+This course fosters the knowledge, critical, and affective skills that are essential to your development as, for example,
+a clinical caseworker. To achieve the course learning outcomes, you will need to practice and demonstrate these
+skills without substantive assistance from others or GenAI.
+
+Important: You are welcome to use AI tools as personal learning supports. However AI use is prohibited in assessed
+work, including pass/fail assignments, discussion boards, graded assignments and exams. Failure to abide by this
+guideline may be considered an act of cheating and a violation as outlined in the relevant sections of the University
+of Alberta Student Academic Integrity Policy.
+
+
+Collaboration on Assignments: http://www.osja.ualberta.ca/Students/AppropriateCollaboration.aspx
+Every term there are several students who receive academic penalties for copying assignments. Here are some tips
+to avoid copying on assessments:
+    1) Do not write down something that you cannot explain to your instructor.
+   2) When you are helping other students, avoid showing them your work directly. Instead, explain your solution
+   verbally. Allowing your work to be copied is also considered as inappropriate collaboration.
+   3) It is possible that verbally discussing the solution in too much detail may result in written responses that are
+   too similar. Try to keep discussions at a general or high level.
+   4) If you find yourself reading another student's solution, do not write anything down. Once you understand how
+   to solve the problem, remove the other person's work from your sight and then write up the solution to the
+   question yourself. Looking back and forth between someone else's paper and your own paper is almost certainly
+   copying and considered inappropriate collaboration.
+   5) If the instructor or TA writes down part of a solution in order to help explain it to you or the class, you cannot
+   copy it and hand it in for credit. Treat it the same way you would treat another student's work with respect to
+   copying, that is, remove the explanation from your sight and then write up the solution yourself.
+   6) There is often more than one way to solve a problem. Choose the method that makes the most sense to you
+   rather than the method that other students happen to use. If none of the ideas in your solution are your own,
+   there is a good chance it will be flagged as copying.
+
+
+
+
+     Course Outline Policy: Policy about course outlines can be found in §23.4(2) of the University Calendar.              6
+    Copyright: Department of Mathematical and Statistical Sciences, Faculty of Science, University of Alberta.
+                                      Statistics 252 – Course Outline – Fall 2026
+
+Accommodations for Students:
+In accordance with the University of Alberta’s Accommodation Policy and Discrimination and Harassment Policy,
+accommodation support is available to eligible students who encounter limitations or restrictions to their ability to
+perform the daily activities necessary to pursue studies at a post-secondary level due to medical conditions and/or
+non-medical protected grounds. Accommodations are coordinated through the Academic Success Centre, and
+students can learn more about eligibility on the Register for Accommodations website.
+
+It is recommended that students apply AS SOON AS POSSIBLE in order to ensure sufficient time to complete
+accommodation registration and coordination. Students are advised to review and adhere to published deadlines for
+accommodation approval and for specific accommodation requests (e.g., exam registration submission deadlines).
+Students who request accommodations less than a month in advance of the academic term for which they require
+accommodations may experience unavoidable delays or consequences in their academic programs, and may need to
+consider alternative academic schedules.
+
+Academic Success Centre:
+The Academic Success Centre provides professional academic support to help students strengthen their academic
+skills and achieve their academic goals. Individual advising, appointments, and group workshops are available all year
+around in the areas of Accessibility, Communication, Learning, and Writing Resources. Modest fees apply for some
+services.
+
+Faculty of Science Student Services:
+The Faculty of Science Student Services office is located on the main floor of the Centennial Centre for
+Interdisciplinary Sciences (CCIS). This office can assist with the planning of Your Academics, and provide information
+related to Student Life & Engagement, Internship & Careers, and Study Abroad opportunities. Please visit Advising for
+more information about what Faculty Academic Advisors in the Student Services Office can assist you with.
+
+Student Success Centre: Students who require additional help in developing strategies for better time management,
+study skills or examination skills should contact the Student Success Centre (2-300 Students’ Union Building).
+
+Cell Phones: Cell phones are to be turned off during lectures, labs, and seminars. Cell phones are not to be brought
+to exams (you cannot use your cell phone as a calculator).
+
+Recording and/or Distribution of Course Materials: Audio or video recording, digital or otherwise, of lectures, labs,
+seminars or any other teaching environment by students is allowed only with the prior written consent of the
+instructor or as a part of an approved accommodation plan. Student or instructor content, digital or otherwise,
+created and/or used within the context of the course is to be used solely for personal study, and is not to be used or
+distributed for any other purpose without prior written consent from the content author(s).
+
+Learning and Working Environment:
+The Faculty of Science is committed to ensuring that all students, faculty, and staff are able to work and study in
+an environment that is safe and free from discrimination and harassment. It does not tolerate behaviour that
+undermines that environment. This includes virtual environments and platforms.
+If you are experiencing harassment, discrimination, fraud, theft or any other issue and would like to get confidential
+advice, please contact any of these campus services:
+     ● Office of Safe Disclosure & Human Rights: A safe, neutral and confidential space to disclose concerns about
+         how the University of Alberta policies, procedures or ethical standards are being applied. They provide
+         strategic advice and referral on matters such as discrimination, harassment, duty to accommodate and
+         wrong-doings. Disclosures can be made in person or online using the Online Reporting Tool.
+
+
+     Course Outline Policy: Policy about course outlines can be found in §23.4(2) of the University Calendar.            7
+    Copyright: Department of Mathematical and Statistical Sciences, Faculty of Science, University of Alberta.
+                                       Statistics 252 – Course Outline – Fall 2026
+    ●   University of Alberta Protective Services: Peace officers dedicated to ensuring the safety and security of U of
+        A campuses and community. Staff or students can contact UAPS to make a report if they feel unsafe,
+        threatened, or targeted on campus or by another member of the university community.
+    ●   Office of the Student Ombuds: A confidential and free service that strives to ensure that university processes
+        related to students operate as fairly as possible. They offer information, advice, and support to students,
+        faculty, and staff as they deal with academic, discipline, interpersonal, and financial issues related to student
+        programs.
+    ●   Office of the Dean of Students: They can assist students in navigating services to ensure they receive
+        appropriate and timely resources. For students who are unsure of the support they may need, are concerned
+        about how to access services on campus, or feel like they may need interim support while you wait to access a
+        service, the Dean of Students office is here to help.
+
+Feeling Stressed, Anxious, or Upset?
+It's normal for us to have different mental health experiences throughout the year, particularly as we adjust to
+returning to campus as we move through a pandemic. Know that there are people who want help. You can reach out
+to your friends and access a variety of supports available on and off campus at the Need Help Now webpage or by
+calling the 24-hour Distress Line: 780-482-4357 (HELP).
+Student Self-Care Guide:
+This Self-Care Guide, originally designed by the Faculty of Native Studies, has broader application for use during
+students’ learning. It provides some ideas and strategies to consider that can help navigate emotionally challenging
+or triggering material.
+
+
+Land Acknowledgement:
+The University of Alberta acknowledges that we are located on Treaty 6 territory, and respects the histories,
+languages, and cultures of First Nations, Métis, Inuit, and all First Peoples of Canada, whose presence continues to
+enrich our vibrant community.
+
+
+    Apps@UAlberta: All students are given a <CCID>@ualberta.ca e-mail address. This e-mail address is available to
+    the course instructor who may distribute relevant course information or announcements via e-mail. The
+    University regularly communicates with students via e-mail. Check your UAlberta e-mail regularly or forward it to
+    an e-mail address that you check regularly. If you use e-mail to communicate with your instructor, you must use
+    your UAlberta account. This is to protect your privacy: if a non-UAlberta account is used, there is no way for the
+    instructor to verify the identity of the sender.
+
+Policy about course outlines can be found in Course Requirements, Evaluations Procedures and Grading of the
+University Calendar.
+
+Disclaimer:
+Any typographical errors in this Course Outline are subject to change and will be announced in class. The date of the
+final examination is set by the Registrar and takes precedence over the final examination date reported in this
+syllabus.
+
+
+
+
+    Course Outline Policy: Policy about course outlines can be found in §23.4(2) of the University Calendar.            8
+   Copyright: Department of Mathematical and Statistical Sciences, Faculty of Science, University of Alberta.
+
