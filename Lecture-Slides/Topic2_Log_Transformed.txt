@@ -1,0 +1,553 @@
+                                       Practice Problems
+
+
+Question 1: Calcium Absorption
+A randomized experiment was conducted to determine whether two calcium supplements, Supplement
+A and Supplement B, are absorbed differently by adults. From a large population of eligible adults, 40
+participants were randomly selected and then randomly assigned to two groups of 20 participants. Each
+group received one of the two supplements.
+The response variable was the percentage of calcium absorbed after a fixed time period. Because the
+original measurements were right-skewed, a natural log transformation was used. The following table
+gives summary statistics on the natural-log scale.
+
+                Supplement       N    Mean LNCAL        Std. Deviation   Std. Error Mean
+                Supplement A     20            1.425             0.520               0.116
+                Supplement B     20            1.785             0.480               0.107
+
+
+Assume that the conditions for using a pooled independent two-sample t confidence interval on the logged
+data are satisfied.
+(a) Calculate a 95% confidence interval for the difference in mean logged calcium absorption,
+
+
+                                                µA − µ B .
+
+(b) Back-transform the confidence interval and interpret it on the original scale.
+(c) Based on the back-transformed confidence interval, is there evidence of a difference between the
+median percentages of calcium absorbed for the two supplements? Explain.
+
+
+
+
+                                                    1
+Solution to Question 1
+Part (a)
+We want a confidence interval for
+
+
+                                                   µA − µ B .
+
+The estimated difference is
+
+
+                                    x̄A − x̄B = 1.425 − 1.785 = −0.360.
+
+Because equal population variances are assumed, calculate the pooled standard deviation:
+
+                                           s
+                                               (nA − 1)s2A + (nB − 1)s2B
+                                    sp =                                 .
+                                                     nA + n B − 2
+
+Substituting,
+
+                                       s
+                                           19(0.5202 ) + 19(0.4802 )
+                               sp =                                  ≈ 0.500.
+                                                       38
+
+The standard error is
+
+                                                        s
+                                                             1   1
+                                             SE = sp           +   .
+                                                            nA nB
+
+Therefore,
+
+                                                    r
+                                                        1   1
+                                     SE = 0.500           +   ≈ 0.1581.
+                                                        20 20
+The degrees of freedom are
+
+
+                                df = nA + nB − 2 = 20 + 20 − 2 = 38.
+
+For a 95% confidence interval with df = 38,
+
+
+                                                   t∗ ≈ 2.024.
+
+Therefore,
+
+
+                                               (x̄A − x̄B ) ± t∗ SE
+
+
+                                        = −0.360 ± 2.024(0.1581).
+
+The margin of error is approximately
+
+                                                         2
+                                                     0.320.
+
+Hence,
+
+
+                                            (−0.680, −0.040)
+
+is the approximate 95% confidence interval on the log scale.
+
+Part (b)
+Back-transform the two endpoints using the exponential function:
+
+                                                                
+                                                e−0.680 , e−0.040 .
+
+This gives approximately
+
+
+                                                (0.507, 0.961) .
+
+Because
+
+                                                              eµA
+                                                eµA −µB =         ,
+                                                              eµB
+the back-transformed interval is an interval for the ratio of the geometric means. Under the log-normal
+interpretation, it is also the ratio of the medians:
+
+                                    Median calcium absorption for A
+                                                                    .
+                                    Median calcium absorption for B
+
+We are 95% confident that the median percentage of calcium absorbed for Supplement A is between
+approximately 50.7% and 96.1% of the median percentage absorbed for Supplement B.
+
+Part (c)
+Yes.
+The null value for a ratio is
+
+
+                                                       1.
+
+The back-transformed confidence interval is
+
+
+                                                (0.507, 0.961),
+
+which lies entirely below 1.
+Therefore, there is evidence at the 5% significance level that the population median percentages of calcium
+absorbed differ between the two supplements. The results indicate that Supplement A has the lower
+median calcium absorption.
+
+                                                        3
+Question 2: Recovery Time After Surgery
+Researchers compare recovery times for patients receiving two different post-surgical rehabilitation
+programs. A random sample of patients was assigned to either Program X or Program Y. Recovery
+time, measured in days, was positively skewed, so the researchers analyzed the natural logarithm of
+recovery time.
+The summary statistics are shown below.
+
+Rehabilitation                                        Mean
+Program                                 N      LNRECOVERY              Std. Deviation      Std. Error Mean
+Program X                              16                 2.650                  0.410                 0.103
+Program Y                              16                 2.480                  0.390                 0.098
+
+
+Assume that the conditions for using a pooled independent two-sample t confidence interval on the logged
+data are satisfied.
+(a) Calculate a 99% confidence interval for
+
+
+                                                 µX − µ Y ,
+
+the difference in mean logged recovery time.
+(b) Back-transform and interpret the confidence interval on the original scale.
+(c) Based on the confidence interval, is there evidence at the 1% significance level that the median recovery
+times differ between the two rehabilitation programs?
+
+
+
+
+                                                     4
+Solution to Question 2
+Part (a)
+The estimated difference is
+
+
+                                   x̄X − x̄Y = 2.650 − 2.480 = 0.170.
+
+The pooled standard deviation is
+
+                                        s
+                                            15(0.4102 ) + 15(0.3902 )
+                                 sp =                                 ≈ 0.400.
+                                                        30
+
+The standard error is
+
+                                                            r
+                                                                1   1
+                                             SE = 0.400           +
+                                                                16 16
+
+
+                                                    ≈ 0.1414.
+
+The degrees of freedom are
+
+
+                                             df = 16 + 16 − 2 = 30.
+
+For a 99% confidence interval,
+
+
+                                                   t∗ ≈ 2.750.
+
+Thus,
+
+
+                                             0.170 ± 2.750(0.1414).
+
+The margin of error is approximately
+
+
+                                                      0.389.
+
+Therefore, the 99% confidence interval is
+
+
+                                                (−0.219, 0.559) .
+
+
+
+
+                                                        5
+Part (b)
+Back-transform:
+
+                                                     
+                                        e−0.219 , e0.559 ≈ (0.803, 1.749) .
+
+This interval estimates
+
+                                   Median recovery time for Program X
+                                                                      .
+                                   Median recovery time for Program Y
+
+We are 99% confident that the median recovery time under Program X is between approximately 80.3%
+and 174.9% of the median recovery time under Program Y.
+
+Part (c)
+No.
+The back-transformed confidence interval is
+
+
+                                                 (0.803, 1.749).
+
+This interval contains
+
+
+                                                          1.
+
+Therefore, there is insufficient evidence at the 1% significance level to conclude that the population median
+recovery times differ between Program X and Program Y.
+Notice the equivalent result on the log scale:
+
+
+                                                (−0.219, 0.559)
+
+contains
+
+
+                                                          0.
+
+Thus,
+
+
+                          0 on the log scale     ⇐⇒       1 on the original ratio scale.
+
+
+
+
+                                                          6
+Question 3: Household Water Consumption
+A city conducts a randomized study to compare household water consumption under two water-conservation
+programs. Households were randomly assigned to either Program 1 or Program 2. Monthly water
+consumption was strongly right-skewed, so the natural logarithm of monthly consumption was analyzed.
+The following summary statistics were obtained.
+
+Conservation
+Program                                N    Mean LNWATER             Std. Deviation    Std. Error Mean
+Program 1                             25                     4.210            0.550               0.110
+Program 2                             25                     3.790            0.500               0.100
+
+
+Assume that the conditions for using a pooled independent two-sample t confidence interval on the logged
+data are satisfied.
+(a) Construct a 90% confidence interval for
+
+
+                                                µ1 − µ 2 .
+
+(b) Back-transform the interval and interpret it on the original scale.
+(c) Does the interval provide evidence that the population median monthly water consumptions differ? If
+so, which program has the larger median consumption?
+
+
+
+
+                                                    7
+Solution to Question 3
+Part (a)
+The estimated difference is
+
+
+                                    x̄1 − x̄2 = 4.210 − 3.790 = 0.420.
+
+The pooled standard deviation is
+
+                                        s
+                                            24(0.5502 ) + 24(0.5002 )
+                                 sp =                                 ≈ 0.526.
+                                                        48
+
+The standard error is
+
+                                                            r
+                                                                1   1
+                                             SE = 0.526           +
+                                                                25 25
+
+
+                                                    ≈ 0.1488.
+
+The degrees of freedom are
+
+
+                                             df = 25 + 25 − 2 = 48.
+
+For a 90% confidence interval,
+
+
+                                                   t∗ ≈ 1.677.
+
+Therefore,
+
+
+                                             0.420 ± 1.677(0.1488).
+
+The margin of error is approximately
+
+
+                                                      0.250.
+
+Hence, the 90% confidence interval is
+
+
+                                                 (0.170, 0.670) .
+
+
+
+
+                                                        8
+Part (b)
+Back-transform:
+
+                                                  
+                                       e0.170 , e0.670 ≈ (1.185, 1.954) .
+
+This is an interval for
+
+                              Median water consumption for Program 1
+                                                                     .
+                              Median water consumption for Program 2
+
+We are 90% confident that the median monthly water consumption under Program 1 is between approxi-
+mately 1.185 and 1.954 times the median monthly consumption under Program 2.
+Equivalently, the median consumption under Program 1 is estimated to be approximately 18.5% to
+95.4% higher than that under Program 2.
+
+Part (c)
+Yes.
+The entire back-transformed confidence interval,
+
+
+                                               (1.185, 1.954),
+
+lies above
+
+
+                                                       1.
+
+Therefore, there is evidence at the corresponding 10% significance level that the population median
+monthly water consumptions differ.
+Because the entire interval is above 1, the results indicate that Program 1 has the larger median
+monthly water consumption.
+
+
+
+
+                                                       9
+Question 4: Blood Biomarker Concentration
+A clinical study compares the concentration of a blood biomarker in patients receiving Treatment A
+and Treatment B. The biomarker concentrations are right-skewed. Researchers therefore use the natural
+logarithm of biomarker concentration for the statistical analysis.
+The following summary statistics are reported.
+
+           Treatment       N    Mean LNBIOMARKER              Std. Deviation   Std. Error Mean
+           Treatment A     15                       3.120              0.620             0.160
+           Treatment B     15                       3.500              0.580             0.150
+
+
+Assume that the conditions for using a pooled independent two-sample t confidence interval on the logged
+data are satisfied.
+(a) Construct a 95% confidence interval for
+
+
+                                                 µA − µ B .
+
+(b) Back-transform and interpret the interval on the original scale.
+(c) Based on the confidence interval, would you conclude that the population median biomarker concen-
+trations differ between the two treatments? Explain.
+
+
+
+
+                                                    10
+Solution to Question 4
+Part (a)
+The estimated difference is
+
+
+                                   x̄A − x̄B = 3.120 − 3.500 = −0.380.
+
+The pooled standard deviation is
+
+                                        s
+                                            14(0.6202 ) + 14(0.5802 )
+                                 sp =                                 ≈ 0.600.
+                                                        28
+
+The standard error is
+
+                                                         r
+                                                             1   1
+                                             SE = 0.600        +
+                                                             15 15
+
+
+                                                    ≈ 0.2191.
+
+The degrees of freedom are
+
+
+                                             df = 15 + 15 − 2 = 28.
+
+For a 95% confidence interval,
+
+
+                                                   t∗ ≈ 2.048.
+
+Thus,
+
+
+                                            −0.380 ± 2.048(0.2191).
+
+The margin of error is approximately
+
+
+                                                      0.449.
+
+Therefore,
+
+
+                                                (−0.829, 0.069)
+
+is the approximate 95% confidence interval on the log scale.
+
+
+
+
+                                                       11
+Part (b)
+Back-transform:
+
+                                                    
+                                        e−0.829 , e0.069 ≈ (0.436, 1.071) .
+
+This interval estimates
+
+                            Median biomarker concentration for Treatment A
+                                                                           .
+                            Median biomarker concentration for Treatment B
+
+We are 95% confident that the median biomarker concentration for Treatment A is between approximately
+43.6% and 107.1% of the median biomarker concentration for Treatment B.
+
+Part (c)
+No.
+The back-transformed interval
+
+
+                                                 (0.436, 1.071)
+
+contains the null value
+
+
+                                                         1.
+
+Therefore, there is insufficient evidence at the 5% significance level to conclude that the population median
+biomarker concentrations differ between Treatment A and Treatment B.
+The same conclusion can be obtained directly from the log-scale confidence interval:
+
+
+                                                (−0.829, 0.069),
+
+which contains
+
+
+                                                         0.
+
+
+Summary: Interpreting Log-Scale Confidence Intervals
+When the difference is defined as
+
+
+                                                    µ1 − µ 2
+
+on the natural-log scale, exponentiating produces
+
+                                                              eµ1
+                                                 eµ1 −µ2 =        .
+                                                              eµ2
+Therefore, a difference on the log scale becomes a ratio on the original scale.
+
+                                                         12
+                                   Back-Transformed Confidence
+Confidence Interval on Log Scale   Interval                            Interpretation
+Entirely above 0                   Entirely above 1                    Group 1 has the larger geometric
+                                                                       mean/median
+Contains 0                         Contains 1                          Insufficient evidence of a
+                                                                       difference
+Entirely below 0                   Entirely below 1                    Group 1 has the smaller
+                                                                       geometric mean/median
+
+
+The two equivalent null values to remember are
+
+
+                                     0 on the log-difference scale
+
+and
+
+
+                                     1 on the original ratio scale .
+
+
+
+
+                                                  13
+
