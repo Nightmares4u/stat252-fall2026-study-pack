@@ -1,0 +1,56 @@
+Practice Problem Topic 1: Research Design
+
+In Orangetown in 2014, middle-aged people between the ages of 40-50 years old joined two different
+groups, an exercise group and a group that watched movies together. The participants had made their
+own decision about which group to join. In 2019, researchers selected random samples from each of
+these two groups to investigate any possible effects of activity group (exercise group versus movie group)
+on their mental and physical health. They took records of their systolic blood pressure (SBP) readings (in
+mm Hg), their Body Mass Index (BMI), that is body weight/(height)2 (in kg/cm2), and their feelings of
+wellbeing (on a scale of 1-5).
+>>>>>>>>>>
+
+(a) Identify the study units.
+
+
+
+
+(b) What is/are the explanatory variable(s) or factor(s)? State the type of data scale used (e.g.,
+    categorical, ordinal, etc.) for recording each explanatory variable.
+
+
+
+
+(c) What is/are the response variable(s)? State the type of data scale used (e.g., categorical, ordinal, etc.)
+    for recording each response variable.
+
+
+
+
+(d) Give details of where the study was conducted.
+
+
+
+(e) Give details of regarding temporal aspects of the study.
+
+
+
+(f) Is this an observational or experimental study? Very briefly explain your answer.
+
+
+
+
+(g) Based on this study, will it be possible to make population inferences? Briefly explain your answer.
+
+
+
+
+(h) Based on this study, will it be possible to make causal inferences? Briefly explain your answer.
+
+
+
+>>>>>>>>>>
+
+
+                                                      1
+2
+
