@@ -1,0 +1,104 @@
+                             Stat 252 – Homework # 5 – A (For Marks) – Fall 2026 - Questions
+
+
+STAT 252 Homework 5 – Part A (For Marks) – Questions (35 marks) – Due Monday, November 30 by 9:59 pm
+
+For questions that state “SHOW ALL STEPS”, write all the steps of a hypothesis test as indicated below. For
+other questions that say do “NOT” show all steps, read the question carefully and follow the exact
+instructions regarding what is required.
+
+Whenever you are asked to “carry out the most appropriate test” and “SHOW ALL STEPS”:
+
+i)        Select the most appropriate hypothesis test.
+ii)       State clearly the null and alternative hypothesis in terms of the parameter(s).
+iii)      Calculate the test statistic, being sure to state its components.
+iv)       Calculate df. Determine the P-value for the test AND state the strength of the evidence against H0. State
+          whether P is less than or greater than alpha and, based on this comparison, decide whether to reject or
+          not reject H0. If the exact P-value is given in output, then report it as is. If not, then you must estimate
+          the P-value (within a range of values) using the appropriate statistical table.
+v)        Based on the research problem and referring to the significance level given, write a conclusion in words.
+
+Note: If you need to use the t-table or F-table and the degrees of freedom you need are NOT on the
+table, round your degrees of freedom DOWN to the nearest one.
+
+1) (Seven parts; 35 marks in total) An agronomist conducted an experiment to test the effectiveness of three
+   types of fertilizers (A, B, and C) and two levels of irrigation (low and high) on the mean yield of potatoes (in
+   tonnes/hectare). She grew the potatoes in 4 replicate plots for each combination of these two factors
+   arranged in a completely randomized design in a uniform field.
+
+       a) (5 marks) Initially, the agronomist analyzed the results of the experiment with two-factor ANOVA
+          (without including interaction), obtaining computer output as shown below (though some values are
+          missing). At the 1% significance level, perform the most appropriate test to determine whether there is
+          an effect of the fertilizer type on mean potato crop yield. Show ALL steps.
+
+Table 1: Output for two-way ANOVA without interaction (Additive Model).
+
+                             Tests of Between-Subjects Effects
+Dependent Variable: Crop_Yield
+                      Type III Sum of
+ Source                   Squares          df       Mean Square         F           Sig.
+ Corrected Model
+ Intercept                 33975.375
+ Fertilizer                    33.250
+ Irrigation                    26.042
+ Error                         70.333
+ Total                     34105.000
+ Corrected Total             129.625
+ a. R Squared = .457 (Adjusted R Squared = .376)
+
+
+
+
+                                                                                                                      1
+                              Stat 252 – Homework # 5 – A (For Marks) – Fall 2026 - Questions
+   b) (6 marks) The agronomist was not convinced of the results. Without redoing the experiment, she
+      reanalyzed the same data, while including an interaction term. The computer output below shows two-
+      factor ANOVA with interaction (though some values are missing). At the 1% significance level, perform
+      the most appropriate test to determine whether the overall model is significant, that is, whether either
+      fertilizer, irrigation, or the interaction term has an effect on mean yield. Show ALL steps.
+
+Table 2: Output for two-way ANOVA with interaction (Non-additive Model).
+
+                                Tests of Between-Subjects Effects
+Dependent Variable: Crop_Yield
+                          Type III Sum of
+Source                       Squares          df       Mean Square           F           Sig.
+Corrected Model
+Intercept                      33975.375
+Fertilizer                        33.250
+Irrigation                        26.042
+Fertilizer * Irrigation           31.083
+Error                             39.250
+Total                          34105.000
+Corrected Total                  129.625
+a. R Squared = .697 (Adjusted R Squared = .613)
+
+
+
+
+   c) (5 marks) Refer to the computer output for two-way ANOVA with interaction (Table 2). At the 1%
+      significance level, perform the most appropriate test to determine whether there is a main effect of
+      fertilizer type on mean yield. Show ALL steps.
+
+   d) (5 marks) Refer to the computer output for two-way ANOVA with interaction (Table 2). At the 1%
+      significance level, perform the most appropriate test to determine whether there is a main effect of
+      irrigation level on mean yield. Show ALL steps.
+
+   e) (5 marks) Refer to the computer output for two-way ANOVA with interaction (Table 2). At the 1%
+      significance level, perform the most appropriate test to determine whether there is an interaction effect
+      between fertilizer and irrigation. (In other words, test whether the effect of fertilizer on mean crop yield
+      depends on irrigation level.) Show ALL steps.
+
+   f)    (6 marks) For this part of the question, compare the additive model (without interaction) in Table 1 and
+         the non-additive model (with interaction) in Table 2. At the 1% significance level, perform the most
+         appropriate test to determine whether there is an interaction effect between fertilizer and irrigation on
+         mean yield, after accounting for fertilizer and irrigation. Show ALL steps.
+
+   g) (3 marks) Compare your answers in part (e) and part (f). Explain why you either get the same answer or
+      different answers.
+
+
+
+
+                                                                                                                 2
+
