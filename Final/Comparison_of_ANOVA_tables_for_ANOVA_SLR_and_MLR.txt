@@ -1,0 +1,182 @@
+REVIEW AND COMPARISON OF ONE-FACTOR ANOVA, SIMPLE LINEAR REGRESSION,
+MULTIPLE LINEAR REGRESSION AND TWO-FACTOR ANOVA
+
+
+
+One-Way ANOVA Table
+
+Source              SS             df         MS = SS/df              F-statistic
+Treatment           SSTR           k–1        MSTR = SSTR / (k – 1)   F = MSTR/MSE
+Error               SSE            n–k        MSE = SSE / (n – k)
+Total               SSTotal        n-1
+
+        MSTreatments SSTR / (k − 1)
+F=                  =
+         MS Error     SSE / (n − k )
+
+df = (k − 1, n − k )
+
+
+Simple Linear Regression ANOVA Table
+
+Source of variation           SS         df       MS = SS/df             F-statistic
+Regression                    SSR             1    MSR = SSR / (2 − 1)   F = MSR / MSE
+Error                         SSE        n–2       MSE = SSE / (n − 2)
+Total                         SSTotal    n-1
+
+
+        MS REGR   SS REGR / (2 − 1)
+F=              =
+        MSERROR SS ERROR / (n − 2)
+df = (1, n − 2)
+
+
+
+
+                                                          1
+Elaboration of Simple Linear Regression Computer Output (as arranged in Excel Output),
+including Regression Statistics table, ANOVA table and t-test analysis
+
+                                Regression Statistics
+ Multiple R
+ R Square                                                         SSR
+                                                          R2 =
+                                                                  SST
+ Adjusted R Square                               MSE        (n − 1) SSE
+                                  2
+                                 Radj =1−            =1−
+                                                 MST     (n − (k + 1)) SST
+ Standard Error
+                                                                       SSE
+                                                 ˆ = MSE =
+                                                                       n−2
+ Observations                                                 n
+
+
+
+
+ ANOVA table for Simple Regression analysis
+                       df                SS                                      MS                  F              Sign. F
+ Regression       1             SSR=MSR(1)                                  MSR = SSR /1        F=MSR/MSE        P-value
+                                                                                                =t2
+ Error            n–2           SSE=MSE(n-2)
+                                                                            ˆ 2 = MSE
+ (Residual)
+                                 =  e =  ( yi − yˆi )
+                                         2
+                                         i
+                                                                   2
+                                                                            = SSE / (n – 2)
+ Total            n–1           SST=SSR+SSE
+
+
+ t-test for the Significance of the Slope
+                         Standard
+               Coeff.      Error        t Stat                     P-value              Lower 95%            Upper 95%
+
+ Intercept
+                ̂ 0
+ Slope          ˆ          SE ( ˆ1 )              ˆ1           P-value         ˆ1                  ˆ1
+                  1                          =
+                                 ˆ              SE ( ˆ1 )                      −t /2  SE ( ˆ1 )   +t /2  SE ( ˆ1 )
+                            =
+                                 S xx
+
+                                  ˆ 2
+                            =
+                                  S XX
+
+
+
+
+                                                                  2
+ANOVA Table for Multiple Linear Regression
+
+                           Regression Statistics
+ Multiple R
+ R Square                                                  SSR
+                                                R2 =
+                                                           SST
+ Adjusted R Square                        MSE        (n − 1) SSE
+                              2
+                             Radj =1−         =1−
+                                          MST     (n − (k + 1)) SST
+ Standard Error
+                                                               SSE
+                                    ˆ = MSE =
+                                                            n − (k + 1)
+ Observations                                          n
+
+
+Source of variation       SS                    df         MS = SS/df                     F-statistic
+Regression                SSR                   k                 SSR                              MSR
+                                                            MSR =                          F=
+                                                                   k                               MSE
+Error (Residual)          SSE              n – (k+1)                 SSE
+                                                            MSE =
+                                                                  n − (k + 1)
+Total                     SSTotal             n-1
+
+
+        MSREGR       SSREGR / k
+F=             =
+        MSERROR SSERROR / (n − (k + 1))
+          df = (k , n − (k + 1))
+(Where n = no. of xy observations and k = the number of predictor variables)
+
+
+ t-test for the Significance of the Slope
+                        Standard
+              Coeff.      Error       t Stat           P-value             Lower 95%                       Upper 95%
+
+ Intercept
+                ̂ 0
+ Slope          ˆ i   SE ( ˆi )         ˆi        P-value         ˆi                             ˆi
+                                    =
+                                        SE ( ˆi )                   −t /2,n −( k +1)  SE ( ˆi ) +t /2,n −( k +1)  SE ( ˆi )
+
+
+
+
+                                                           3
+ANOVA table for Two-Factor Analysis of Variance (With Interaction)
+
+       Source of        SS              df              MS = SS/df                F-statistic
+       variation
+
+  Overall model        SSA          df(A)                        Corr SS                  Corr MS
+  Corrected model      +SSB        +df(B)            Corr MS =               FOverall =
+                                                                 Corr df                   MSE
+                      +SSAB       +dfAB)
+                                  = ab – 1
+                                                          SSA                       MSA
+  Factor A           SSA       a–1               MSA =                       FA =
+                                                          a −1                      MSE
+
+                                                          SSB                       MSB
+  Factor B           SSB       b–1               MSB =                       FB =
+                                                          b −1                      MSE
+                                                               SSAB                  MSAB
+  AB Interaction     SSAB      (a – 1)( b – 1)   MSAB =                      FAB =
+                                                            (a − 1)(b − 1)           MSE
+
+                                                             SSE
+  Error (within)     SSE       n - ab            MSE =
+                                                            n − ab
+  Total              SST       n–1
+
+
+
+                                             Corrected SS / (ab − 1) Corrected MS
+F (Overall model) = F (Corrected model) =                           =
+                                              Error SS / (n − ab)        MSE
+
+        SSA / (a − 1)   MSA           SSB / (b − 1)   MSB             SSAB / [(a − 1)(b − 1)] MSAB
+FA =                  =       FB =                  =         FAB =                          =
+       SSE / (n − ab) MSE            SSE / (n − ab) MSE                  SSE / (n − ab)        MSE
+
+
+
+
+                                                 4
+
