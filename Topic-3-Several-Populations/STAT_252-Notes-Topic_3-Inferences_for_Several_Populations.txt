@@ -1,0 +1,1753 @@
+TOPIC 3: INFERENCES FOR SEVERAL POPULATIONS
+
+3.1 The F-Distribution & Purpose and Logic of ANOVA
+
+    •   ANOVA is a parametric test.
+    •   The purpose of Analysis of Variance (ANOVA) is to compare several (more than two) groups or
+        means – that is, to find the difference between more than two groups
+    •   Measurements are recorded for only one response variable, but they are measured on different
+        populations, treatments, or groups
+    •   All types of ANOVA utilize the F-distribution
+    •   The F-statistic is obtained by calculating two types of variations and dividing one by the other
+    •   The F-statistic has two numbers for degrees of freedom:
+             o The numerator degrees of freedom, which is used when calculating the type of
+                 variation in the numerator when obtaining the F-statistic, and
+             o The denominator degrees of freedom, which is used when calculating the variation in
+                 the denominator of the F-statistic
+    •   These degrees of freedom are denoted, for example
+                          df = (12, 35)
+
+                Numerator df         denominator df
+
+    •   There are an infinite number of F-distributions, each identified by the two degrees of freedom.
+   Basic Properties of F-Curves
+
+   Property 1: The total area under an F-curve equals 1.
+
+   Property 2: An F-curve starts at 0 on the horizontal axis and extend indefinitely to the right,
+   approaching, but never touching, the horizontal axis.
+
+   Property 3: An F-curve is right skewed.
+
+   Property 4: At df = (∞, ∞), F = 1.000 at all significance levels.
+
+There is a Different F-curve for every combination of dfs, e.g., df = (3, 40) and df = (15, 100)
+
+The F-Table
+   • The F-table gives the areas (or probabilities) under the curve to the right of given values of F
+   • Numerator degrees of freedom (indicated as dfn) are shown along the top of each page
+   • Denominator degrees of freedom (indicated as dfd) are shown along the sides of each page.
+   • For any given combination of dfn and dfd, the F-values are given in a cluster and their
+       significance levels are indicated along the sides.
+   • The critical values of F are always ≥ 1, though the calculated (observed) values may be < 1
+Examples
+   • Find F0.05 at df = (5,23) = 2.64
+   • Find F0.025 at df = (11,180) ≈ (10, 100) = 2.18
+
+Guidelines for Using P-values as Criteria for Rejection of H0 and Statistical Significance
+       P-value         Strength of Evidence Against H0
+       P > 0.10        Weak
+   0.05 < P ≤ 0.10     Moderate
+   0.01 < P ≤ 0.05     Strong
+   0.001 < P ≤ 0.01    Very strong
+      P ≤ 0.001        Extremely strong
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 3 – Page 1
+    •   While the pooled t-test is used to compare one variable measured in only two populations,
+        ANOVA is used to compare one response variable measured in more than two populations
+    •   One-Way ANOVA (also called Single-Factor ANOVA)
+            o Is like an extension of the pooled t-test (but calculated differently
+            o Used to compare the values of one variable between (among) several groups or
+                 populations that are affected by one factor
+            o This one factor may also be considered as one explanatory variable
+            o The different values of the factor are called levels of that factor or treatment
+    •   Two-Way ANOVA (also called Two-Factor ANOVA)
+            o Used to compare the values of one variable among populations that are classified or
+                 grouped according to two factors
+            o So, we can consider these as two explanatory variables
+    •   Factors may be categorical variables or ordinal variables
+    •   Multiway Factorial ANOVA deals with comparisons where more than two factors affect the
+        populations
+    •   Randomized-block ANOVA is an extension of the Paired-sample t-test, where you have more
+        than two samples “blocked” in time or space or by some relationship.
+    •   The Meaning of Analysis of Variance is that we analyze and compare variances among
+        populations with variance within the populations
+    •   The following terms are used synonymously:
+        Groups = Treatments = Samples (taken from Populations)
+
+    •   The F-statistic is:
+
+                F = Between Groups (Samples) Variability
+                    Within Groups (Samples) Variability
+        OR
+                F = Treatment Mean Square (variation between samples)
+                    Error Mean Square (variation within samples)
+
+    •   “Error” = “Residual” = “Within Groups Variability”
+
+    •   Although the purpose of ANOVA is to compare several population means and the sample means
+        are calculated during the analysis; in the end, the F-statistic only makes a comparison of
+        variability (among and within), thus the term “Analysis of Variance”
+
+
+One-Way ANOVA: Three Sources of Variation
+
+   Three Sources of Variation and Sums of Squares in One-Way ANOVA
+
+   For one-way ANOVA of k population means,
+
+   Total Sum of Squares (     SSTotal ) = total variation between and within samples or groups
+
+   Treatment Sum of Squares ( SSTreatment ) = variation between treatments or groups
+
+
+   Error (or Residual) Sum of Squares ( SS Error ) = variation within treatments or groups
+
+                    One-Way ANOVA Identity:
+                              SSTotal = SSTreatment + SS Error
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 3 – Page 2
+   Mean Squares and F-Statistic in One-Way ANOVA
+
+   Treatment mean square ( MSTreatment )
+           = treatment sum of squares divided by treatment (numerator) degrees of freedom
+             MSTreatment = SSTreatment / (k − 1)
+                     Where k = number of populations being compared
+   Error mean square ( MS Error )
+           = error sum of squares divided by error (denominator) degrees of freedom
+             MS Error = SS Error / (n − k )
+                    Where n = total number of observations
+   F-Statistic (F)
+        = the ratio of the variation between groups to the variation within groups
+
+                      F = Between Groups Variability
+                          Within Groups Variability
+
+                             MSTreatment SSTreatment / (k − 1)
+                      F=                =
+                              MSError     SSError / (n − k )
+
+   Pooled standard deviation (also called residual or common standard deviation)
+                                                        SS Error
+            ˆ = s p = MSWithin or MS Error =
+                                                         n−k
+
+Three Scenarios to Explain the Logic of One-Way ANOVA
+
+Scenario One
+   • Small variation among groups and small variation within groups
+   • No significant difference at α = 0.05
+
+
+       A        B        C                              Scenario One: Boxplot of A, B, C
+       4        6        8                14
+       3        5        7
+       5        7        5                12
+       6        4        6
+                                          10
+                                   Data
+
+
+
+
+                                          8
+
+
+                                          6
+
+
+                                          4
+
+
+                                          2
+                                                    A                    B                  C
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 3 – Page 3
+Scenario Two
+   • Larger variation among groups than within
+       [This was done by adding 3 to each observation in Treatment C above]
+   • There is an extremely significant difference at α = 0.05
+
+
+       D       E      F                                 Scenario Two: Boxplot of D, E, F
+       4       6      11                   14
+       3       5      10
+       5       7       8                   12
+       6       4       9
+                                           10
+                                    Data
+
+                                           8
+
+
+                                           6
+
+
+                                           4
+
+
+                                           2
+                                                    D                       E               F
+
+
+
+Scenario Three
+   • Large variation among groups (means), but even larger variation within groups
+   • No significant difference at α = 0.05
+
+
+      G       H      I                              Scenario Three: Boxplot of G, H, I
+      4        5    15              14
+      5       10    10
+      1        1     5              12
+      8        6     8
+
+                                    10
+                             Data
+
+
+
+
+                                     8
+
+
+                                     6
+
+
+                                     4
+
+
+                                     2
+                                                G                       H                  I
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 3 – Page 4
+  Computer Output: Scenario One
+
+
+  Summary Statistics
+           Groups             Count     Sum      Average     Variance
+  A                                 4    18           4.5    1.666667
+  B                                 4    22           5.5    1.666667
+  C                                 4    26           6.5    1.666667
+
+
+  ANOVA Table
+      Source of Variation      SS       df         MS           F         P-value     F crit
+  Between Groups                    8        2           4          2.4   0.146095   4.256495
+  Within Groups                   15         9   1.666667
+  Total                           23     11
+
+  Computer Output: Scenario Two
+
+
+  Summary Statistics
+           Groups             Count     Sum      Average     Variance
+  D                                 4    18           4.5    1.666667
+  E                                 4    22           5.5    1.666667
+  F                                 4    38           9.5    1.666667
+
+
+  ANOVA Table
+      Source of Variation      SS       df         MS           F         P-value     F crit
+  Between Groups                  56         2          28       16.8     0.000916   4.256495
+  Within Groups                   15         9   1.666667
+  Total                           71     11
+
+  Computer Output: Scenario Three
+
+
+  Summary Statistics
+           Groups             Count     Sum      Average     Variance
+  G                                 4    18           4.5 8.333333
+  H                                 4    22           5.5 13.66667
+  I                                 4    38           9.5 17.66667
+
+  ANOVA Table
+      Source of Variation      SS       df         MS           F         P-value     F crit
+  Between Groups                  56      2       28 2.117647 0.176315 4.256495
+  Within Groups                  119      9 13.22222
+  Total                          175     11
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 3 – Page 5
+3.2 One-Way ANOVA Hypothesis Test
+
+   One-Way ANOVA Hypothesis Test
+
+   Purpose: To test for the difference between several (k) population means.
+
+   Assumptions:
+      1. Simple random samples from each population (implies independent sampling within
+         populations)
+      2. Independent samples (All k samples are sampled independently of each other)
+      3. All populations being compared are normally distributed OR all samples are large
+      4. Equal population standard deviations
+
+   Step 1: Check the purpose and assumptions
+
+   Step 2: State the null and alternative hypotheses:
+           H0: µ1 = µ2 = ...µk (One-mean model)
+           Ha: Not all the means are equal. (k-mean model)
+               (Or at least two means are different)
+
+   Step 3: Obtain the three sums of squares (        SSTotal , SST and SSE ) and construct a One-way
+   ANOVA table to obtain the calculated value of the F-statistic
+
+             SSTreatment =  ( y j − y )2 =  n j ( y j −y )2
+
+             SS Error =  ( yij − y j )2
+
+             SSTotal =  ( yij − y )2
+   One-Way ANOVA Table
+    Source of         SS                     df              MS = SS/df                    F-statistic
+    variation
+    Treatment         SSTreatment            k–1                             SSTreatment        MSTreatment
+     (Between groups)                                        MSTreatment =                 F=
+                                                                               k −1              MS Error
+    Error                    SS Error        n–k                          SS Error
+     (Within groups)                                         MS Error =
+                                                                           n−k
+    Total                                    n-1
+                             SSTotal
+                          SSTreatment / (k − 1) MSTreatment
+                     F=                        =
+                           SSError / (n − k )    MSError
+
+   Step 4: Decide to reject or not reject Ho
+        df = (numerator degrees of freedom, denominator degrees of freedom)
+            df = (k − 1, n − k )        or         Fnk−−k1
+         If the P-value ≤ , we reject H0 (otherwise do not reject H0)
+
+   Step 5: Conclusion in terms of the research problem
+
+   Note: ANOVA is a one-tailed test and the ANOVA table is one-tailed.
+STAT 252: Applied Statistics II – Greg Wagner                                                       Topic 3 – Page 6
+Example of One-Way ANOVA: Experiment on Yield of Different Varieties of Sorghum
+An experiment was conducted to compare the yield of three varieties of sorghum by planting them in plots
+in a completely randomized design in a uniform field, obtaining data as shown below. The data are normally
+distributed, and the three samples have equal variances. At the 5% significance level, test whether there is
+a difference in the mean yield of the three varieties.
+
+    Variety A       Variety B          Variety C
+          5               6                 10
+          8               5                  8
+          7               7                 11
+          6               8                 10
+                          9                  8
+
+Step 1: Check purpose and assumptions
+   • Purpose: To compare k population means
+   • The three populations are normally distributed, with equal variance
+   • The three samples are random and independent
+
+Step 2: H0: µ1 = µ2 = µ3 (There is no difference in mean yield among the three varieties)
+            (One-mean model)
+        Ha: Not all the means are the same for the yield of the three varieties. (Three-mean model)
+
+Step 3: Obtain the three sums of squares and construct a one-way ANOVA table to obtain the F-statistic
+
+    Quantity               Variety A           Variety B         Variety C               Grand
+    Total                     26                  35                47                     108
+    Sample size                4                   5                 5                      14
+    Mean                     6.5                   7               9.4                   7.7143
+
+Calculate Treatment Sum of Squares (Measures variation between groups):
+    Quantity            Variety A         Variety B         Variety C                       Totals
+    ( y j − y)        6.5 – 7.7143
+                        = -1.2143
+                                         7 – 7.7143
+                                         = -0.7143
+                                                         9.4 – 7.71428
+                                                            = 1.6857
+    nj ( y j − y) 2   4 x (-1.214) 2   5 x (-0.7143) 2    5 x (1.6857)2
+                         = 5.898           = 2.551          = 14.208              n ( y j −y )2 = 22.657
+                                                                                     j
+
+
+
+        SSTreatment =  n j ( y j −y )2 = 22.657
+
+Calculate Error (or Residual) Sum of Squares(Measures variation within groups):
+                          Variety A       Variety B         Variety C
+                        (5-6.5)2 =2.25     (6-7)2 =1    (10-9.4)2 =0.36
+                        (8-6.5)2 =2.25     (5-7)2 =4     (8-9.4)2 =1.96
+                        (7-6.5)2 =0.25     (7-7)2 =0    (11-9.4)2 =2.56
+                        (6-6.5)2 =0.25     (8-7)2 =1    (10-9.4)2 =0.36
+                                           (9-7)2 = 4    (8-9.4)2 =1.96
+                               5               10              7.2
+    ( y − y )
+          ij    j
+                  2
+                                                                                 ( y − y )2 = 22.2
+                                                                                           ij      j
+
+
+
+        SS Error =  ( yij − y j )2 = 22.2
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                   Topic 3 – Page 7
+           SSTotal =  ( yij − y )2 = SSTreatment + SSError = 22.657 + 22.2 = 44.857
+          [The Total Sum of Squares is not actually required in order to calculate the F-statistic.]
+
+
+The value of the Total Sum of Squares can be verified as follows:
+
+                            Variety A               Variety B                  Variety C
+                       (5-7.7143)2 =7.367      (6-7.7143)2 =2.939        (10-7.7143)2 = 5.224
+                       (8-7.7143)2 =0.082      (5-7.7143)2 =7.367         (8-7.7143)2 = 0.082
+                       (7-7.7143)2 =0.510      (7-7.7143)2 =0.510        (11-7.7143)2 =10.796
+                       (6-7.7143)2 =2.939      (8-7.7143)2 =0.082        (10-7.7143)2 = 5.224
+                                               (9-7.7143)2 = 1.653        (8-7.7143)2 = 0.082
+
+
+     ( y − y )2
+            ij   j           10.898                  12.551                    21.408              ( y − y )2
+                                                                                                            ij     j
+
+                                                                                                         =44.857
+
+
+Excel Output
+
+  Summary Statistics
+          Groups           Count        Sum        Average      Variance
+  Var. A                           4          26          6.5   1.666667
+  Var. B                           5          35           7             2.5
+  Var. C                           5          47          9.4            1.8
+
+One-Way ANOVA Table
+     Source of
+     Variation      SS                   df          MS              F          P-value         F crit
+  Between Groups         22.65714              2   11.32857     5.613256        0.020887    3.982298
+  Within Groups                22.2           11   2.018182
+  Total                  44.85714             13
+
+Step 4:
+df = (k – 1, n - k) = (2, 11) From the F-table: 0.025 > P > 0.01. The exact P-value = 0.020887.
+So, there is strong evidence against H0.
+Since P-value < α (0.05), reject H0.
+
+Step 5:
+At the 5% significance level, the data provide sufficient evidence to conclude that there is a difference in
+the mean yield of the three varieties (that is, at least two means are different).
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                    Topic 3 – Page 8
+Research Problem Comparing Several Population Means Using an Independent Sample Design
+
+Do exercise level and sodium intake level (explanatory variables) have an effect on blood pressure
+(response variable)?
+
+A sample of 48 people was randomly selected from a population that had high blood pressure (141-170
+mm Hg), got very little exercise, and were 50-60 years of age. Then, from this sample, researchers
+randomly assigned 8 participants to six groups based on 3 levels of exercise and 2 levels of sodium (Na)
+intake.
+
+The 6 groups and their parameters are defined as follows:
+         NT = No additional exercise, typical level of Na intake (i.e., control group)
+         MT = Moderate exercise (30 min/day of fast walking), typical level of Na intake
+        VT = Vigorous exercise (30 min/day of running), typical level of Na intake
+         NR = No additional exercise, reduced level of Na intake
+         MR = Moderate exercise (30 min/day of fast walking), reduced level of Na intake
+        VR = Vigorous exercise (30 min/day of running), reduced level of Na intake
+
+After a period of 2 months, the systolic blood pressure (SBP) of participants in all 6 groups was recorded,
+obtaining data as shown below. Note: this is a post-test design. Use the SPSS output below to answer
+parts (a) to (g). Assume that all the assumptions are met for the required analysis.
+
+ No Ex-Typ Na      ModEx-Typ Na Vig Ex-Typ Na          No Ex-Red Na      ModEx-RedNa       Vig Ex-Red Na
+      145              154            124                   132              142                 136
+      156              166            138                   152              137                 131
+      160              132            142                   137              125                 122
+      170              138            141                   141              126                 120
+      141              154            149                   159              142                 136
+      164              147            148                   149              138                 132
+      148              153            140                   149              141                 135
+      151              147            137                   144              152                 142
+
+
+SPSS Procedure of Single-Factor ANOVA
+First enter the data into SPSS using the format shown above.
+
+Then, restructure the data: Select Data>>Restructure>>Tick Restructure selected variables into
+cases>>Click Next>>Tick the One button>>Click Next>>Select all the groups and put the into the
+Variables to be transposed dialog box using the arrow>>Type the response variable (in this case, SBP)
+as the Target Variable>>Select None as Case Group Identification>>Click Next>>Type the One button for
+the number of index variables>>Click Next>>Tick Sequential numbers for the index values>>Click Finish.
+Save the Restructured file and Save Output file.
+
+To perform single-factor ANOVA, test assumptions, Multiple Comparisons & Contrasts:
+Select Analyze>>Compare Means>>One-way ANOVA>>Select the response variable (in this case, SBP)
+as the Dependent List and Index1 as the Factor>>Click Options>>Tick Descriptive and Homogeneity of
+variance test>> Click Continue>>Click Post Hoc>>Tick Tukey or Bonferroni>>Click Continue>>Click
+Contrasts>>Tick Polynomial button and choose Linear for Degree>> Type the coefficients one by one in
+the Coefficients box, click add every time>>Click Continue>>Click OK.
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 3 – Page 9
+                                        Tests of Normality
+                             Kolmogorov-Smirnova                                 Shapiro-Wilk
+         Index1        Statistic         df           Sig.       Statistic            df        Sig.
+SBP      1                  .133                8        .200*        .975                 8       .937
+         2                  .188                8        .200*        .957                 8       .782
+         3                  .230                8        .200*        .895                 8       .261
+         4                  .162                8        .200*        .985                 8       .985
+         5                  .211                8        .200*        .914                 8       .385
+         6                  .210                8        .200*        .915                 8       .393
+*. This is a lower bound of the true significance.
+a. Lilliefors Significance Correction
+
+Note: If the P-value of the Shapiro-Wilk Test is greater than 0.05, the distribution is not significantly
+different from a normal distribution, so the data are considered normal. If the P-value is below 0.05, the
+data significantly deviate from a normal distribution.
+
+
+                            Test of Homogeneity of Variance
+                                              Levene Statistic     df1               df2        Sig.
+SBP      Based on Mean                                    .420               5             42      .832
+         Based on Median                                  .404               5             42      .843
+         Based on Median and with                         .404               5       39.902        .843
+         adjusted df
+         Based on trimmed mean                            .426               5             42      .828
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                             Topic 3 – Page 10
+                                          Descriptives
+SBP
+                                                                      95% Confidence Interval for Mean
+                   N     Mean      Std. Deviation      Std. Error     Lower Bound         Upper Bound
+No Ex-Typ Na        8     154.38              9.927         3.510              146.08           162.67
+Mod Ex-Typ Na       8     148.88           10.508           3.715              140.09           157.66
+Vig Ex-Typ Na       8     139.88              7.736         2.735              133.41           146.34
+No Ex-Red Na        8     145.38              8.667         3.064              138.13           152.62
+Mod Ex-RedNa        8     137.88              8.871         3.136              130.46           145.29
+Vig Ex-Red Na       8     131.75              7.421         2.624              125.55           137.95
+Total              48     143.02           11.300           1.631              139.74           146.30
+
+
+
+
+                                       ANOVA
+SBP
+                    Sum of Squares       df           Mean Square          F            Sig.
+Between Groups             2657.104             5          531.421         6.675    0.000117
+Within Groups              3343.875            42            79.616
+Total                      6000.979            47
+
+
+
+Note: Perform the analysis WITHOUT using the numbers highlighted in yellow.
+
+(a) Although the start of the question says, “assume that all the assumptions are met for the required
+    analysis” and SPSS ANOVA output is provided, explain in detail why single-factor ANOVA would be
+    the correct test to use for comparing the means and verify that all the assumptions are met.
+
+•   The explanatory variable is categorical, that is, combinations of levels of exercise and Na. Although
+    there appears to be two categorical variables, these are applied in a combined way to 6 groups.
+    (Note: potentially, these variables could be measured on a quantitative scale, but in this study, they
+    are categories or like levels on an ordinal scale).
+•   The response variable is a continuous, quantitative variable, that is, SBP.
+•   Purpose of the study: To test for a difference between several population means (mean SBP in 6
+    groups).
+
+•   Assumptions:
+    1. Random selection from population and random allocation to groups
+    2. Independent samples are implied in the research design.
+    3. All 6 distributions are normally distributed as indicated by the Shapiro Wilk test, which results in
+       all P-values being greater than 0.05 (the smallest one is P = 0.261), so the distributions are not
+       significantly different from a normal distribution.
+    4. Levene’s test gives P = 0.832 (based on mean), which is greater than 0.05, indicating insufficient
+       evidence of a difference in variances (or standard deviations).
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                  Topic 3 – Page 11
+>>>>>>>>>>
+(b) What is the best estimate for the common or pooled standard deviation of the 6 populations?
+
+
+
+
+(c) At the 5% significance level, carry out the most appropriate test to determine if there is any significant
+    difference in mean SBP between the 6 groups. SHOW ALL STEPS.
+
+
+
+
+>>>>>>>>>>
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 3 – Page 12
+Practice in Filling ANOVA tables
+
+Experiment to test the ultimate strength of stainless steel, steel alloy and titanium alloy
+An experiment was conducted to test the ultimate strength (in MPa’s) of random samples of stainless steel,
+steel alloy and titanium alloy. Below is incomplete output of one-way ANOVA obtained from SPSS.
+
+  Summary Statistics
+  Groups                           Count         Sum         Average             Variance
+  Stainless Steel                          5      4320                864            1930
+  Steel alloy                              7      5740                820        1633.333
+  Titanium alloy                           7      6240            891.4286       1347.619
+
+Calculate the F-statistic by filling in missing values.
+>>>>>>>>>>
+
+                                           ANOVA
+Ultimate strength
+
+Source of variation   Sum of Squares       df        Mean Square             F         Sig.
+
+Between Groups             18110.08
+Within Groups
+Total                      43715.79
+
+
+>>>>>>>>>>
+At the 5% significance level, what conclusion can you draw regarding the ultimate strength of the three
+materials?
+
+    (a) There is no significant difference in ultimate strength of the three materials.
+    (b) Ultimate strength of titanium alloy is greater than that of steel alloy but is not greater than that of
+        stainless steel.
+    (c) Ultimate strength of Titanium alloy is greater than that of both steel alloy and stainless steel.
+    (d) All the means for ultimate strength of the three materials are different.
+    (e) At least two of the means for ultimate strength of the three materials are different.
+
+
+
+Filling in Missing Values in an ANOVA Table
+>>>>>>>>>>
+
+                                           ANOVA
+
+
+                      Sum of Squares       df        Mean Square             F         Sig.
+
+Between Groups                                            111.4
+Within Groups                   461.9           23
+Total                                           28
+
+>>>>>>>>>>
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                 Topic 3 – Page 13
+3.3 Multiple Comparisons (= Unplanned comparisons)
+• If, and only if, one-way ANOVA results in rejecting the null hypothesis, then it is often desirable to do
+    multiple comparisons in order to determine which means are different the which other means
+• Known as pairwise comparisons
+• The number of pairwise comparisons that are possible for a given question is given by:
+        k(k-1)/2, where k = number of means (groups) being compared
+
+•   There are several types of multiple comparisons, including:
+
+    1. Tukey multiple comparisons (also called HSD = honest significant difference)
+       o Requires that the sample sizes for all groups be the same (or very similar)
+       o When sample sizes are equal, the CIs are shorter than other methods and therefore more
+           likely to show differences
+    2. Bonferroni method
+       o Can be used for a general case where sample sizes are different
+       o Can control the overall error rate
+    3. Fisher method
+    4. Scheffe method - results in wider CIs than Tukey’s test and therefore more conservative
+    5. Least significant difference (LSD) - not suitable if the number of groups being compared is large
+    6. Student-Newman-Keuls (SNK) test
+
+
+3.3.1 Tukey Multiple Comparisons
+
+    Tukey Multiple Comparisons
+
+    Purpose: To determine pairwise differences between k population means when the null
+    hypothesis has been rejected in one-way ANOVA.
+
+    Assumptions (same as for One-way ANOVA):
+
+    In this course, we will NOT perform this test by hand calculations; we will interpret the
+    results shown in computer output for Tukey’s test by doing the following:
+
+
+    Interpreting the results of the computer output:
+    We declare two population means different if the confidence interval for the difference does not
+    contain 0; otherwise, do not declare the two population means different.
+
+
+    Means comparisons diagram
+       1. Rank the sample means in order from smallest to largest (write the names of all groups in
+          order and record the sample mean below each).
+       2. Connect those groups/means that can NOT be declared different by drawing lines under
+          them.
+
+    Conclusion in words:
+    Write a simple statement in words summarizing what is shown in the means comparisons
+    diagram.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                            Topic 3 – Page 14
+RETURN to the Research Problem on pages 9-12
+
+Do exercise level and sodium intake level (explanatory variables) have an effect on blood pressure
+(response variable)?
+
+Table showing Multiple Comparisons based on Tukey’s Method
+                                          Multiple Comparisons
+Dependent Variable: SBP
+                                                    Mean               Std.               95% Confidence Interval
+        (I) Index1        (J) Index1            Difference (I-J)       Error    Sig.    Lower Bound    Upper Bound
+Tukey No Ex-Typ Na        Mod Ex-Typ Na                   5.500         4.461    .818          -7.82             18.82
+HSD                       Vig Ex-Typ Na                 14.500*         4.461    .026           1.18             27.82
+                          No Ex-Red Na                    9.000         4.461    .350          -4.32             22.32
+                      Mod Ex-RedNa                      16.500*         4.461    .008           3.18             29.82
+                      Vig Ex-Red Na                     22.625*         4.461   <.001           9.31             35.94
+        Mod Ex-Typ Na No Ex-Typ Na                       -5.500         4.461    .818         -18.82                7.82
+                      Vig Ex-Typ Na                       9.000         4.461    .350          -4.32             22.32
+                      No Ex-Red Na                        3.500         4.461    .969          -9.82             16.82
+                      Mod Ex-RedNa                       11.000         4.461    .158          -2.32             24.32
+                          Vig Ex-Red Na                 17.125*         4.461    .005           3.81             30.44
+        Vig Ex-Typ Na     No Ex-Typ Na                 -14.500*         4.461    .026         -27.82             -1.18
+                          Mod Ex-Typ Na                  -9.000         4.461    .350         -22.32                4.32
+                          No Ex-Red Na                   -5.500         4.461    .818         -18.82                7.82
+                          Mod Ex-RedNa                    2.000         4.461    .998         -11.32             15.32
+                          Vig Ex-Red Na                   8.125         4.461    .464          -5.19             21.44
+        No Ex-Red Na      No Ex-Typ Na                   -9.000         4.461    .350         -22.32                4.32
+                          Mod Ex-Typ Na                  -3.500         4.461    .969         -16.82                9.82
+                          Vig Ex-Typ Na                   5.500         4.461    .818          -7.82             18.82
+                          Mod Ex-RedNa                    7.500         4.461    .551          -5.82             20.82
+                     Vig Ex-Red Na                      13.625*         4.461    .042            .31             26.94
+        Mod Ex-RedNa No Ex-Typ Na                      -16.500*         4.461    .008         -29.82             -3.18
+                          Mod Ex-Typ Na                 -11.000         4.461    .158         -24.32                2.32
+                          Vig Ex-Typ Na                  -2.000         4.461    .998         -15.32             11.32
+                          No Ex-Red Na                   -7.500         4.461    .551         -20.82                5.82
+                          Vig Ex-Red Na                   6.125         4.461    .743          -7.19             19.44
+        Vig Ex-Red Na     No Ex-Typ Na                 -22.625*         4.461   <.001         -35.94             -9.31
+                          Mod Ex-Typ Na                -17.125     *
+                                                                        4.461    .005         -30.44             -3.81
+                          Vig Ex-Typ Na                  -8.125         4.461    .464         -21.44                5.19
+                          No Ex-Red Na                 -13.625*         4.461    .042         -26.94                -.31
+                          Mod Ex-RedNa                   -6.125         4.461    .743         -19.44                7.19
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                Topic 3 – Page 15
+Based on the SPSS output for Tukey’s multiple comparisons above, performed at the 95% confidence level,
+firstly, construct a means comparisons diagram and, secondly, summarize the results in words.
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+3.3.2 Bonferroni’s Method of Multiple Comparisons
+
+    Bonferroni’s Method of Multiple Comparisons
+
+    Purpose: To determine pairwise differences between k population means when the null hypothesis
+    has been rejected in one-way ANOVA. (Assumptions same as one-way ANOVA.)
+
+    Step 1: Find the number of multiple comparisons (m) that are possible:
+                           k ( k − 1)
+                      m=              , where k = number of means (groups) being compared
+                                2
+    Step 2: Calculate the individual comparison-wise error rate (  I ) based on the family-wise
+    (experiment-wise) error rate (  F ) or confidence level (1 –  F ) given:
+                                               F
+                                        I =
+                                               m
+    Step 3: Find the Critical value of t at df = n – k for  I /2: t /2,df
+                                                                     I
+
+    Step 4: Calculate the margin of error (ME) for each comparison (group i vs. Group j):
+
+                      MEij = Crit.value  S .E.( yi − y j )
+                                                       1 1
+                      MEij = t I /2,n−k  MSE           +
+                                                       ni n j
+    Step 5: Compile the results in a matrix: Declare two population means different (by placing an
+           asterisk (*) beside them) if the absolute value of the difference between their sample means
+           is greater than or equal to the corresponding margin of error:
+                      i −  j  0 , if yi − y j  MEij
+
+    Step 6: Summarize the results in a means comparisons diagram by ranking the sample means
+          from smallest to largest and by connecting with lines those whose population means were not
+          declared different.
+    Step 7: Write the conclusion in words.
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                           Topic 3 – Page 16
+Effect of Certain Diseases on Human Ventilation Rates.
+Normal resting ventilation rate is about 6 liters per minute (L/min) in healthy people but is higher in people
+with diseases. Single-factor ANOVA showed that there was a very significant difference in the mean
+ventilation rates of people suffering from the three diseases tested (cancer, heart disease and diabetes)
+[F = 6.87, df = (2, 14), P-value = 0.008324]. Perform Bonferroni’s method of multiple comparisons to
+determine which pairs of means are different at the 95% confidence level. SHOW ALL STEPS.
+
+       Disease                      Cancer                Heart disease            Diabetes
+       Sample mean                    12                     14.57                   13.5
+       Sample size                     4                        7                     6
+
+  Source of Variation               SS          df           MS            F        P-value        F crit
+  Between Groups                 16.90336             2    8.451681    6.873566     0.008325     6.514884
+  Within Groups                  17.21429            14    1.229592
+  Total                          34.11765            16
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 3 – Page 17
+RETURN to the Research Problem on pages 9-12
+At the 97% confidence level, perform the Bonferroni method of multiple comparisons to determine which
+pairs of groups have different mean SBP. SHOW ALL STEPS. [Note: You only have to calculate the margin
+of error once since sample sizes are equal for all groups.]
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+i −  j  0 , if yi − y j  MEij               Matrix
+
+                                                                                                 VEx-
+                 NEx-TypNa        MEx-TypNa        VEx-TypNa       NEx-RedNa      MEx-RedNa
+                                                                                                 RedNa
+ NEx-TypNa
+ MEx-TypNa       5.50 < 14.75
+ VEx-TypNa       14.50 < 14.75    9.00 < 14.75
+ NEx-RedNa       9.00 < 14.75     3.50 < 14.75    5.50 < 14.75
+ MEx-ReNa       16.50 > 14.75* 11.00 < 14.75      2.00 < 14.75    7.50 < 14.75
+ VEx-RedNa      22.63 > 14.75* 17.13 > 14.75* 8.13 < 14.75        13.63 < 14.75   6.13 < 14.75
+* Indicates pairwise comparisons that can be declared different
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+   Conclusion in words: It is estimated with 97% confidence that there is insufficient evidence of a
+   difference in mean SBP between VigEx-RedNa, ModEx-RedNa, VigEx-TypNa and NoEx-RedNa, nor
+   between ModEx-RedNa, VigEx-TypNa, NoEx-RedNa, and ModEx-TypNa, nor between Vig.Ex-
+   TypNa, NoEx-RedNa, ModEx-TypNa, and NoEx-TypNa. All other pairs can be declared different.
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                        Topic 3 – Page 18
+3.4 Linear Combinations (Contrasts) (=Planned Comparisons)
+    • If, and only if, one-way ANOVA results in rejecting the null hypothesis, then we perform linear
+        contrasts (or the multiple comparisons discussed above).
+    • The multiple comparisons described above are called “unplanned comparisons”
+    • Linear combinations, on the other hand, are planned comparisons
+    • Ideally, the means to be compared should be planned before collecting the data
+   Linear Combinations (Contrasts) Hypothesis Test
+
+   Step 1: Develop the linear combination by deciding which means or groups of means you want to
+           compare.
+                       ( 1,1 + 1,2 + ... + + 1,d ) ( 2,1 + 2,2 + ... + + 2,e )
+             D− E =                                 −
+                                     d                              e
+            Where D and E are combinations of means to be compared and d and e are the number
+            of means within those combinations, respectively
+
+            Then, define the parameter of the contrast, which will take the following general form
+                       
+            (where is the Greek letter “gamma”):
+             = C11 + C2 2 + ... + Ck k
+            Check to be sure that the coefficients add up to 0 (This makes it a contrast)
+             k
+
+             C = C + C + ... + C = 0
+            i −1
+                   i       1        2           k
+
+
+   Step 2: State the hypothesis
+           Null hypothesis is H0 :  = 0
+            Alternative hypothesis may be:
+                                   Ha :   0       or   Ha :   0    or     Ha :   0
+   Step 3: Calculate the estimate (sample contrast), standard error of the estimate and the t-statistic
+
+                       Estimate: ˆ = C1 y1 + C2 y2 + ... + Ck yk
+
+                                          C12 C22         Ck2
+                       SE (ˆ ) = s p        +    + ... +
+                                          n1 n2           nk
+                                  Where s p = pooled (common) standard deviation, and
+
+                                                       (n1 − 1) s12 + ... + (nk − 1) sk2
+                                           s p = MSE =
+                                                                    n−k
+                               ˆ − 0
+                       t=
+                               SE (ˆ )
+   Step 4: Decide to reject or not reject Ho by comparing the P-value at df = n − k with the
+            significance level (α) and state the strength of the evidence against Ho.
+
+   Step 5: Write the conclusion in words in terms of the research problem.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                               Topic 3 – Page 19
+Confidence Interval for a Linear Contrast
+
+    Confidence Interval for a Linear Contrast
+
+    Step 1: For a given confidence level (1 – α), find the Critical Value (tα/2) at df = n - k
+
+    Step 2: Calculate (or state):
+            Parameter:  = C11 + C2 2 + ... + Ck k
+            Estimate: ˆ = C1 y1 + C2 y2 + ... + Ck yk
+            Standard error of the estimate:
+                                       C12 C22         Ck2
+                      SE (ˆ ) = s p      +    + ... +
+                                       n1 n2           nk
+                                                (n1 − 1) s12 + ... + (nk − 1) sk2
+                     Where s p =       MS E =
+                                                             n−k
+            Endpoints of the confidence interval:
+                     ˆ  Crit.Value  SE(ˆ)
+    Step 3: Interpret the confidence interval in terms of the research problem
+
+
+
+
+Applications of Linear Contrasts in a Rice Experiment
+Azolla-Anabaena (below) is an endophytic association (symbiosis) between a water fern and a blue-green
+alga. Utricularia-Cyanophyta is an epiphytic association. Both have been used as biofertilizers (“living
+fertilizers”) to increase rice crop yield, since both associations have been shown to fix nitrogen.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                Topic 3 – Page 20
+An experiment was conducted to test the effect of these biofertilizers on rice crop yield as compared to
+two different types of chemical nitrogen fertilizer and a control, obtaining raw data as shown below.
+
+                                   Yield of rice (t ha-1)
+     Control         Utricularia           Azolla             N-1            N-2
+        3               4.3                 4.8               4.1             4.2
+        3.5             4.1                 5.3               4.5             4.6
+        3.4              5                  4.4                5              4.9
+        3.1             4.7                 5.5               3.8             5.4
+        3.6             3.7                 5.8               4.3             5.5
+        4.1             4.2                 4.5               4.8             4.9
+        4.2                                                   4.7             5.2
+
+Checking Assumptions
+
+
+
+
+ Side-by-side boxplots: Standard deviations look              Means plots: Shows the relative yield of rice
+ quite similar                                                under the different treatments
+
+          Test of Homogeneity of Variances
+Yield
+
+ Levene Statistic      df1           df2            Sig.
+
+              .410            4            28          .800
+    •   P-value = 0.800, which is very large, so do not reject the null hypothesis. Therefore, there is
+        insufficient evidence to conclude that there is a difference in the variances of the 5 treatments.
+
+
+Normal Distributions
+   • All 5 treatments have data that are normally distributed.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                  Topic 3 – Page 21
+One-way ANOVA resulted in rejecting the null hypothesis with extremely strong evidence, as shown in
+the ANOVA output below.
+
+                                                   Descriptives
+Yield
+
+                  N           Mean         Std. Deviation      Std. Error     95% Confidence Interval for Mean
+
+                                                                              Lower Bound        Upper Bound
+
+1 (Control)           7          3.557                .4577         .1730              3.134              3.980
+2 (Utricularia)       6          4.333                .4590         .1874              3.852              4.815
+3 (Azolla)            6          5.050                .5683         .2320              4.454              5.646
+4 (N1)                7          4.457                .4198         .1587              4.069              4.845
+5 (N2)                7          4.957                .4577         .1730              4.534              5.380
+Total             33             4.458                .7040         .1226              4.208              4.707
+
+
+One-Way ANOVA Hypothesis Test
+                                               ANOVA
+Yield
+
+                          Sum of Squares         df           Mean Square          F           Sig.
+
+Between Groups                       9.621              4             2.405       10.793          .000
+Within Groups                        6.240             28           0.22285
+Total                             15.861               32
+
+The exact P-value is 2.02 x 10-5, MSE = 0.22285
+
+
+
+Research Problem:
+
+Determine whether there are differences in effectiveness between the following using linear contrasts:
+   1. Control (by itself) versus the biofertilizers (combined)
+   2. The biofertilizers (combined) versus the chemical nitrogen fertilizers (combined)
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                            Topic 3 – Page 22
+(a) Develop a linear contrast and perform a hypothesis test, at the 5% significance level, to determine
+    whether there is a difference in mean yield of rice between the control group (C) (by itself) and the
+    two biofertilizers (B) (combined). SHOW ALL STEPS.
+>>>>>>>>>>
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 3 – Page 23
+(b) Calculate a 95% confidence interval for the linear contrast in part (a).
+
+
+
+
+(c) Develop a linear contrast and perform a hypothesis test, at the 5% significance level, to determine
+    whether there is a difference in mean yield of rice between the biofertilizers (combined) versus the
+    chemical nitrogen fertilizers (combined). SHOW ALL STEPS.
+
+
+
+
+>>>>>>>>>>
+
+         H0 :  = 0        versus   Ha :   0
+      Estimate
+               1     1     1      1
+       ˆB− N = yU + y A − yN 1 − yN 2
+               2     2     2      2
+               1         1          1        1
+              = (4.333) + (5.050) − (4.457) − (4.957) = −0.0155
+               2         2          2        2
+
+STAT 252: Applied Statistics II – Greg Wagner                                            Topic 3 – Page 24
+      Standard error
+
+
+                            (1/ 2)2 (1/ 2) 2 (−1/ 2) 2 (−1/ 2) 2
+       SE (ˆ ) = 0.4721            +        +        +
+                               6          6     7         7
+                 = (0.4721)(0.3934) = 0.1857
+      t-statistic:
+                          ˆ − 0 −0.0155 − 0
+                     t=            =         = −0.083
+                          SE (ˆ )   0.1857
+
+df = n − k = 33 − 5 = 28
+P-value: (P > 0.25) x 2 = P > 0.50. There is weak evidence against H0.
+Since P > α (0.05), do NOT reject H0.
+
+Conclusion: At the 5% significance level, there is insufficient evidence to conclude that there is a
+difference in mean yield of rice between the biofertilizers (combined) versus the chemical nitrogen
+fertilizers (combined).
+
+
+
+Research Conclusion: Biofertilizers Azolla-Anabaena and Utricularia-Cyanophyta can be applied on rice
+to increase crop yield with effects comparable to the application of chemical nitrogen fertilizers. At the
+same time, these biofertilizers save costs and are an “environmentally-friendly” alternative. Also, the
+biofertilizers help to control weeds and mosquitoes.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                            Topic 3 – Page 25
+Post Hoc Tests (Tukey’s and Bonferroni’s Methods) on Rice Experiment
+(Using SPSS Output)
+
+Since the one-way ANOVA table above shows that there is a difference in the mean yield of rice between
+the 5 treatments, it is appropriate to perform multiple comparisons tests and linear contrasts to determine
+which means are different.
+
+
+                                              Multiple Comparisons
+Dependent Variable: Yield
+              (I) Index1    (J) Index1   Mean Difference       Std. Error   Sig.        95% Confidence Interval
+                                              (I-J)                                   Lower Bound    Upper Bound
+                            U                     -.7762*           .2626      .046         -1.541            -.011
+                            A                   -1.4929*            .2626      .000         -2.258            -.728
+              C
+                            N1                    -.9000*           .2523      .011         -1.635            -.165
+                            N2                  -1.4000*            .2523      .000         -2.135            -.665
+                            C                         .7762*        .2626      .046           .011           1.541
+                            A                         -.7167        .2725      .092         -1.511                .077
+              U
+                            N1                        -.1238        .2626      .989          -.889                .641
+                            N2                        -.6238        .2626      .152         -1.389                .141
+                            C                    1.4929*            .2626      .000           .728           2.258
+                            U                         .7167         .2725      .092          -.077           1.511
+Tukey HSD     A
+                            N1                        .5929         .2626      .189          -.172           1.358
+                            N2                        .0929         .2626      .996          -.672                .858
+                            C                         .9000*        .2523      .011           .165           1.635
+                            U                         .1238         .2626      .989          -.641                .889
+              N1
+                            A                         -.5929        .2626      .189         -1.358                .172
+                            N2                        -.5000        .2523      .301         -1.235                .235
+                            C                    1.4000*            .2523      .000           .665           2.135
+                            U                         .6238         .2626      .152          -.141           1.389
+              N2
+                            A                         -.0929        .2626      .996          -.858                .672
+                            N1                        .5000         .2523      .301          -.235           1.235
+
+
+
+                            U                         -.7762        .2626      .063         -1.576                .024
+                            A                   -1.4929*            .2626      .000         -2.293            -.693
+              C
+                            N1                    -.9000*           .2523      .013         -1.669            -.131
+                            N2                  -1.4000*            .2523      .000         -2.169            -.631
+Bonferroni
+                            C                         .7762         .2626      .063          -.024           1.576
+                            A                         -.7167        .2725      .137         -1.547                .114
+              U
+                            N1                        -.1238        .2626    1.000           -.924                .676
+                            N2                        -.6238        .2626      .246         -1.424                .176
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                               Topic 3 – Page 26
+                               C                             1.4929*            .2626          .000    .693          2.293
+                               U                              .7167             .2725          .137    -.114         1.547
+                A
+                               N1                             .5929             .2626          .320    -.207         1.393
+                               N2                             .0929             .2626         1.000    -.707          .893
+                               C                              .9000*            .2523          .013    .131          1.669
+                               U                              .1238             .2626         1.000    -.676          .924
+                N1
+                               A                              -.5929            .2626          .320   -1.393          .207
+                               N2                             -.5000            .2523          .574   -1.269          .269
+                                                                      *
+                               C                             1.4000             .2523          .000    .631          2.169
+                               U                              .6238             .2626          .246    -.176         1.424
+                N2
+                               A                              -.0929            .2626         1.000    -.893          .707
+                               N1                             .5000             .2523          .574    -.269         1.269
+*. The mean difference is significant at the 0.05 level.
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+Linear Contrasts from SPSS Output (Previously done by hand calculations)
+                             Contrast Coefficients
+
+Contrast                                     Index1
+
+                    1              2            3                 4                5
+              (Control)     (Utricularia)    (Azolla)            (N1)            (N2)
+
+1                       1              -.5            -.5                  0             0
+2                       0              .5               .5                -.5           -.5
+3                       0              .5             -.5                 .5            -.5
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                         Topic 3 – Page 27
+                                                   Contrast Tests
+
+                                   Contrast    Value of Contrast    Std. Error       t         df        Sig. (2-tailed)
+
+                                   1                      -1.135         .2245       -5.053         28             .000
+
+           Assume equal variances 2                        -.015         .1857        -.083         28             .934
+
+                                   3                       -.608         .1857       -3.276         28             .003
+Yield
+                                   1                      -1.135         .2284       -4.967   13.543               .000
+           Does not assume equal
+                                   2                       -.015         .1898        -.082   19.193               .936
+           variances
+                                   3                       -.608         .1898       -3.206   19.193               .005
+
+Perform Contrasts at α = 0.05 (Use ONLY Output for Equal Variances)
+
+Linear Contrast 1: Control (C) versus the Biofertilizers (B)
+              1    1
+ C − B = C − U −  A
+              2    2
+Estimate   ˆC −B = -1.135                    Standard error of the estimate     SE(ˆ) = 0.2245
+t = -5.053 ➔ P = 0.000 ➔ Reject Ho ➔ With extremely strong evidence
+
+
+Linear Contrast 2: The biofertilizers (B) versus the chemical nitrogen (N) fertilizers
+        1    1     1       1
+ B− N = U +  A −  N 1 −  N 2
+        2    2     2       2
+Estimate   ˆB−N = -0.015                     Standard error of the estimate     SE(ˆ) = 0.1857
+t = -0.083 ➔ P = 0.934 ➔ Do not reject Ho ➔ Weak evidence
+
+
+
+
+Comparison of Tukey’s Multiple Comparisons, Bonferroni Multiple Comparisons and Linear
+Contrasts
+1. In this study, sample sizes were nearly equal for all treatments, making Tukey’s test suitable. Tukey’s
+   test showed that it is slightly more powerful than the Bonferroni Method since it showed a difference
+   between Control and Utricularia whereas Bonferroni did not. This is mainly because the Bonferroni
+   Method reduces individual comparison-wise error rate and makes the confidence intervals wider and
+   less precise.
+
+2. Linear Contrasts were more effective (and powerful) than the multiple comparisons tests in detecting
+   differences between groups. Thus, these planned comparisons are very useful.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                  Topic 3 – Page 28
+RETURN to the Research Problem on pages 9-12
+
+Do exercise level and sodium intake level (explanatory variables) have an effect on blood pressure
+(response variable)?
+
+(a) Develop a linear combination (contrast) to test the hypothesis that there is a difference in mean SBP
+    between the combined groups for Moderate Exercise-Typical Na and Vigorous Exercise-Typical Na in
+    comparison with the combined groups for Moderate Exercise-Reduced Na and Vigorous Exercise-
+    Reduced Na. Then, test this contrast at the 5% significance level. SHOW ALL STEPS of the
+    hypothesis test.
+
+
+            (  MT + VT ) (  MR + VR )
+         =                −
+                   ?              ?
+            (  MT + VT ) (  MR + VR )
+         =                −
+                   2              2
+                         1       1        1 1
+        Parameter:  =  MT + VT −  MR − VR
+                         2       2        2 2
+
+        H0 :  = 0                   Ha :   0
+                          1      1     1       1
+        Estimate: ˆ =      yMT + yVT − yMR − yVR
+                          2      2     2       2
+                          1          1           1         1
+                         = (148.88) + (139.88) − (137.88) − (131.75) = 9.565
+                          2          2           2         2
+
+                          C12 C22      Ck2
+        SE (ˆ ) = s p       + + ... +
+                          n1 n2        nk
+                   s p = MS Error = 8.922784 (from page 12)
+                                   (1/ 2)2 (1/ 2) 2 (−1/ 2) 2 (−1/ 2) 2
+        SE (ˆ ) = 8.922784               +        +         +
+                                      8       8        8         8
+                = (8.922784)(0.353553) = 3.154681
+
+                                   ˆ − 0 9.565 − 0
+        The t-statistic is:   t=           =         = 3.032
+                                   SE (ˆ ) 3.154681
+
+ df = n − k = 48 − 6 = 42  40 (The df is rounded down to the nearest df in the table to be conservative.)
+
+        P-value: (0.001 < P < 0.0025) x 2 = 0.002 < P < 0.005
+        OR P-value: 2 P(t42  3.032)  2 P(t40  3.032)  2(0.001,0.0025) = (0.002,0.005).
+        There is very strong evidence against H0. Since P < α (0.05), reject H0.
+
+    At the 5% significance level, the data do provide sufficient evidence to conclude that there is a
+    difference in mean SBP between the combined groups for Moderate Exercise-Typical Na and
+    Vigorous Exercise-Typical Na in comparison with the combined groups for Moderate exercise-
+    Reduced Na and Vigorous exercise-Reduced Na.
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 3 – Page 29
+(b) Develop a linear combination (contrast) to test the hypothesis that there is a difference in mean SBP
+    between the No Exercise-Typical Na group and the Vigorous Exercise-Reduced Na group. Then, test
+    this contrast at the 5% significance level. SHOW ALL STEPS of the hypothesis test.
+
+           NT        VR
+     =          −
+           ?           ?
+           NT        VR
+     =          −
+           1           1
+Parameter:      =  NT − VR
+
+        H0 :  = 0                  Ha :   0
+        Estimate: ˆ = yNT − yVR = 154.38 −131.75 = 22.63
+
+
+                            C12 C22     C2
+        SE (ˆ ) = s p         + + ... + k
+                            n1 n2       nk
+                      s p = MS Error = 8.922784
+                                  (1)2 (−1) 2
+        SE (ˆ ) = 8.922784           +
+                                    8    8
+                     = (8.922784)(0.5) = 4.461392
+
+               ˆ − 0 22.63 − 0
+          t=           =         = 5.072
+               SE (ˆ ) 4.461392
+
+        df = n − k = 48 − 6 = 42  40
+        P-value: (P < 0.0005) x 2 = P < 0.001
+        OR P-value: 2 P(t42  5.072)  2 P(t40  5.072)  2(0.000,0.0005) = (0.000,0.001).
+        There is extremely strong evidence against H0. Since P < α (0.05), reject H0.
+
+    At the 5% significance level, the data do provide sufficient evidence to conclude that there is a
+    difference in mean SBP between the No Exercise-Typical Na group and the Vigorous Exercise-
+    Reduced Na group. Then, test this contrast at the 5% significance level.
+
+(c) Develop a linear combination (contrast) to test the hypothesis that there is a difference in mean SBP
+    between the Vigorous Exercise-Reduced Na group and the combined groups for No exercise-Typical
+    Na, Moderate exercise-Typical Na and Vigorous exercise-Typical Na. You do not need to perform
+    other steps. Just define the contrast (parameter).
+
+          VR(  NT +  MT + VT )
+     =          −
+         ?             ?
+            (  +  MT + VT )
+     = VR − NT
+         1             3
+             1        1        1
+     = VR −  NT −  MT − VT
+             3        3        3
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                            Topic 3 – Page 30
+(d) Examine the SPSS output below and match it up with the linear combinations obtained in parts (d)-(f).
+
+
+                                  Contrast Coefficients
+                                                       Index1
+               No Ex-           Mod Ex-        Vig Ex-         No Ex-           Mod Ex-         Vig Ex-
+Contrast       Typ Na           Typ Na         Typ Na          Red Na           RedNa           Red Na
+1                       1              0                 0              0             0                -1
+2                       0              .5              .5               0            -.5              -.5
+3                       1              1                 1              0             0                -3
+4                       3              0                 0            -1              -1               -1
+
+
+
+
+                                                             Contrast Tests
+                                            Value of         Std.                                  Sig. (2-       95% Confidence Interval
+                            Contrast      Contrast           Error          t        df             tailed)        Lower        Upper
+SBP        Assumes          1                  22.63          4.461     5.071              42             <.001       13.62        31.63
+           equal            2                   9.56          3.155     3.031              42              .004        3.20        15.93
+           variances        3                  47.88         10.928     4.381              42             <.001       25.82        69.93
+                            4                  48.13         10.928     4.404              42             <.001       26.07        70.18
+           Does not         1                  22.63          4.382     5.163       12.962                <.001       13.16        32.09
+           assume           2                   9.56          3.082     3.102       25.882                 .005        3.23        15.90
+           equal            3                  47.88          9.775     4.898       15.087                <.001       27.05        68.70
+           variances        4                  48.13         11.704     4.112       10.487                 .002       22.21        74.04
+
+
+
+
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                                      Topic 3 – Page 31
+3.5 Reduced Models and the Extra Sum-of-Squares F-test in Single-Factor ANOVA
+
+    •   Classifies two models: a reduced model and a full model
+            o Null hypothesis is the reduced model, which is a special case of the full model obtained
+                 by imposing some restrictions
+            o Alternative hypothesis is the full model, which is a general model that is found to
+                 adequately describe the data
+
+Extra-Sum-of-Squares F-test
+
+•   Also called Partial F-test or Nested F-test
+
+    Extra-Sum-of-Squares F-Test
+
+    Null and alternative hypotheses:
+            H0: Reduced model
+            Ha: Full model
+
+    Calculations for Extra-Sum-of Squares F-test:
+            Extra Sum of Squares =SS E (reduced) - SS E (full)
+            Extra df = df E (reduced) – df E (full)
+                           ( Extra SS ) / ( Extra df )
+                      F=
+                              SSE (Full)/df E ( Full )
+                           [SSE (reduced ) − SS E ( full )] [df E (reduced ) − df E ( full )]
+                         =
+                                                 SSE ( full ) / df E ( full )
+
+    Examine the distribution of the F-table at:
+            df = [ Extra df , df E ( Full )] = [ Extra df , n − k ]
+    Recall that, residual (error) = observed value – estimated value
+    Therefore, residual sum of squares or error sum of squares is:
+            SS E =  (observed value – estimated value) =  ( yi − y )2
+                                                                      2
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                   Topic 3 – Page 32
+RETURN to the Research Problem on pages 9-12
+
+Do exercise level and sodium intake level (explanatory variables) have an effect on blood pressure
+(response variable)?
+
+(d) At the 5% significance level, perform the most appropriate test, SHOWING ALL STEPS, to determine
+    whether there is a difference in mean SBP between the Typical Na groups and the Reduced Na groups
+    after accounting for the effect of exercise (No, Moderate, and vigorous). For this test, make use of the
+    parameters defined at the start this Question. You may consider using any of the SPSS output shown
+    in Tables 1, 2, or 3 below. [Table 1, from page 3, is repeated here below.]
+
+
+Table 1: The overall ANOVA table for comparison of mean SBP between the six groups.
+
+                                       ANOVA
+SBP
+                    Sum of Squares        df        Mean Square      F          Sig.
+Between Groups             2657.104             5        531.421      6.675   0.000117
+Within Groups              3343.875            42         79.616
+Total                      6000.979            47
+
+
+
+Table 2: ANOVA table for comparison of mean SBP between the Typical Na and Reduced Na groups
+(ignoring exercise level, i.e., no, moderate, and vigorous).
+
+                                       ANOVA
+SBP
+                    Sum of Squares        df        Mean Square      F          Sig.
+Between Groups             1054.688             1      1054.688    9.80848 0.003018
+Within Groups              4946.292            46      107.5281
+Total                      6000.979            47
+
+
+Table 3: ANOVA table for comparison of mean SBP between different exercise groups (No, Moderate,
+and Vigorous) (ignoring Na level, i.e., Typical versus Reduced).
+
+                                       ANOVA
+SBP
+                    Sum of Squares        df        Mean Square      F          Sig.
+Between Groups             1585.042             2      792.5208 8.076074 0.001007
+Within Groups              4415.938            45      98.13194
+Total                      6000.979            47
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                            Topic 3 – Page 33
+>>>>>>>>>>
+Solution:
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner   Topic 3 – Page 34
+(e) At the 5% significance level, perform the most appropriate test, SHOWING ALL STEPS, to determine
+    whether there is a difference in mean SBP between exercise groups after accounting for the effect of
+    the level of sodium (Typical or Reduced Na). You may consider using any of the SPSS output shown in
+    Tables 1, 2, or 3 above.
+
+
+
+
+(f) (2 marks) Suppose a pooled t-test was performed to test for the difference in mean SBP between the
+    Typical Na groups and the Reduced Na groups. What would be the df, the t-statistic and the exact P-
+    value? You may use any of the information in the previous parts of this question to determine your
+    answer.
+
+
+
+
+>>>>>>>>>>
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                        Topic 3 – Page 35
+Example on Application of One-Way ANOVA and the Extra-Sum-of-Squares F-Test
+In a certain university there are ten sections of Statistics 252 being taught in the same semester. There
+are four instructors (A, B, C, and D) and each instructor teaches the sections shown in the table below.
+Each section has 50 students enrolled. For parts (a), (b), and (c) below, clearly define the best procedure
+to be applied, but you do not need to actually perform the test since no data is given. In particular, choose
+the most appropriate test, state the null and alternative hypotheses in terms of the parameters defined in
+the table, and state the null distribution of the test statistic (that is, name the distribution of the test
+statistic and indicate the degrees of freedom). Assume all the required assumptions are satisfied.
+
+Define: i =mean mark of the ith section, i = 1, 2, ..., 10
+
+     Instructor          Number of lecture sections      Parameters (subscript is the lecture section number)
+         A                           3
+                                                                                  1 , 2 , 3
+         B                           3                                             4 , 5 ,  6
+         C                           2
+                                                                                     7 , 8
+         D                           2
+                                                                                    9 , 10
+(a) Determine whether there is any difference in mean marks between the 10 sections.
+
+   One-Factor ANOVA F-test for all 10 means
+   k = 10, each with 50 observations, thus n = 500
+         H 0 : 1 = 2 = 3 = 4 = 5 = 6 = 7 = 8 = 9 = 10 (one-mean model)
+              There is no difference in mean marks between the ten sections.
+         H a : 1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 , 10 (10-mean model)
+              Not all means are the same for the ten sections (Or, at least two means are different)
+
+        F-distribution, with df = ( k − 1, n − k ) = (10 − 1, 500 − 10) = (9, 490)
+                  k −1      10−1
+        OR, Fn−k = F500−10 = F490
+                                     9
+
+         (One-Factor ANOVA)
+>>>>>>>>>>
+(b) Determine if any instructor has different mean marks between their own sections. s. [Or is there any
+    difference in mean marks between sections after accounting for the effect of instructor.]
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                      Topic 3 – Page 36
+(c) Suppose lecture sections 1, 4, 7, and 9 are evening classes and all the other sections are daytime
+     classes, determine whether there is any difference in mean marks either between the evening
+     classes or between the daytime classes. [Or is there any difference in mean marks between sections
+     after accounting for the effect of the time of day?]
+
+
+
+
+>>>>>>>>>>
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                         Topic 3 – Page 37
+3.6 The Kruskal-Wallis test (Nonparametric Equivalent of One-Way ANOVA)
+    • Can be used in all situations where there are k independent samples and k > 2
+    • If the data fit the assumptions of ANOVA, the Kruskal-Wallis Test will be 3/      
+                                                                                     =95.5% as
+        powerful as ANOVA
+    • If the data do not fit the assumptions of ANOVA, the Kruskal-Wallis Test will be more powerful
+        than ANOVA
+    • The data are ranked in order from lowest to highest (across all k groups) and calculations are
+        performed on the ranks
+    • Where there are tied observations, assign the average rank to the tied observations
+
+Importance of the Kruskal-Wallis test and other Nonparametric tests
+  If
+     • one or more of the data sets being compared are not normally distributed nor are they lognormal,
+  And
+     • when the one or more sample sizes are less than 30 (Central Limit Theorem),
+  The Kruskal-Wallis test is the only valid option (one-factor ANOVA cannot be performed)
+
+    •    Also, since the Kruskal-Wallis test converts the raw data to ranks, it is not affected by outliers or
+         unequal standard deviations, while these would affect one-way ANOVA.
+
+
+        Kruskal-Wallis Test
+
+        Purpose: To test for a difference between k populations (where k > 2)
+
+        Assumptions:
+           1. Simple Random samples
+           2. Independent samples
+           3. Same-shape populations
+           4. All sample sizes are 5 or greater
+
+        The null and alternative hypotheses:
+             H0: The population distributions of k populations are identical.
+             Ha: The population distributions of k populations are not all identical, that is, at least two
+                  are different.
+
+        Calculating the test statistic:
+
+                First, rank the data from all k samples combined, from lowest to highest
+                Assign average ranks where there are tied observations
+                                      k R2
+                              12
+                         H=                j
+
+                            n(n + 1) j =1 n j
+                                              − 3(n + 1)
+
+                Where n = total number of observations
+                         n1, n2 ,..., nk denote sample sizes of samples 1, 2,...k
+                         R1, R2 ,..., Rk denote the sums of the ranks for the sample data
+
+        Critical values of H follow the  distribution with df = k – 1
+                                            2
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                Topic 3 – Page 38
+Research Problem:
+Pitfall traps are inserted into the soil at ground level in three grasslands (A, B and C) in order to determine
+whether there is a difference in the abundance of ants in the three grasslands. Test this hypothesis at the
+10% significance level.
+
+                                                                                               Number of ants per pitfall trap
+  Grassland A                                            168                0          62           0                1                  135            0        0      155          32        1
+  Grassland B                                                0            13           28        32                 18                       4        41        1
+  Grassland C                                            144                1           3      135                  45                       3   122            4      110
+
+This shows an aggregated distribution.
+(Note the difference between aggregated, random and regular (even) distributions in space or in time.)
+
+                                             Probability Plot of Ln (A+1)                                                                                  Probability Plot of Ln (B+1)
+                                                          Normal - 95% CI                                                                                         Normal - 95% CI
+            99                                                                                                                     99
+                                                                                                  Mean      2.193                                                                                 Mean      2.311
+                                                                                                  StDev     2.311
+                                                                                                                                                                                                  StDev     1.390
+            95                                                                                    N            11
+                                                                                                                                   95                                                             N             8
+                                                                                                  AD        1.040
+            90                                                                                                                                                                                    AD        0.404
+                                                                                                  P-Value   0.006                  90
+                                                                                                                                                                                                  P-Value   0.266
+            80
+                                                                                                                                   80
+            70
+                                                                                                                                   70
+  Percent
+
+
+
+
+            60
+                                                                                                                         Percent
+            50                                                                                                                     60
+            40                                                                                                                     50
+            30                                                                                                                     40
+            20                                                                                                                     30
+                                                                                                                                   20
+            10
+
+             5
+                                                                                                                                   10
+
+                                                                                                                                   5
+             1
+                        -5.0          -2.5         0.0       2.5      5.0        7.5    10.0                                       1
+                                                         Ln (A+1)                                                                       -4       -2         0        2         4          6   8
+                                                                                                                                                                 Ln (B+1)
+ Normal Probability Plot for logged transformed
+ data from grassland A                                                                                              Normal Probability Plot for logged transformed data
+                                                                                                                    from grassland B
+
+
+                                             Probability Plot of Ln (C+1)
+                                                         Normal - 95% CI
+            99
+                                                                                               Mean      3.146
+                                                                                               StDev     1.828
+            95                                                                                 N             9
+                                                                                               AD        0.805
+            90
+                                                                                               P-Value   0.022
+            80
+            70
+  Percent
+
+
+
+
+            60
+            50
+            40
+            30
+            20
+
+            10
+
+            5
+
+
+            1
+                 -5.0          -2.5          0.0           2.5      5.0         7.5     10.0
+                                                         Ln (C+1)
+
+
+
+
+ Normal Probability Plot for logged transformed
+ data from grassland C
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                                                                                                       Topic 3 – Page 39
+Step 1: The purpose is to compare k populations
+   • 3 independent random samples
+        However:
+        o The data are neither normal nor lognormal
+        o Sample size is < 30, therefore the Central Limit Theorem does not apply
+        o Therefore, the Kruskal-Wallis Test must be performed
+   • Same shape distributions, as indicated in the NPPs above
+   • Sample size of all groups ≥ 5.
+
+Step 2: H0: There is no difference in the abundance of ants in the three grasslands.
+        Ha: There is a difference in the abundance of ants in the three grasslands (at least two are
+          different).
+
+Step 3: Calculate the test statistic H
+Rank the data from lowest to highest, assigning average ranks where there are tied observations.
+>>>>>>>>>>
+                           Grassland A               Grassland B                Grassland C
+                           No. of ants   Rank        No. of ants    Rank        No. of ants    Rank
+                                   168                          0                        144
+                                     0                        13                           1
+                                    62                        28                           3
+                                     0                        32                         135
+                                     1                        18                          45
+                                   135                          4                          3
+                                     0                        41                         122
+                                     0                          1                          4
+                                   155                                                   110
+                                    32
+                                     1
+  Sum of ranks ( R j )
+
+  Sample size ( n j )
+
+
+
+
+>>>>>>>>>>
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                            Topic 3 – Page 40
+
