@@ -1,0 +1,3807 @@
+    Comparisons Among
+      Several Means
+  One-Factor ANOVA, Contrasts,
+Bonferroni, Extra-Sum-of-Squares
+   F-Tests, and Kruskal-Wallis
+
+
+                                   1 / 154
+Learning Objectives
+By the end of this topic, students should be able to:
+
+    explain why one-factor ANOVA is used to compare several population
+    means;
+    state the omnibus ANOVA hypotheses correctly;
+    calculate and interpret SST , SSR , SSE , degrees of freedom, mean
+    squares, and the F statistic;
+    construct and complete ANOVA tables, including questions with missing
+    information;
+    use an F -table to obtain critical values and bounds for P -values;
+    calculate and interpret the pooled estimate of the common standard
+    deviation;
+    state and check the assumptions of classical one-factor ANOVA;
+    distinguish an omnibus ANOVA question from a specific comparison
+    among means;
+    construct linear combinations and contrasts of means;
+    use pooled-variance t-tools for contrasts, effects, additive effects, and
+    interactions;
+    explain and apply the Bonferroni method for multiple comparisons;
+    calculate simultaneous Bonferroni confidence intervals;
+
+
+                                                                                2 / 154
+explain the F -distribution and its two degrees of freedom;
+compare nested full and reduced models using an extra-sum-of-squares F
+-test;
+translate phrases such as "after accounting for" into appropriate model
+comparisons;
+perform a Kruskal-Wallis H test, including ranking and tied ranks;
+use the chi-square table for a Kruskal-Wallis test;
+distinguish the inferential targets of ANOVA and Kruskal-Wallis; and
+solve integrated and unfamiliar exam-style questions involving these
+methods.
+
+
+
+
+                                                                          3 / 154
+From Two Means to Several Means
+Suppose a quantitative response is observed in k independent groups. Let
+                               μ1 , μ2 , … , μk
+
+
+denote the corresponding population means.
+
+The global question is
+
+                          H 0 : μ1 = μ2 = ⋯ = μk
+
+
+
+versus
+
+                 Ha : not all population means are equal.
+
+
+
+The alternative does not mean that every pair of means differs. It means only
+that the statement that all means are equal is false.
+
+
+
+
+                                                                                4 / 154
+Why not perform many ordinary t-tests?
+There are
+
+                                k    k(k − 1)
+                           m = ( ) =
+                                2       2
+
+
+
+possible pairwise comparisons.
+
+For k = 5,
+
+                                     5(4)
+                              m =           = 10.
+                                      2
+
+
+Performing many tests at level 0.05 increases the probability of at least one
+Type I error in the family of tests. ANOVA provides one global test before
+more specific comparisons are considered.
+
+
+
+
+                                                                                5 / 154
+One-Factor ANOVA
+A one-factor ANOVA is appropriate when:
+
+   there is one categorical explanatory variable, called a factor;
+   the factor has k levels;
+   the response is quantitative;
+   the groups are independent; and
+   the scientific question concerns equality of population means.
+
+Examples include comparing mean response under several treatments,
+teaching methods, diets, locations, or experimental conditions.
+
+
+
+
+                                                                     6 / 154
+One-Factor ANOVA Model
+For group i and observation j, write
+
+                                  Yij = μi + εij ,
+
+
+where
+
+                                   i = 1, … , k
+
+
+and
+
+                                  j = 1, … , ni .
+
+
+Under the classical model,
+
+                                    ind        2
+                                 εij ∼ N (0, σ ).
+
+
+An equivalent effects form is
+
+                                Yij = μ + τi + εij ,
+
+
+where μ is an overall mean and τi represents the effect of group i.
+
+                                                                      7 / 154
+Basic Notation
+For group i:
+
+                                   ni = sample size,
+
+
+                               ¯
+                               Y i = sample mean,
+
+
+                               2
+                           s       = sample variance.
+                               i
+
+
+
+The total sample size is
+
+                                                k
+
+
+                                      N = ∑ ni .
+
+                                            i=1
+
+
+
+
+The grand mean is the weighted mean of the group means:
+
+                                                k
+                                                         ¯
+                                            ∑         ni Y i
+                                                i=1
+                                   ¯
+                                   Y ⋅⋅ =                      .
+                                                    N
+
+
+
+
+                                                                   8 / 154
+When all group sizes are equal,
+
+                                  ¯        ¯
+                                  Y1 + ⋯ + Yk
+                           ¯ =
+                           Y                    .
+                             ⋅⋅
+                                       k
+
+
+
+
+                                                    9 / 154
+The Central Idea of ANOVA
+ANOVA compares two sources of variation.
+
+Between-group variation measures how far the group means are from the
+grand mean.
+
+Within-group variation measures how far individual observations are from
+their own group means.
+
+The fundamental comparison is
+
+                            between-group variation
+                      F =                              .
+                             within-group variation
+
+
+
+If H0 is true, the two quantities estimate the same underlying variance and F
+tends to be near 1.
+
+If the population means differ substantially, the between-group variation
+tends to be large relative to within-group variation, producing a large F
+statistic.
+
+
+                                                                            10 / 154
+Sums of Squares
+Total Sum of Squares
+
+                                 k     ni
+
+                                        ¯     2
+                        SST = ∑ ∑(Yij − Y ⋅⋅ ) .
+
+                                i=1    j=1
+
+
+
+
+It measures total variability around the grand mean.
+
+Its degrees of freedom are
+
+                               dfT = N − 1.
+
+
+
+Between-Group / Regression Sum of Squares
+
+                                  k
+
+                                     ¯     ¯     2
+                         SSR = ∑ ni (Y i − Y ⋅⋅ ) .
+
+                                 i=1
+
+
+
+
+This is also commonly denoted SSBetween or SSFactor .
+
+Its degrees of freedom are dfR = k − 1.                 11 / 154
+Error / Within-Group Sum of Squares
+
+                                  k        ni
+
+                                        ¯ )2 .
+                        SSE = ∑ ∑(Yij − Y i
+
+                                 i=1   j=1
+
+
+
+
+An extremely useful equivalent formula is
+
+                                       k
+
+                                                2
+                             SSE = ∑(ni − 1)s .
+                                                i
+
+                                      i=1
+
+
+
+
+Its degrees of freedom are
+
+                                dfE = N − k.
+
+
+
+
+                                                    12 / 154
+ANOVA Decomposition
+The fundamental identity is
+
+                              SST = SSR + SSE .
+
+
+
+Thus,
+
+ Total variation = between-group variation + within-group variation.
+
+
+
+Degrees of freedom decompose similarly:
+
+                       N − 1 = (k − 1) + (N − k).
+
+
+
+
+                                                                       13 / 154
+Mean Squares and the ANOVA F Statistic
+The between-group mean square is
+
+                                         SSR
+                               M SR =             .
+                                         k − 1
+
+
+The error mean square is
+
+                                         SSE
+                              M SE =              .
+                                        N − k
+
+
+The ANOVA statistic is
+
+                                       M SR
+                                 F =          .
+                                       M SE
+
+
+
+Under H0 ,
+
+                               F ∼ Fk−1,N −k .
+
+
+
+The test is right-tailed because unusually large values of F provide evidence
+against equality of means.                                                    14 / 154
+The ANOVA Table
+
+                Source         df     SS            MS           F
+        Factor/Regression   k − 1 SSR      SSR /(k − 1) M SR /M SE
+
+
+        Error/Residual      N − k SSE      SSE /(N − k)
+
+
+        Total               N − 1   SST
+
+
+
+Important reconstruction relationships are
+
+                            SST = SSR + SSE ,
+
+
+                             dfT = dfR + dfE ,
+
+
+                                           SS
+                                MS =            ,
+                                           df
+
+
+and
+
+                                      M SR
+                                F =             .
+                                      M SE
+
+
+
+                                                                     15 / 154
+Worked ANOVA Table Example
+Suppose four groups contain N = 32 observations and
+
+                      SSR = 180,      SSE = 280.
+
+
+Then
+
+                           dfR = 4 − 1 = 3,
+
+
+                          dfE = 32 − 4 = 28,
+
+
+                               dfT = 31.
+
+
+Also,
+
+                       SST = 180 + 280 = 460.
+
+
+
+
+                                                      16 / 154
+The mean squares are
+
+                                         180
+                                M SR =         = 60
+                                          3
+
+
+and
+
+                                         280
+                                M SE =         = 10.
+                                          28
+
+
+Therefore,
+
+                                         60
+                                  F =         = 6.
+                                         10
+
+
+The reference distribution is
+
+                                     F3,28 .
+
+
+A significant result means there is evidence that not all four population
+means are equal. It does not establish that every pair differs.
+
+
+
+
+                                                                            17 / 154
+The F-Distribution and F-Tables
+The F -distribution:
+
+    is continuous;
+    takes values from 0 to ∞;
+    is generally right-skewed;
+    is indexed by two degrees of freedom.
+
+We write
+
+                                F ∼ Fν1 ,ν2 ,
+
+
+where ν1 is the numerator degrees of freedom and ν2 is the denominator
+degrees of freedom.
+
+
+
+
+                                                                         18 / 154
+For one-factor ANOVA,
+
+                          ν1 = k − 1,        ν2 = N − k.
+
+
+A table value Fα;ν ,ν satisfies
+                  1   2
+
+
+
+
+                            P (Fν1 ,ν2 > Fα;ν1 ,ν2 ) = α.
+
+
+Reject H0 when
+
+                                  Fobs > Fα;ν1 ,ν2 .
+
+
+When asked to state a P -value from a table, compare Fobs with critical values
+corresponding to several upper-tail probabilities and report the resulting
+interval for P .
+
+
+
+
+                                                                            19 / 154
+Pooled Estimate of the Standard Deviation
+Classical ANOVA assumes
+                            2         2              2      2
+                        σ       = σ       = ⋯ = σ        = σ .
+                            1         2              k
+
+
+
+The pooled estimate of the common variance is
+
+                                          2
+                                      ^
+                                      σ       = M SE .
+
+
+
+Therefore, the pooled estimate of the common standard deviation is
+
+                                  sp = √M SE .
+
+
+
+For example, if
+
+                                  M SE = 18.49,
+
+
+then
+
+                                sp = √18.49 = 4.3.
+
+
+
+
+                                                                     20 / 154
+Be careful:
+
+                                    M SE
+
+
+estimates the variance, whereas
+
+                                    √M SE
+
+
+
+estimates the standard deviation.
+
+
+
+
+                                            21 / 154
+Assumptions of Classical One-Factor ANOVA
+Independence
+
+Observations should be independent within and between groups.
+
+This is mainly justified by the study design, not by a graph.
+
+Repeated measurements on the same person are not independent and
+generally require a different analysis.
+
+Normality
+
+Within each group, errors are assumed approximately Normal:
+                                              2
+                                εij ∼ N (0, σ ).
+
+
+ANOVA is often reasonably robust to moderate non-Normality, particularly
+with adequate and balanced sample sizes.
+
+
+
+
+                                                                           22 / 154
+Equal Variances
+
+The classical model assumes
+                                   2          2
+                               σ       = ⋯ = σ .
+                                   1          k
+
+
+
+This is called homogeneity of variance or homoscedasticity.
+
+
+
+
+                                                              23 / 154
+Checking ANOVA Assumptions
+Useful diagnostics include:
+
+    side-by-side boxplots;
+    histograms by group;
+    Normal Q-Q plot of residuals;
+    residual-versus-fitted plot;
+    group sample standard deviations;
+    examination for influential outliers.
+
+The residual is
+                                           ¯
+                               eij = Yij − Y i .
+
+
+A Q-Q plot that is approximately linear supports Normality.
+
+A residual-versus-fitted plot should show approximately constant vertical
+spread. A pronounced funnel pattern suggests unequal variance.
+
+Formal tests such as Shapiro-Wilk may supplement graphical assessment, but
+should not replace it.
+
+
+
+                                                                            24 / 154
+What to Do When Assumptions Are Questionable
+Possible responses include:
+
+    transform the response;
+    use a procedure designed for unequal variances;
+    use an appropriate rank-based procedure such as Kruskal-Wallis;
+    use a model appropriate to the response distribution;
+    use a method that accounts for dependence.
+
+The method should be chosen according to the scientific question and data
+structure, not by an automatic rule such as "non-Normal means use a
+nonparametric test."
+
+
+
+
+                                                                            25 / 154
+After the Omnibus ANOVA
+A significant ANOVA answers:
+
+      Is there evidence that at least two means differ?
+
+It does not answer:
+
+      Which means differ?
+
+More specific questions can be handled using:
+
+    planned contrasts;
+    linear combinations of means;
+    pairwise comparisons;
+    multiple-comparison procedures such as Bonferroni.
+
+
+
+
+                                                          26 / 154
+Tukey Multiple Comparisons and Means-Comparison Diagrams
+After a significant omnibus ANOVA, we know that
+
+                  not all population means are equal.
+
+
+
+However, the ANOVA does not tell us which specific population means
+differ.
+
+A common follow-up procedure is Tukey's Honestly Significant Difference
+(Tukey HSD) method.
+
+Tukey's method is designed for making all pairwise comparisons among the
+population means while controlling the family-wise Type I error rate.
+
+
+
+
+                                                                          27 / 154
+Why Tukey HSD Is Needed
+Suppose there are
+
+                                      k
+
+
+population means:
+                              μ1 , μ2 , … , μk .
+
+
+The total number of pairwise comparisons is
+
+                                    k(k − 1)
+                             m =                 .
+                                          2
+
+
+For example, when
+
+                                   k = 5,
+
+
+there are
+
+                                    5(4)
+                             m =              = 10
+                                      2
+
+
+pairwise comparisons.
+                                                     28 / 154
+Testing all 10 differences separately with ordinary unadjusted t-tests would
+inflate the family-wise Type I error rate.
+
+Tukey's procedure adjusts for this multiplicity.
+
+
+
+
+                                                                               29 / 154
+Pairwise Differences
+A pairwise comparison between groups i and j concerns
+
+                                      μi − μj .
+
+
+The sample estimate is
+                                      ¯     ¯
+                                      Y i − Y j.
+
+
+A Tukey confidence interval is constructed for each pairwise population
+difference.
+
+The important interpretive rule is:
+
+             0 ∈ CI ⟹ no statistically significant difference
+
+
+
+and
+
+              0 ∉ CI ⟹ statistically significant difference.
+
+
+
+
+                                                                          30 / 154
+Interpreting the Sign of a Tukey Confidence Interval
+Suppose the Tukey confidence interval for
+
+                                      μi − μj
+
+
+is entirely positive:
+
+                            (a, b),       0 < a < b.
+
+
+Then
+
+                                 μi − μj > 0,
+
+
+so there is evidence that
+
+                                      μi > μj .
+
+
+
+
+                                                       31 / 154
+If the entire interval is negative:
+
+                              (a, b),       a < b < 0,
+
+
+then
+
+                                      μi − μj < 0,
+
+
+so there is evidence that
+
+                                        μi < μj .
+
+
+
+If the interval contains 0, the two means are not significantly different at the
+stated family confidence level.
+
+
+
+
+                                                                                   32 / 154
+Example: Reading Tukey Output
+Suppose the following Tukey 95% confidence intervals are obtained:
+
+                         Comparison         95% CI
+                         A-B            (−1.8, 2.6)
+
+
+                         A-C            (0.7, 4.9)
+
+
+                         A-D            (−1.2, 2.1)
+
+
+                         B-C            (0.3, 4.4)
+
+
+                         B-D            (−1.9, 1.7)
+
+
+                         C-D            (−5.0,   − 0.6)
+
+
+
+Interpretation:
+
+    A and B are not significantly different because 0 lies in the interval;
+    A and D are not significantly different;
+    B and D are not significantly different;
+    A and C are significantly different;
+    B and C are significantly different;
+    C and D are significantly different.
+                                                                              33 / 154
+This suggests that A, B, and D form one cluster of similar means, while C forms
+a separate cluster.
+
+
+
+
+                                                                             34 / 154
+Means-Comparison Diagram
+A means-comparison diagram summarizes the Tukey pairwise comparison
+results.
+
+The usual procedure is:
+
+ 1. order the sample means from smallest to largest;
+ 2. place the sample means on a horizontal line;
+ 3. connect groups that are not significantly different;
+ 4. do not connect groups that are significantly different.
+
+The purpose is to visually summarize the homogeneous subsets.
+
+
+
+
+                                                                      35 / 154
+Worked Means-Comparison Diagram Example
+Suppose the sample means are
+
+                                    ȳ E = 7.5,
+
+
+                                    ȳ       = 8.0,
+                                         C
+
+
+
+                                   ȳ B = 11.0,
+
+
+                                   ȳ        = 12.0,
+                                        A
+
+
+
+and
+
+                                   ȳ D = 12.5.
+
+
+Suppose Tukey's method shows:
+
+      E and C are not significantly different;
+      B, A, and D are not significantly different;
+      every comparison between the first set and the second set is significant.
+
+Then the means-comparison diagram is
+
+E             C                    B                   A      D
+7.5           8.0                  11.0                12.0   12.5                36 / 154
+Thus, the homogeneous subsets are
+
+                                    E, C
+
+
+
+and
+
+                                B, A, D.
+
+
+
+
+                                           37 / 154
+Important Caution: Homogeneous Subsets Need Not Always Be
+Disjoint
+In some datasets, Tukey comparisons may produce overlapping groups.
+
+For example, suppose:
+
+    A is not significantly different from B;
+    B is not significantly different from C;
+    but A and C are significantly different.
+
+Then B may belong to two overlapping homogeneous subsets.
+
+So a means-comparison diagram should be constructed from the actual
+pairwise results, not by assuming that all groups must fall into completely
+separate clusters.
+
+
+
+
+                                                                              38 / 154
+Reading SPSS Tukey Output
+SPSS commonly reports both
+
+                                   A − B
+
+
+and
+
+                                   B − A.
+
+
+These are the same comparison written in opposite directions.
+
+For example,
+
+                                A − B = 2.3
+
+
+and
+
+                               B − A = −2.3.
+
+
+The corresponding confidence intervals are also sign reversals.
+
+Therefore, when constructing a means-comparison diagram, students only
+need the unique pairwise comparisons.
+
+
+                                                                         39 / 154
+For
+
+                                  k = 5,
+
+
+there are
+
+                                5(4)
+                                       = 10
+                                  2
+
+
+unique pairwise comparisons, even though SPSS may display 20 directional
+rows.
+
+
+
+
+                                                                           40 / 154
+Fast Exam Strategy for Tukey Output
+When given a large Tukey table:
+
+ 1. identify the sample means;
+ 2. order the means from smallest to largest;
+ 3. examine only the unique pairwise comparisons;
+ 4. mark each comparison as:
+        significant if 0 is not in the CI;
+        not significant if 0 is in the CI;
+ 5. connect means that are not significantly different;
+ 6. verify that groups joined by the same line are mutually compatible with
+    the Tukey results.
+
+
+
+
+                                                                              41 / 154
+Tukey and the Overall ANOVA
+A Tukey comparison is usually interpreted after the omnibus ANOVA has
+established evidence that the means are not all equal.
+
+The logical sequence is
+
+ANOVA ⟹ evidence of some difference ⟹ Tukey pairwise comparisons
+
+
+
+The ANOVA asks:
+
+       Are all population means equal?
+
+Tukey asks:
+
+       Which specific pairs of means differ?
+
+These are related but distinct questions.
+
+
+
+
+                                                                        42 / 154
+Linear Combinations of Means
+A linear combination has the form
+
+                      L = c 1 μ1 + c 2 μ2 + ⋯ + c k μk .
+
+
+
+Its estimator is
+
+                         ^ = c Y¯            ¯
+                         L    1   1 + ⋯ + ck Y k .
+
+
+
+
+A linear combination is a contrast when
+
+                                    k
+
+
+                                 ∑ ci = 0.
+
+                                 i=1
+
+
+
+
+                                                           43 / 154
+Constructing Contrasts
+Pairwise comparison
+
+Compare groups 1 and 2:
+
+                             L = μ1 − μ2 .
+
+
+Coefficients:
+
+                            (1, −1, 0, … , 0).
+
+
+
+One group versus the average of two groups
+
+                           μ2 + μ3                 1          1
+                L = μ1 −             = μ1 −            μ2 −       μ3 .
+                              2                    2          2
+
+
+Coefficients:
+
+                                     1        1
+                            (1, −        ,−       ).
+                                     2        2
+
+
+
+
+                                                                         44 / 154
+Average of two groups versus another average
+
+                                 μ1 + μ2               μ3 + μ4
+                         L =                      −                 .
+                                         2                     2
+
+
+Coefficients:
+
+                                 1       1        1        1
+                             (       ,       ,−       ,−       ).
+                                 2       2        2        2
+
+
+A useful exam strategy is:
+
+ 1. write the comparison in words;
+ 2. translate each average carefully;
+ 3. subtract the second quantity from the first;
+ 4. read off the coefficients;
+ 5. verify that the coefficients sum to zero.
+
+
+
+
+                                                                        45 / 154
+Standard Error of a Linear Combination
+For independent groups under the common-variance ANOVA model,
+
+                                              k         2
+                                                    c
+                                                         i
+                         SE(L) = M S
+                            ^
+                                             E ∑             .
+                                    ⎷                ni
+                                              i=1
+
+
+
+
+If all groups have the same sample size n,
+
+                                      k
+                                 MS
+                                     E
+                            ^ = 
+                         SE(L)
+                                         2
+                                       ∑c .
+                                         i
+                                ⎷  n
+                                               i=1
+
+
+
+
+Notice that the coefficients are squared in the standard error.
+
+
+
+
+                                                                  46 / 154
+t-Test and Confidence Interval for a Linear Combination
+To test
+
+                              H 0 : L = L0 ,
+
+
+use
+
+                                    ^
+                                    L − L0
+                              t =            .
+                                       ^
+                                    SE(L)
+
+
+
+The degrees of freedom come from the ANOVA error term:
+
+                              df = N − k.
+
+
+
+A (1 − α)100% confidence interval is
+
+                           ^ ± t
+                           L                 ^
+                                          SE(L).
+                                 α/2,N −k
+
+
+
+
+                                                          47 / 154
+Worked Contrast Example
+Suppose
+
+                   ȳ 1 = 20,       ȳ 2 = 14,            ȳ 3 = 16,
+
+
+each group has n = 10, and
+
+                                   M SE = 25.
+
+
+Compare group 1 with the average of groups 2 and 3:
+
+                                         1           1
+                           L = μ1 −          μ2 −        μ3 .
+                                         2           2
+
+
+Then
+
+                                   1             1
+                        ^
+                        L = 20 −       (14) −        (16) = 5.
+                                   2             2
+
+
+The standard error is
+
+                                      2        2
+                        25         1        1
+                  ^           2
+               SE(L) =     [1 + (−   ) + (−   ) ].
+                          ⎷ 10                   2               2
+                                                                       48 / 154
+Thus,
+
+                             ^
+                          SE(L) = √3.75 ≈ 1.936.
+
+
+Therefore,
+
+                                   5
+                            t =           ≈ 2.583.
+                                  1.936
+
+
+Since N = 30 and k = 3,
+
+                                  df = 27.
+
+
+
+
+                                                     49 / 154
+Effects, Additivity, and Interaction
+Suppose two factors each have two levels, producing means
+                             μ11 , μ12 , μ21 , μ22 .
+
+
+
+Main effect of factor A
+
+                             μ11 + μ12         μ21 + μ22
+                      LA =                 −               .
+                                  2                    2
+
+
+
+Main effect of factor B
+
+                             μ11 + μ21         μ12 + μ22
+                      LB =                 −               .
+                                  2                    2
+
+
+
+
+                                                               50 / 154
+Interaction
+Interaction asks whether the effect of one factor changes across levels of the
+other.
+
+It is a difference of differences:
+
+                      LAB = (μ11 − μ21 ) − (μ12 − μ22 ).
+
+
+
+Equivalently,
+
+                        LAB = μ11 − μ12 − μ21 + μ22 .
+
+
+
+No interaction corresponds to
+
+                                     LAB = 0.
+
+
+Once the scientific effect has been expressed as a linear combination, the
+same t-tools apply.
+
+
+
+
+                                                                                 51 / 154
+The Multiple-Comparisons Problem
+When many hypotheses are tested, the probability of making at least one Type
+I error increases.
+
+The family-wise error rate is
+
+                P (at least one Type I error in the family).
+
+
+The Bonferroni method controls this rate.
+
+
+
+
+                                                                           52 / 154
+Bonferroni Method
+If m comparisons are planned and the desired family-wise significance level
+is αF , use
+
+                                        αF
+                                 αI =
+                                        m
+
+
+for each individual test.
+
+For all pairwise comparisons among k groups,
+
+                                    k(k − 1)
+                              m =              .
+                                        2
+
+
+
+
+                                                                              53 / 154
+              m = 10.
+
+
+If
+
+          αF = 0.05,
+
+
+then
+
+              0.05
+       αI =          = 0.005.
+              10
+
+
+
+
+                                54 / 154
+Bonferroni Pairwise Tests
+For H0 : μi − μj = 0,
+
+the standard error based on the pooled ANOVA variance is
+
+                                                  1            1
+                     ¯     ¯
+                  SE(Y i − Y j ) = √M SE (             +            ).
+                                                  ni           nj
+
+
+
+
+Then
+
+                                    ¯    ¯
+                                    Yi − Yj
+                        t =                                .
+                              √M SE (1/ni + 1/nj )
+
+
+
+Use
+
+                                df = N − k.
+
+
+Reject the individual comparison when
+                                         αF
+                                Praw ≤        .
+                                         m
+                                                                         55 / 154
+Bonferroni Confidence Intervals
+For m two-sided comparisons with family confidence level 1 − αF ,
+
+                                                                 1        1
+               (ȳ       − ȳ ) ± tα       /(2m),N −k √
+                                                        M SE (        +        ).
+                     i       j         F
+                                                                 ni       nj
+
+
+
+
+The Bonferroni critical value is larger than the ordinary critical value, so
+simultaneous intervals are wider.
+
+An equivalent adjusted −P approach is
+
+                                 Padj = min(mPraw , 1).
+
+
+
+
+                                                                                    56 / 154
+Worked Bonferroni Setup
+Suppose k = 6 means are compared pairwise.
+
+Then
+
+                                        6(5)
+                               m =             = 15.
+                                           2
+
+
+For
+
+                                    αF = 0.05,
+
+
+                                    0.05
+                             αI =          ≈ 0.003333.
+                                     15
+
+
+For two-sided Bonferroni confidence intervals, each tail receives
+
+                               0.05
+                                        ≈ 0.001667.
+                               2(15)
+
+
+Thus the critical value is
+
+                                    t0.001667,N −k .
+
+                                                                    57 / 154
+Bonferroni Margin of Error: Explicit Formula
+For all pairwise comparisons among k groups, the number of comparisons is
+
+                                       k(k − 1)
+                                m =                   .
+                                            2
+
+
+If the desired family-wise significance level is
+                                       αF ,
+
+
+then the Bonferroni individual comparison-wise level is
+
+                                            αF
+                                   αI =           .
+                                            m
+
+
+For a two-sided confidence interval, each tail uses
+
+                                       αF
+                                              .
+                                       2m
+
+
+
+
+                                                                            58 / 154
+The pairwise standard error is
+
+                                                      1           1
+                     ¯     ¯
+                  SE(Y i − Y j ) = √M SE (                +           ).
+                                                  ni          nj
+
+
+
+
+Therefore, the Bonferroni margin of error is
+
+                                                          1           1
+                M E = tα                 √M SE (              +           ).
+                           F /(2m), N −k
+                                                      ni          nj
+
+
+
+
+The corresponding Bonferroni confidence interval is
+
+                              (ȳ i − ȳ j ) ± M E.
+
+
+
+
+                                                                               59 / 154
+Equal Sample Sizes
+If all groups have the same sample size
+                                ni = nj = n,
+
+
+then
+
+                               1         1        2
+                                     +        =       .
+                               ni        nj       n
+
+
+Thus,
+
+                                                  2M SE
+                           ¯     ¯
+                        SE(Y i − Y j ) = √                        .
+                                                          n
+
+
+
+and
+
+                                                      2M SE
+                      M E = tα       /(2m), N −k
+                                                 √                    .
+                                 F
+                                                              n
+
+
+
+This is especially useful in balanced ANOVA problems because the margin of
+error is the same for every pairwise comparison.
+                                                                             60 / 154
+Worked Bonferroni Margin-of-Error Example
+Suppose there are
+
+                                   k = 5
+
+
+groups, each containing
+
+                                   n = 6
+
+
+observations.
+
+Suppose
+
+                            M SE = 0.89352.
+
+
+The total number of pairwise comparisons is
+
+                                   5(4)
+                             m =           = 10.
+                                    2
+
+
+
+
+                                                   61 / 154
+For a family-wise significance level of
+
+                                    αF = 0.05,
+
+
+the individual comparison-wise level is
+
+                                        0.05
+                                αI =           = 0.005.
+                                        10
+
+
+For a two-sided confidence interval, each tail uses
+
+                                  0.005
+                                          = 0.0025.
+                                    2
+
+
+If the error degrees of freedom are
+
+                             df = N − k = 30 − 5 = 25,
+
+
+then the critical value is
+
+                                 t0.0025,25 ≈ 3.078.
+
+
+The pairwise standard error is
+
+                                                  1       1
+                         SE = √0.89352 (              +       ).
+                                                  6       6
+                                                                   62 / 154
+Therefore,
+
+                                              1
+                    SE = √0.89352 (               ) ≈ 0.54575.
+                                              3
+
+
+
+The Bonferroni margin of error is
+
+                     M E = 3.078(0.54575) ≈ 1.680.
+
+
+Thus, every Bonferroni pairwise interval has the form
+
+                             (ȳ       − ȳ ) ± 1.680.
+                                   i      j
+
+
+
+
+                                                                 63 / 154
+Short Practice Questions
+Question 1
+
+A Tukey 95% confidence interval for
+                                  μA − μB
+
+
+is
+
+                                (−2.4, 1.1).
+
+
+Are the population means significantly different at the 5% family-wise level?
+
+
+
+
+                                                                                64 / 154
+Solution
+No.
+
+Since
+
+                               0 ∈ (−2.4, 1.1),
+
+
+there is insufficient evidence of a difference between
+                                      μA
+
+
+and
+                                      μB .
+
+
+
+
+                                                         65 / 154
+Question 2
+A Tukey 95% confidence interval for
+
+                                 μC − μD
+
+
+is
+
+                                (0.8, 4.2).
+
+
+What can you conclude?
+
+
+
+
+                                              66 / 154
+Solution
+Because the interval is entirely positive,
+
+                                 0 ∉ (0.8, 4.2).
+
+
+Therefore, the means are significantly different and
+
+                                    μC > μD .
+
+
+
+
+                                                       67 / 154
+Question 3
+Five groups are compared using all pairwise Bonferroni comparisons with
+
+                                  αF = 0.05.
+
+
+Find:
+
+a. the number of pairwise comparisons;
+
+b. the individual comparison-wise significance level;
+
+c. the tail probability used for a two-sided Bonferroni confidence interval.
+
+
+
+
+                                                                               68 / 154
+Solution
+The number of comparisons is
+
+                                       5(4)
+                               m =            = 10.
+                                        2
+
+
+Thus,
+
+                                      0.05
+                             αI =            = 0.005.
+                                      10
+
+
+For a two-sided interval, each tail uses
+
+                                0.005
+                                        = 0.0025.
+                                  2
+
+
+Therefore,
+
+             m = 10,        αI = 0.005,         tail area = 0.0025.
+
+
+
+
+                                                                      69 / 154
+Nested Models and Extra Sum of Squares
+The extra-sum-of-squares F-test compares two nested models.
+
+The reduced model contains fewer parameters.
+
+The full model contains all reduced-model terms plus additional terms.
+
+The reduced model must be obtainable from the full model by setting some
+full-model parameters to zero or imposing equivalent restrictions.
+
+Let
+
+               SSER = reduced-model error sum of squares
+
+
+and
+
+                 SSEF = full-model error sum of squares.
+
+
+Because the full model is more flexible,
+
+                               SSEF ≤ SSER .
+
+
+The additional variation explained is
+
+                         SSextra = SSER − SSEF .                           70 / 154
+Extra-Sum-of-Squares F Statistic
+Let dfR and dfF be the residual degrees of freedom of the reduced and full
+models.
+
+The extra degrees of freedom are
+
+                                dfextra = dfR − dfF .
+
+
+
+The test statistic is
+
+                              (SSER − SSEF )/(dfR − dfF )
+                        F =                                 .
+                                       SSEF /dfF
+
+
+
+Under H0 ,
+
+                                 F ∼ FdfR −dfF , dfF .
+
+
+
+The numerator measures the reduction in unexplained variation per added
+parameter.
+
+The denominator is the residual mean square from the full model.
+
+                                                                             71 / 154
+Worked Extra-Sum-of-Squares Example
+Suppose
+
+                   SSER = 520,          dfR = 45,
+
+
+and
+
+                   SSEF = 400,          dfF = 42.
+
+
+Then
+
+                   SSextra = 520 − 400 = 120,
+
+
+and
+
+                     dfextra = 45 − 42 = 3.
+
+
+Therefore,
+
+                                  120
+                     M Sextra =         = 40.
+                                  3
+
+
+
+
+                                                    72 / 154
+The full-model MSE is
+
+                                        400
+                          M SEF =                ≈ 9.524.
+                                         42
+
+
+Hence,
+
+                                       40
+                                F =           ≈ 4.20.
+                                      9.524
+
+
+The reference distribution is
+
+                                       F3,42 .
+
+
+
+
+                                                            73 / 154
+Understanding "After Accounting For"
+Suppose the question is:
+
+      Does age group affect mean pulse rate after accounting for gender?
+
+Then gender belongs in both models.
+
+A conceptual reduced model is
+
+                             Pulse = Gender + error.
+
+
+A conceptual full model is
+
+                  Pulse = Gender + Age Group + error.
+
+
+The extra-sum-of-squares test asks whether adding age group significantly
+reduces the unexplained variation after gender is already included.
+
+This wording is common in more challenging exam questions.
+
+
+
+
+                                                                            74 / 154
+Relationship Between t and F
+When the full model adds exactly one parameter, the extra-sum-of-squares
+test has one numerator degree of freedom.
+
+In that special case,
+
+                                         2
+                                   F = t .
+
+
+Thus, a two-sided t-test of one coefficient and the corresponding one-degree-
+of-freedom F -test produce the same P -value.
+
+
+
+
+                                                                                75 / 154
+Kruskal-Wallis H Test
+The Kruskal-Wallis test is a rank-based procedure for comparing k ≥ 2
+independent groups.
+
+It generalizes the rank-sum idea to several groups.
+
+A careful statement of hypotheses is
+
+              H0 : the population distributions are the same
+
+
+versus
+
+             Ha : at least one population distribution differs.
+
+
+Under additional assumptions of similarly shaped distributions differing
+mainly in location, it may be interpreted as a comparison of population
+locations or medians.
+
+It should not automatically be described as a test of population means.
+
+
+
+
+                                                                           76 / 154
+Assumptions of Kruskal-Wallis
+Typical assumptions include:
+
+    independent observations;
+    independent groups;
+    an ordinal or quantitative response;
+    observations that can be meaningfully ranked;
+    an appropriate sampling or experimental design.
+
+For a simple location/median interpretation, similarly shaped population
+distributions are important.
+
+
+
+
+                                                                           77 / 154
+Ranking for Kruskal-Wallis
+Procedure:
+
+ 1. combine all observations from all groups;
+ 2. rank them from smallest to largest;
+ 3. assign rank 1 to the smallest observation;
+ 4. assign average ranks to ties;
+ 5. return the ranks to their original groups;
+ 6. calculate each group's rank sum Ri .
+
+A valuable arithmetic check is
+
+                             k
+                                      N (N + 1)
+                           ∑ Ri =                 .
+                                           2
+                            i=1
+
+
+
+
+                                                      78 / 154
+Tied Ranks
+Suppose three equal observations would occupy ranks
+
+                                     4, 5, 6.
+
+
+Each receives the average rank
+
+                                 4 + 5 + 6
+                                             = 5.
+                                      3
+
+
+When ties occur, the test statistic may require a tie correction. Statistical
+software normally performs this automatically.
+
+
+
+
+                                                                                79 / 154
+Kruskal-Wallis Statistic
+Ignoring the tie correction initially,
+
+                                          k            2
+                                12                 R
+                                                       i
+                     H =                 ∑                  − 3(N + 1).
+                             N (N + 1)             ni
+                                         i=1
+
+
+
+
+For sufficiently large samples, under H0 ,
+
+                                               2
+                                     H ≈ χ             .
+                                               k−1
+
+
+
+
+Therefore,
+
+                                     df = k − 1.
+
+
+
+The test is right-tailed:
+                                               2
+                            P -value = P (χ                ≥ Hobs ).
+                                               k−1
+
+
+
+
+                                                                          80 / 154
+Tie Correction
+If tied groups have sizes
+
+                                 t1 , t2 , … ,
+
+
+define
+                                                3
+                                      ∑ (t          − tj )
+                                        j       j
+                            C = 1 −                          .
+                                            3
+                                       N        − N
+
+
+Then
+
+                                                    H
+                              Hcorrected =              .
+                                                    C
+
+
+
+
+                                                                 81 / 154
+Using a Chi-Square Table
+A chi-square critical value
+                                        2
+                                       χα,ν
+
+
+satisfies
+                                   2        2
+                              P (χν > χα,ν ) = α.
+
+
+For Kruskal-Wallis:
+
+  1. calculate H ;
+  2. determine df = k − 1;
+  3. locate that row in the chi-square table;
+  4. compare H with critical values;
+  5. determine the P -value range or make the decision at the stated α.
+
+Because Kruskal-Wallis uses the right tail, do not double the tail probability.
+
+
+
+
+                                                                                  82 / 154
+Worked Kruskal-Wallis Example
+Suppose three independent groups each have five observations, so
+
+                                        N = 15.
+
+
+Their rank sums are
+
+                  R1 = 20,              R2 = 40,              R3 = 60.
+
+
+First verify:
+
+                               20 + 40 + 60 = 120
+
+
+and
+
+                                   15(16)
+                                                = 120.
+                                        2
+
+
+Now,
+
+                                        2            2            2
+                       12          20           40           60
+                H =            (            +            +            ) − 3(16).
+                      15(16)        5           5            5
+
+
+
+                                                                                   83 / 154
+Thus,
+
+              H = 0.05(80 + 320 + 720) − 48 = 56 − 48 = 8.
+
+
+The degrees of freedom are
+
+                                df = 3 − 1 = 2.
+
+
+The P -value is
+                                          2
+                                   P (χ       ≥ 8).
+                                          2
+
+
+
+Since this is below 0.05, reject H0 at the 5% level.
+
+
+
+
+                                                             84 / 154
+ANOVA versus Kruskal-Wallis
+
+       Feature             One-Factor ANOVA              Kruskal-Wallis
+Response               Quantitative                Ordinal or quantitative
+                                                   Rank/distributional
+Main target            Population means
+                                                   differences
+Uses raw values        Yes                         Uses ranks
+Classical reference
+                       F                           Approximate χ2
+distribution
+Equal-variance
+                       Yes                         Not in the same form
+assumption
+Normality assumption Classical model assumes it Not required
+Independent groups     Yes                         Yes
+                       k − 1numerator, N − k
+Global df                                          k − 1
+                       denominator
+
+Kruskal-Wallis is not simply "ANOVA without Normality." The inferential
+target is different.
+
+                                                                             85 / 154
+Procedure Selection Guide
+Use one-factor ANOVA when comparing means across three or more
+independent groups under an appropriate mean-based model.
+
+Use a contrast when the question concerns a specific scientifically
+meaningful linear comparison of several means.
+
+Use Bonferroni when several comparisons are being made and family-wise
+Type I error should be controlled.
+
+Use an extra-sum-of-squares F-test when comparing nested models or
+testing whether additional terms improve a model after other terms have
+been accounted for.
+
+Use Kruskal-Wallis when comparing several independent groups using a
+rank-based approach.
+
+
+
+
+                                                                          86 / 154
+Complete One-Factor ANOVA Workflow
+ 1. Identify the factor, its levels, and the quantitative response.
+ 2. Define μ1 , … , μk .
+ 3. State
+
+                                H 0 : μ1 = ⋯ = μk
+
+
+   versus
+
+                          Ha : not all means are equal.
+
+
+ 4. Check independence, Normality, equal variance, and outliers.
+ 5. Calculate or obtain SSR , SSE , and SST .
+ 6. Determine
+
+                        dfR = k − 1,         dfE = N − k.
+
+
+ 7. Calculate
+
+                                 SSR                    SSE
+                       M SR =           ,     M SE =          .
+                                  dfR                   dfE
+
+
+
+
+                                                                      87 / 154
+8 Calculate
+
+                                          M SR
+                                 F =             .
+                                          M SE
+
+
+9 Use Fk−1,N −k to obtain the P -value.
+
+10 State the conclusion in context.
+
+11 If appropriate, conduct planned or multiplicity-adjusted follow-up
+comparisons.
+
+
+
+
+                                                                        88 / 154
+Complete Contrast Workflow
+1) Translate the research question into
+
+                                  L = ∑ c i μi .
+
+
+
+2) Verify ∑ ci = 0 if it is a contrast. 3) Calculate
+
+                                  ^ = ∑ c ȳ .
+                                  L      i         i
+
+
+
+
+4) Calculate
+
+                                                           2
+                                                       c
+                                                           i
+                              ^
+                           SE(L) = √M SE ∑                     .
+                                                       ni
+
+
+
+5) Test
+
+                                   H 0 : L = L0 .
+
+
+6) Calculate
+
+                                         ^ − L
+                                         L     0
+                                   t =             .
+                                            ^
+                                         SE(L)                     89 / 154
+7) Use
+
+                                 df = N − k.
+
+
+8) Find the P -value or construct a confidence interval.
+
+9) Interpret the result in the language of the original comparison.
+
+
+
+
+                                                                      90 / 154
+Complete Bonferroni Workflow
+1) Identify the family of comparisons.
+
+2) Determine m.
+
+3) Choose family-wise level αF .
+
+4) Calculate
+                                            αF
+                                   αI =          .
+                                            m
+
+
+5) For two-sided intervals, use tail area
+                                       αF
+                                            .
+                                       2m
+
+
+6) Calculate the appropriate standard errors.
+
+7) Perform the tests or construct the intervals.
+
+8) Interpret the results while maintaining family-wise protection.
+
+
+                                                                     91 / 154
+Complete Extra-Sum-of-Squares Workflow
+1) Identify the reduced model.
+
+2) Identify the full model.
+
+3) Verify that the models are nested.
+
+4) Identify the extra parameters being tested.
+
+5) Obtain SSER , dfR , SSEF , and dfF .
+
+6) Calculate
+
+                          SSextra = SSER − SSEF .
+
+
+7) Calculate
+
+                              dfextra = dfR − dfF .
+
+
+8) Calculate
+
+                                    SSextra /dfextra
+                              F =                      .
+                                     SSEF /dfF
+
+
+                                                           92 / 154
+9) Use
+
+                                  Fdf                .
+                                        extra ,dfF
+
+
+
+
+10) Interpret whether the additional terms contribute after accounting for the
+reduced-model terms.
+
+
+
+
+                                                                             93 / 154
+Complete Kruskal-Wallis Workflow
+ 1. Verify independent groups and a rankable response.
+ 2. State the hypotheses.
+ 3. Pool the observations.
+ 4. Rank from smallest to largest.
+ 5. Assign average ranks to ties.
+ 6. Calculate each Ri .
+ 7. Verify
+
+                                         N (N + 1)
+                              ∑ Ri =                 .
+                                             2
+
+
+ 8. Calculate H .
+ 9. Apply tie correction when needed.
+10. Use
+
+                                   df = k − 1.
+
+
+11. Obtain the right-tail probability from χ2k−1 .
+12. Interpret the conclusion in terms of distributions/ranks.
+
+
+
+                                                                94 / 154
+Practice Question 1
+At a certain college, a random sample of 40 students was randomly assigned to
+5 different study methods, with 8 students in each group. After two weeks,
+each student completed the same achievement test. The five study methods
+were labelled A, B, C, D, and E.
+
+At the 5% significance level, a one-factor ANOVA showed that there was a
+difference in mean achievement score between at least two of the five study
+methods. Assume that all assumptions required for the analyses below are
+satisfied.
+
+Define the parameters as follows:
+
+              μA = mean achievement score for Method A,
+
+
+              μB = mean achievement score for Method B,
+
+
+              μC = mean achievement score for Method C,
+
+
+              μD = mean achievement score for Method D,
+
+
+              μE = mean achievement score for Method E.
+
+
+
+
+                                                                              95 / 154
+Table 1: Summary Statistics
+
+                Study Method n Mean Standard Deviation
+                A             8   12.0                2.0
+                B             8   11.0                2.0
+                C             8    8.0                2.0
+                D             8   12.5                2.0
+                E             8    7.5                2.0
+
+
+Table 2: One-Factor ANOVA
+
+       Source       Sum of Squares df Mean Square           F   P   -value
+   Between Groups           170.400      4   42.600 10.650 < 0.001
+   Within Groups            140.000 35        4.000
+   Total                    310.400 39
+
+
+                                                                             96 / 154
+Table 3: Tukey 95% Multiple Comparisons
+The table below gives the unique pairwise Tukey comparisons.
+
+                      Mean       Std.    Adjusted P -
+Comparison                                                        95% CI
+                 Difference     Error          value
+A-B                      1.0     1.000          0.854    (−1.875, 3.875)
+
+
+A-C                      4.0     1.000          0.003      (1.125, 6.875)
+
+
+A-D                      -0.5    1.000          0.987    (−3.375, 2.375)
+
+
+A-E                      4.5     1.000       < 0.001       (1.625, 7.375)
+
+
+B-C                      3.0     1.000          0.037      (0.125, 5.875)
+
+
+B-D                      -1.5    1.000          0.569    (−4.375, 1.375)
+
+
+B-E                      3.5     1.000          0.011      (0.625, 6.375)
+
+
+C-D                      -4.5    1.000       < 0.001 (−7.375,   − 1.625)
+
+
+C-E                      0.5     1.000          0.987    (−2.375, 3.375)
+
+
+D-E                      5.0     1.000       < 0.001       (2.125, 7.875)
+
+
+
+                                                                        97 / 154
+Questions
+a) Based on the Tukey 95% confidence intervals, construct a means-
+comparisons diagram summarizing which study methods have population
+means that are not significantly different from one another.
+
+b) At the 95% family confidence level, use the Bonferroni method for all
+pairwise comparisons among the five study methods.
+
+Calculate:
+
+ 1. the number of pairwise comparisons m;
+ 2. the individual comparison-wise significance level αI ;
+ 3. the appropriate two-sided critical t value;
+ 4. the standard error for a pairwise difference; and
+ 5. the Bonferroni margin of error.
+
+c) Develop a linear combination to compare the average mean achievement
+score of Methods A and B with the mean achievement score of Method E
+alone.
+
+Then test this contrast at the 1% significance level. Show all steps.
+
+
+
+                                                                           98 / 154
+Solution to (a)
+Two population means are judged significantly different by Tukey's method
+when the corresponding Tukey confidence interval for their difference does
+not contain 0.
+
+From Table 3:
+
+      A and B are not significantly different;
+      A and D are not significantly different;
+      B and D are not significantly different;
+      C and E are not significantly different.
+
+The two homogeneous subsets are therefore
+
+                                       E, C
+
+
+
+and
+
+                                     B, A, D .
+
+
+
+
+                                                                             99 / 154
+Ordering the sample means from smallest to largest gives
+
+E           C                    B           A             D
+7.5         8.0                  11.0        12.0          12.5
+────────────                     ─────────────────────────
+
+Thus, E and C form one group of means that are not significantly different,
+while B, A, and D form another.
+
+
+
+
+                                                                              100 / 154
+Solution to (b)
+There are
+
+                                       k = 5
+
+
+groups.
+
+The number of pairwise comparisons is
+
+                              k(k − 1)          5(4)
+                        m =                 =          = 10.
+                                  2               2
+
+
+Therefore,
+
+                                     m = 10 .
+
+
+For a family-wise significance level
+
+                                  αF = 0.05,
+
+
+the Bonferroni individual comparison-wise significance level is
+
+                                αF         0.05
+                         αI =          =          = 0.005.
+                                m          10
+                                                                  101 / 154
+Thus,
+
+                                     αI = 0.005 .
+
+
+
+Because each comparison is two-sided, the probability in each tail is
+
+                              αI           0.005
+                                   =                = 0.0025.
+                              2                2
+
+
+The error degrees of freedom from the ANOVA table are
+
+                         df = N − k = 40 − 5 = 35.
+
+
+Hence the critical value is
+
+                                   t0.0025,35 ≈ 2.996.
+
+
+Thus,
+                                           ∗
+                                       t       ≈ 2.996 .
+
+
+The pooled variance estimate is
+
+                                       M SE = 4.
+
+
+
+
+                                                                        102 / 154
+Since each group has sample size
+
+                                ni = nj = 8,
+
+
+the standard error of any pairwise difference is
+
+                                                   1        1
+                     ¯     ¯
+                  SE(Y i − Y j ) = √M SE (              +        ).
+                                                   ni       nj
+
+
+
+Therefore,
+
+                                   1       1
+                      SE = √4 (        +       ) = √1 = 1.
+                                   8       8
+
+
+
+Hence,
+
+                                   SE = 1 .
+
+
+
+
+                                                                      103 / 154
+The Bonferroni margin of error is
+                                          ∗
+                                M E = t SE.
+
+
+Thus,
+
+                         M E = 2.996(1) = 2.996.
+
+
+Therefore,
+
+                                M E ≈ 2.996 .
+
+
+A Bonferroni confidence interval for any pairwise difference is therefore
+
+                             (ȳ i − ȳ j ) ± 2.996.
+
+
+
+
+                                                                            104 / 154
+Solution to (c)
+We want to compare the average of Methods A and B with Method E alone.
+
+Define the contrast
+                                           μA + μB
+                                   γ =                       − μE .
+                                                   2
+
+
+Equivalently,
+
+                                       1                1
+                               γ =         μA +             μB − μE .
+                                       2                2
+
+
+The coefficients are
+
+                               1           1
+                                   ,           ,       0,    0,   −1.
+                               2           2
+
+
+They sum to
+
+                                       1           1
+                                           +           − 1 = 0,
+                                       2           2
+
+
+so this is a valid contrast.                                             105 / 154
+We test
+
+                                       H0 : γ = 0
+
+
+against
+
+                                       Ha : γ ≠ 0.
+
+
+The estimated contrast is
+
+                                   1                1
+                            γ
+                            ^ =        ȳ       +       ȳ       − ȳ       .
+                                            A                B          E
+                                   2                2
+
+
+Therefore,
+
+                              1                     1
+                        ^ =
+                        γ         (12.0) +              (11.0) − 7.5.
+                              2                     2
+
+
+Thus,
+
+                            γ
+                            ^ = 6 + 5.5 − 7.5 = 4.0.
+
+
+The standard error is
+
+                                                    2                       2              2
+                                        (1/2)                    (1/2)              (−1)
+                ^ = √M SE (
+             SE(γ)                                      +                       +              ).
+                                                8                  8                 8
+                                                                                                    106 / 154
+Hence,
+
+                                            0.25        0.25       1
+                        SE(γ)
+                           ^ = √4 (                +           +       ).
+                                              8          8         8
+
+
+
+Therefore,
+
+                                        1.5
+                   SE(γ)
+                      ^ = √4 (                ) = √0.75 ≈ 0.8660.
+                                        8
+
+
+
+The test statistic is
+
+                                ^ − 0
+                                γ                 4.0
+                         t =             =               ≈ 4.619.
+                                  ^
+                               SE(γ)          0.8660
+
+
+The degrees of freedom are
+
+                           df = N − k = 40 − 5 = 35.
+
+
+Thus,
+
+                               t ≈ 4.619,          df = 35 .
+
+
+
+                                                                            107 / 154
+The two-sided P -value is
+
+                     P = 2P (T35 ≥ 4.619) ≈ 0.00005.
+
+
+Therefore,
+
+                                 P < 0.001.
+
+
+Since
+
+                                  P < 0.01,
+
+
+reject H0 .
+
+Conclusion: At the 1% significance level, there is sufficient evidence that the
+average population mean achievement score for Methods A and B differs from
+the population mean achievement score for Method E.
+
+
+
+
+                                                                            108 / 154
+Test your understanding
+An agricultural researcher randomly assigned 35 experimental plots to 5
+fertilizer treatments, with 7 plots receiving each fertilizer. At harvest, crop
+yield was recorded for every plot.
+
+A one-factor ANOVA at the 5% significance level showed that there was a
+difference in mean crop yield between at least two fertilizer treatments.
+Assume that all assumptions required for the analyses below are satisfied.
+
+Define
+                               μA , μB , μC , μD , μE
+
+
+as the population mean crop yields under Fertilizers A, B, C, D, and E,
+respectively.
+
+
+
+
+                                                                                  109 / 154
+Table 1: Summary Statistics
+
+                Fertilizer n Mean Standard Deviation
+                A           7   24.0                2.5
+                B           7   19.5                2.5
+                C           7   20.0                2.5
+                D           7   25.0                2.5
+                E           7   18.0                2.5
+
+
+Table 2: One-Factor ANOVA
+
+       Source       Sum of Squares df Mean Square         F   P   -value
+   Between Groups           257.600    4   64.400 10.304 < 0.001
+   Within Groups            187.500 30      6.250
+   Total                    445.100 34
+
+
+                                                                           110 / 154
+Table 3: Tukey 95% Multiple Comparisons
+
+                    Mean      Std.   Adjusted P -
+Comparison                                                    95% CI
+               Difference    Error         value
+A-B                   4.5    1.336          0.017     (0.624, 8.376)
+
+
+A-C                   4.0    1.336          0.040     (0.124, 7.876)
+
+
+A-D                   -1.0   1.336          0.943   (−4.876, 2.876)
+
+
+A-E                   6.0    1.336        < 0.001     (2.124, 9.876)
+
+
+B-C                   -0.5   1.336          0.996   (−4.376, 3.376)
+
+
+B-D                   -5.5   1.336          0.002 (−9.376,   − 1.624)
+
+
+B-E                   1.5    1.336          0.793   (−2.376, 5.376)
+
+
+C-D                   -5.0   1.336          0.006 (−8.876,   − 1.124)
+
+
+C-E                   2.0    1.336          0.573   (−1.876, 5.876)
+
+
+D-E                   7.0    1.336        < 0.001    (3.124, 10.876)
+
+
+
+
+                                                                   111 / 154
+Questions
+a) Based on the Tukey 95% confidence intervals, construct a means-
+comparisons diagram summarizing the results.
+
+b) At the 95% family confidence level, use the Bonferroni method for all
+pairwise comparisons.
+
+Calculate:
+
+ 1. m;
+ 2. αI ;
+ 3. the two-sided Bonferroni critical t value;
+ 4. the standard error of a pairwise difference; and
+ 5. the margin of error.
+
+c) Develop a linear combination to compare the combined average of
+Fertilizers B and C with Fertilizer D alone.
+
+Test this contrast at the 1% significance level. Show all steps.
+
+
+
+
+                                                                           112 / 154
+Solution to (a)
+From the Tukey intervals:
+
+      B, C, and E are not significantly different from one another;
+      A and D are not significantly different from one another;
+      the comparisons connecting the low-yield subset to the high-yield subset
+      are significant.
+
+Ordering the sample means gives
+
+E             B           C                       A           D
+18.0          19.5        20.0                    24.0        25.0
+─────────────────────────                         ───────────────
+
+Therefore, the homogeneous subsets are
+
+                                    E, B, C
+
+
+
+and
+
+                                     A, D .
+
+
+
+
+                                                                             113 / 154
+Solution to (b)
+There are
+
+                                    k = 5
+
+
+fertilizer groups, so
+
+                                    5(4)
+                              m =           = 10.
+                                     2
+
+
+Therefore,
+
+                                   m = 10 .
+
+
+For
+
+                                 αF = 0.05,
+
+
+the Bonferroni comparison-wise significance level is
+
+                                   0.05
+                            αI =          = 0.005.
+                                    10
+
+
+
+                                                       114 / 154
+Hence,
+
+                                  αI = 0.005 .
+
+
+
+For a two-sided comparison,
+                                  αI
+                                           = 0.0025.
+                                  2
+
+
+The error degrees of freedom are
+
+                       df = N − k = 35 − 5 = 30.
+
+
+Thus,
+
+                              t0.0025,30 ≈ 3.030.
+
+
+Therefore,
+                                       ∗
+                                   t       ≈ 3.030 .
+
+
+The pooled variance estimate is
+
+                                  M SE = 6.25.
+
+
+
+
+                                                       115 / 154
+Since each group contains 7 observations,
+
+                                                   1       1
+                       ¯ − Y
+                    SE(Y   ¯ ) =
+                         i   j   √6.25 (               +       ).
+                                                   7       7
+
+
+
+Therefore,
+
+                                    12.5
+                          SE = √            ≈ 1.3363.
+                                      7
+
+
+Thus,
+
+                                SE ≈ 1.3363 .
+
+
+The Bonferroni margin of error is
+
+                       M E = 3.030(1.3363) ≈ 4.049.
+
+
+Hence,
+
+                                M E ≈ 4.049 .
+
+
+A Bonferroni interval for any pairwise difference is
+
+                             (ȳ i − ȳ j ) ± 4.049.
+                                                                    116 / 154
+Solution to (c)
+We compare the average of Fertilizers B and C with Fertilizer D alone.
+
+Define
+                                    μB + μC
+                            γ =                   − μD .
+                                        2
+
+
+Equivalently,
+
+                                1            1
+                          γ =       μB +         μC − μD .
+                                2            2
+
+
+The coefficients sum to
+
+                                1       1
+                                    +       − 1 = 0,
+                                2       2
+
+
+so this is a contrast.
+
+
+
+
+                                                                         117 / 154
+The hypotheses are
+
+                                     H0 : γ = 0
+
+
+versus
+
+                                     Ha : γ ≠ 0.
+
+
+The estimate is
+
+                              1              1
+                        γ
+                        ^ =       (19.5) +       (20.0) − 25.0.
+                              2              2
+
+
+Therefore,
+
+                         γ
+                         ^ = 9.75 + 10 − 25 = −5.25.
+
+
+The standard error is
+
+                                             2               2              2
+                                     (1/2)           (1/2)           (−1)
+             SE(γ)
+                ^ = √6.25 (                      +               +              ).
+                                        7              7              7
+
+
+
+
+                                                                                     118 / 154
+Hence,
+
+                                            1.5
+                        SE(γ)
+                           ^ = √6.25 (            ) ≈ 1.1573.
+                                             7
+
+
+
+The test statistic is
+
+                                   −5.25
+                             t =            ≈ −4.537.
+                                   1.1573
+
+
+The degrees of freedom are
+
+                           df = N − k = 35 − 5 = 30.
+
+
+Therefore,
+
+                           t ≈ −4.537,           df = 30 .
+
+
+
+The two-sided P -value is approximately
+
+                        P = 2P (T30 ≥ 4.537) ≈ 0.000086.
+
+
+
+
+                                                                119 / 154
+Thus,
+
+                                 P < 0.001.
+
+
+Since
+
+                                  P < 0.01,
+
+
+reject H0 .
+
+Conclusion: At the 1% significance level, there is sufficient evidence that the
+average population mean crop yield under Fertilizers B and C differs from the
+population mean crop yield under Fertilizer D.
+
+
+
+
+                                                                             120 / 154
+Formula Summary
+One-Factor ANOVA
+
+                                          ¯
+                                     ∑ ni Y i
+                            ¯
+                            Y ⋅⋅ =
+                                       N
+
+
+                                ¯     ¯      2
+                    SSR = ∑ ni (Y i − Y ⋅⋅ )
+
+
+
+                             ¯ 2                2
+             SSE = ∑ ∑(Yij − Y i ) = ∑(ni − 1)s
+                                                          i
+
+                    i   j                       i
+
+
+
+
+                        SST = SSR + SSE
+
+
+         dfR = k − 1,       dfE = N − k,            dfT = N − 1
+
+
+                                        SSR
+                            M SR =
+                                       k − 1
+
+
+                                        SSE
+                         M SE =
+                                       N − k
+
+
+                                     M SR
+                             F =                                  121 / 154
+Linear Combination
+                              L = ∑ c i μi
+
+
+
+                              ^ = ∑c Y¯
+                              L     i   i
+
+
+
+
+                                                 2
+                                             c
+                                                 i
+                          ^
+                       SE(L) = √M SE ∑
+                                             ni
+
+
+
+                           ^
+                           L − L0
+                     t =            ,   df = N − k
+                              ^
+                           SE(L)
+
+
+
+
+                                                     122 / 154
+Bonferroni
+                                        k(k − 1)
+                              m =
+                                            2
+
+                                            αF
+                                 αI =
+                                            m
+
+
+For two-sided simultaneous intervals,
+
+                                tα                  .
+                                     F /(2m),N −k
+
+
+
+
+                                                        123 / 154
+Extra-Sum-of-Squares F-Test
+                      SSextra = SSER − SSEF
+
+
+                        dfextra = dfR − dfF
+
+
+                      (SSER − SSEF )/(dfR − dfF )
+                F =
+                              SSEF /dfF
+
+
+
+
+                                                    124 / 154
+Kruskal-Wallis
+                                                  2
+                             12               R
+                                                  i
+                    H =               ∑               − 3(N + 1)
+                          N (N + 1)           ni
+                                      i
+
+
+
+
+and approximately
+                                          2
+                                  H ∼ χ         .
+                                          k−1
+
+
+
+
+                                                                   125 / 154
+Problem 1: Complete an ANOVA Table
+Five treatments are compared using N = 40 observations. Suppose
+
+                        SSR = 240,         SST = 600.
+
+
+Find SSE , all degrees of freedom, M SR , M SE , and F .
+
+
+
+
+                                                                  126 / 154
+Solution
+                          SSE = 600 − 240 = 360.
+
+
+Since k = 5,
+
+               dfR = 4,    dfE = 40 − 5 = 35,           dfT = 39.
+
+
+Then
+
+                                        240
+                            M SR =            = 60
+                                         4
+
+
+and
+
+                                   360
+                          M SE =          ≈ 10.286.
+                                    35
+
+
+Thus,
+
+                                   60
+                           F =               ≈ 5.833.
+                                 10.286
+
+
+
+
+                                                                    127 / 154
+The hypotheses are
+
+                     H 0 : μ1 = μ2 = μ3 = μ4 = μ5
+
+
+versus
+
+                     Ha : not all means are equal.
+
+
+
+
+                                                     128 / 154
+Problem 2: Reverse-Engineer the ANOVA Table
+Suppose
+
+          dfR = 3,       dfE = 24,         M SE = 12,   F = 4.5.
+
+
+Find k, N , M SR , SSR , SSE , and SST .
+
+
+
+
+                                                                   129 / 154
+Solution
+                 k = 3 + 1 = 4.
+
+
+Since
+
+                  N − k = 24,
+
+
+                    N = 28.
+
+
+Also,
+
+              M SR = 4.5(12) = 54.
+
+
+Therefore,
+
+               SSR = 54(3) = 162
+
+
+and
+
+              SSE = 12(24) = 288.
+
+
+Thus,
+
+             SST = 162 + 288 = 450.
+
+                                      130 / 154
+Problem 3: Contrast
+Construct a contrast comparing the average of groups 1 and 2 with group 3.
+
+
+
+
+                                                                             131 / 154
+Solution
+                        μ1 + μ2                     1          1
+                  L =             − μ3 =                μ1 +       μ2 − μ3 .
+                           2                        2          2
+
+
+The coefficients are
+
+                                      1       1
+                                  (       ,       , −1) ,
+                                      2       2
+
+
+and they sum to zero.
+
+
+
+
+                                                                               132 / 154
+Problem 4: Test a Contrast
+Four groups each contain 12 observations. Their sample means are
+
+                              18, 22, 14, 16
+
+
+and
+
+                                M SE = 20.
+
+
+Test whether the average of groups 1 and 2 equals the average of groups 3 and
+4.
+
+
+
+
+                                                                          133 / 154
+Solution
+                              1          1           1          1
+                        L =       μ1 +        μ2 −       μ3 −       μ4 .
+                              2          2           2          2
+
+
+The estimate is
+
+                          ^
+                          L = 9 + 11 − 7 − 8 = 5.
+
+
+The standard error is
+
+                                     2
+                           20     1         20
+                     ^                    √
+                  SE(L) =      [4(   ) ] =      ≈ 1.291.
+                          ⎷ 12     2         12
+
+
+
+
+Therefore,
+
+                                          5
+                              t =               ≈ 3.873.
+                                     1.291
+
+
+Since N = 48 and k = 4,
+
+                                         df = 44.
+
+
+                                                                           134 / 154
+Problem 5: Interaction
+For cell means μ11 , μ12 , μ21 , μ22 , construct an interaction contrast.
+
+
+
+
+                                                                            135 / 154
+Solution
+                        L = (μ11 − μ21 ) − (μ12 − μ22 )
+
+
+so
+
+                         L = μ11 − μ12 − μ21 + μ22 .
+
+
+
+Under no interaction,
+
+                                 H0 : L = 0.
+
+
+
+
+                                                          136 / 154
+Problem 6: Bonferroni
+Six population means are compared pairwise with family-wise αF = 0.05.
+
+
+
+
+                                                                         137 / 154
+Solution
+                                      6(5)
+                               m =           = 15.
+                                         2
+
+
+Therefore,
+
+                                  0.05
+                           αI =          ≈ 0.003333.
+                                   15
+
+
+For a two-sided confidence interval, each tail uses
+
+                              0.05
+                                      ≈ 0.001667.
+                              2(15)
+
+
+
+
+                                                       138 / 154
+Problem 7: Extra-Sum-of-Squares
+Suppose
+
+                   SSER = 900,    dfR = 50,
+
+
+and
+
+                   SSEF = 720,    dfF = 47.
+
+
+
+
+                                              139 / 154
+Solution
+                        SSextra = 900 − 720 = 180.
+
+
+                           dfextra = 50 − 47 = 3.
+
+
+                                         180
+                            M Sextra =          = 60.
+                                           3
+
+
+                                     720
+                          M SEF =             ≈ 15.319.
+                                     47
+
+
+Therefore,
+
+                                   60
+                            F =            ≈ 3.916.
+                                  15.319
+
+
+The reference distribution is
+
+                                    F3,47 .
+
+
+
+
+                                                          140 / 154
+Problem 8: Kruskal-Wallis
+Three groups have
+
+                      n1 = 4,   n2 = 5,    n3 = 3
+
+
+and rank sums
+
+                    R1 = 18,    R2 = 43,   R3 = 17.
+
+
+
+
+                                                      141 / 154
+Solution
+The total sample size is
+
+                                         N = 12.
+
+
+Check:
+
+                                 18 + 43 + 17 = 78
+
+
+and
+
+                                    12(13)
+                                                     = 78.
+                                         2
+
+
+Then
+
+                                             2            2            2
+                            12          18           43           17
+                 H =                (            +            +            ) − 39.
+                           12(13)        4            5           3
+
+
+
+This gives approximately
+
+                                        H ≈ 3.087.
+
+
+                                                                                     142 / 154
+The degrees of freedom are
+
+                             df = 3 − 1 = 2.
+
+
+Use the right tail of
+                                    2
+                                   χ .
+                                    2
+
+
+
+
+                                               143 / 154
+More Practice Questions
+Question 1
+A one-factor ANOVA has six groups, N = 54, SSE = 480, and F = 3.2.
+
+Find:
+
+a. dfR ;
+
+b. dfE ;
+
+c. M SE ;
+
+d. M SR ;
+
+e. SSR ;
+
+f. SST .
+
+
+
+
+                                                                     144 / 154
+Question 2
+Five treatments are A, B, C, D, E . Construct contrast coefficients for:
+
+a. A versus B;
+
+b. A versus the average of B and C ;
+
+c. average of A and B versus average of D and E ;
+
+d. average of A, B, C versus average of D, E .
+
+Verify each contrast.
+
+
+
+
+                                                                           145 / 154
+Question 3
+Five groups each contain 8 observations and
+
+                                  M SE = 32.
+
+
+All pairwise comparisons are made using Bonferroni with
+
+                                  αF = 0.05.
+
+
+Find:
+
+a. m;
+
+b. αI ;
+
+c. dfE ;
+
+d. the standard error for any pairwise difference;
+
+e. the tail probability needed for the simultaneous two-sided critical value.
+
+
+
+
+                                                                                146 / 154
+Question 4
+A reduced model has
+
+                           SSER = 650,       dfR = 62,
+
+
+and a full model has
+
+                           SSEF = 570,       dfF = 60.
+
+
+Find:
+
+a. number of additional parameters;
+
+b. extra sum of squares;
+
+c. extra mean square;
+
+d. full-model MSE;
+
+e. F ;
+
+f. numerator and denominator degrees of freedom;
+
+g. the contextual meaning of a significant result.
+                                                         147 / 154
+Question 5
+For each scenario, choose and justify the most appropriate procedure:
+
+a. compare mean cholesterol among four independent diet groups;
+
+b. after significant ANOVA, compare every pair while controlling family-wise
+error;
+
+c. compare the average of diets 1 and 2 with the average of diets 3 and 4;
+
+d. determine whether treatment improves a model already containing age;
+
+e. compare four independent groups using a rank-based analysis.
+
+
+
+
+                                                                             148 / 154
+Conceptual Review Questions
+ 1. Why is ANOVA called analysis of variance when its hypotheses concern
+    means?
+ 2. Why does a large M SR relative to M SE provide evidence against H0 ?
+ 3. Why does M SE estimate the common variance?
+ 4. Why is the ANOVA F test right-tailed?
+ 5. Can an F statistic be negative?
+ 6. What does F ≈ 1 suggest?
+ 7. Does significant ANOVA imply every pair of means differs?
+ 8. Why are follow-up comparisons needed?
+ 9. What is a contrast?
+10. Why must contrast coefficients sum to zero?
+11. Why are coefficients squared in SE(L)
+                                        ^
+                                           ?
+12. Why is df = N − k used for pooled contrast t-tests?
+13. What problem does Bonferroni address?
+14. Why are Bonferroni intervals wider?
+15. Distinguish comparison-wise and family-wise Type I error.
+16. What does it mean for models to be nested?
+17. Why is SSEF ≤ SSER ?
+18. What does "after accounting for" mean?
+
+
+                                                                           149 / 154
+19) Why is the full-model MSE used in the extra-sum-of-squares denominator?
+
+20) Why does an F distribution require two degrees of freedom?
+
+21) Why does Kruskal-Wallis use ranks?
+
+22) Why is Kruskal-Wallis not automatically a test of means?
+
+23) Why are tied observations assigned average ranks?
+
+24) What degrees of freedom are used for Kruskal-Wallis?
+
+25) Why is its chi-square probability right-tailed?
+
+
+
+
+                                                                         150 / 154
+Final Decision Framework
+When facing an unfamiliar question, ask:
+
+What is the response? Is it quantitative and is a mean scientifically
+meaningful?
+
+How many groups are there? One, two, or several?
+
+Are observations independent? If not, an independent-groups ANOVA is
+inappropriate.
+
+What is the precise scientific question?
+
+    equality of all means → omnibus ANOVA;
+    specific linear comparison → contrast;
+    many comparisons → multiplicity adjustment;
+    added terms after accounting for existing terms → extra-sum-of-squares
+    F;
+    rank-based comparison of several independent groups → Kruskal-Wallis.
+
+
+
+
+                                                                        151 / 154
+What assumptions are reasonable?
+
+Consider independence, Normality, equal variances, sample sizes, and
+outliers.
+
+What reference distribution is needed?
+
+This topic uses:
+                                                2
+                               t,     F,       χ .
+
+
+Finally, interpret the result in terms of the population and the original
+research question.
+
+
+
+
+                                                                            152 / 154
+Final Summary
+The omnibus one-factor ANOVA tests
+
+                           H 0 : μ1 = ⋯ = μk
+
+
+using
+
+                                      M SR
+                              F =            .
+                                      M SE
+
+
+ANOVA decomposes total variation as
+
+                          SST = SSR + SSE .
+
+
+The common within-group variance is estimated by
+
+                                 M SE ,
+
+
+and the common standard deviation by
+
+                                √M SE .
+
+
+
+
+                                                   153 / 154
+Specific comparisons can be expressed as
+
+                                  L = ∑ c i μi
+
+
+
+and analyzed with pooled t-tools.
+
+Bonferroni controls family-wise error using
+                                               αF
+                                    αI =            .
+                                               m
+
+
+Nested models are compared using
+
+                         (SSER − SSEF )/(dfR − dfF )
+                   F =                                           .
+                                     SSEF /dfF
+
+
+For an appropriate rank-based comparison of several independent groups,
+                                                    2
+                             12                 R
+                                                    i
+                   H =                ∑                 − 3(N + 1)
+                         N (N + 1)              ni
+                                           i
+
+
+
+
+is compared with an approximate
+                                          2
+                                      χ
+                                          k−1
+
+
+                                                                          154 / 154
+distribution.
+
