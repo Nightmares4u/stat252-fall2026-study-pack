@@ -1,0 +1,285 @@
+Inference in Simple Linear
+       Regression
+
+
+
+                             1 / 13
+Learning Objectives
+By the end of these notes, students should be able to:
+
+    distinguish a response variable from explanatory variables;
+    write and interpret simple and multiple linear regression models;
+    distinguish population regression parameters from estimated regression
+    coefficients;
+    interpret intercepts and slopes correctly and in context;
+    interpret a regression coefficient using the phrase after accounting for
+    the other variables in a multiple regression model;
+    work with quantitative and categorical explanatory variables;
+    create and interpret indicator variables and identify the reference
+    category;
+    derive group-specific regression equations from indicator-variable
+    models;
+    interpret two-way and three-way interaction terms;
+    recognize when a main-effect coefficient cannot be interpreted as a
+    constant effect because interactions are present;
+    calculate effects and comparisons from models containing interactions;
+    test a single regression coefficient using a t-test;
+    construct confidence intervals for individual regression coefficients;
+    construct confidence intervals for linear combinations of regression
+    coefficients;                                                              2 / 13
+distinguish a confidence interval for a mean response from a prediction
+interval for an individual future response;
+calculate fitted values and prediction intervals;
+construct and interpret the regression ANOVA table;
+perform the overall regression F -test;
+compare nested regression models using an Extra-Sum-of-Squares F -test;
+test a subset of regression coefficients simultaneously;
+formulate reduced and full regression models from verbal research
+questions;
+interpret transformed regression models, including log-log regression;
+check the major assumptions of linear regression;
+read regression output and connect software output to hypotheses, test
+statistics, degrees of freedom, P -values, and conclusions;
+solve integrated regression problems.
+
+
+
+
+                                                                          3 / 13
+Inference for a Single Regression Coefficient
+To test a single coefficient,
+
+                                H0 : βj = βj,0 ,
+
+
+use
+
+                                      bj − βj,0
+                                t =               .
+                                      SE(bj )
+
+
+
+Most commonly,
+
+                                   βj,0 = 0.
+
+
+
+Then
+
+                                         bj
+                                t =               .
+                                      SE(bj )
+
+
+
+
+                                                      4 / 13
+If the model contains q estimated regression parameters including the
+intercept, then
+
+                               dfE = n − q.
+
+
+
+Under H0 ,
+
+                                 T ∼ tdfE .
+
+
+
+
+                                                                        5 / 13
+One-Sided Regression Tests
+Suppose the research question asks whether the response has a negative
+association with Xj , after accounting for the other predictors.
+
+Then
+
+                                   H 0 : βj = 0
+
+
+versus
+
+                                   Ha : βj < 0.
+
+
+
+If the observed t statistic is negative, the one-sided P -value is the lower-tail
+probability.
+
+If software reports a two-sided P -value and the observed coefficient is in the
+direction of the one-sided alternative, the one-sided P -value is commonly half
+the two-sided value.
+
+
+
+
+                                                                                    6 / 13
+Two-Sided Regression Tests
+To test whether there is any linear association after accounting for the other
+predictors,
+
+                                 H 0 : βj = 0
+
+
+versus
+
+                                 Ha : βj ≠ 0.
+
+
+Use
+
+                                         bj
+                                 t =
+                                       SE(bj )
+
+
+with the model's residual degrees of freedom.
+
+
+
+
+                                                                                 7 / 13
+Confidence Interval for a Single Regression Coefficient
+A (1 − α)100% confidence interval for βj is
+
+                             bj ± tα/2,df SE(bj ).
+                                         E
+
+
+
+
+If the interval excludes 0, the corresponding two-sided test of
+
+                                  H 0 : βj = 0
+
+
+is significant at level α.
+
+
+
+
+                                                                  8 / 13
+Regression Sums of Squares
+Let ȳ be the overall sample mean.
+
+The total sum of squares is
+
+                                      n
+
+                                               2
+                              SST = ∑(yi − ȳ ) .
+
+                                     i=1
+
+
+
+
+The regression sum of squares is
+
+                                      n
+
+                                               2
+                                      ^ − ȳ ) .
+                              SSR = ∑(y i
+
+                                     i=1
+
+
+
+
+The residual or error sum of squares is
+
+                                      n
+
+                                               2
+                                           ^ ) .
+                              SSE = ∑(yi − y i
+
+                                     i=1
+
+
+
+
+                                                    9 / 13
+They satisfy
+
+               SST = SSR + SSE.
+
+
+
+
+                                  10 / 13
+Regression ANOVA Table
+For a model containing p predictors in addition to the intercept:
+
+  Source      df          SS     MS                            F
+  Regression p            SSR    M SR = SSR/p                  M SR/M SE
+
+
+  Error       n − p − 1 SSE      M SE = SSE/(n − p − 1)
+
+
+  Total       n − 1       SST
+
+
+
+The residual standard deviation is
+
+                                 s = √M SE.
+
+
+
+
+                                                                           11 / 13
+Overall Regression F-Test
+The overall regression test asks whether the model contains any useful linear
+predictor effects.
+
+For
+
+                        μY ∣X ,…,X       = β0 + β1 X 1 + ⋯ + βp X p ,
+                            1        p
+
+
+
+
+the hypotheses are
+
+                             H 0 : β1 = β2 = ⋯ = βp = 0
+
+
+
+versus
+
+                                Ha : at least one βj ≠ 0.
+
+
+
+The test statistic is
+
+                                M SR                 SSR/p
+                          F =               =                     .
+                                M SE            SSE/(n − p − 1)
+
+
+
+                                                                                12 / 13
+Under H0 ,
+
+                                 F ∼ Fp,n−p−1 .
+
+
+
+A significant overall F -test means there is evidence that at least one predictor
+contributes to explaining the mean response.
+
+It does not tell us which predictor is responsible.
+
+
+
+
+                                                                                    13 / 13
+
