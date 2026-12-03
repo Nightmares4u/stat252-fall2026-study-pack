@@ -1,0 +1,104 @@
+                            Stat 252 – Homework # 5 – Part B (NOT for Marks) – Solutions
+
+
+STAT 252 Homework 5 – Part B (NOT for Marks, Just for Practice) – Solutions
+
+For questions that state “SHOW ALL STEPS”, write all the steps of a hypothesis test as indicated below. For
+other questions that say do “NOT” show all steps, read the question carefully and follow the exact
+instructions regarding what is required.
+
+Whenever you are asked to “carry out the most appropriate test” and “SHOW ALL STEPS”:
+
+i)      Select the most appropriate hypothesis test.
+ii)     State clearly the null and alternative hypothesis.
+iii)    Calculate the test statistic, being sure to state its components.
+iv)     Calculate df. Determine the P-value for the test AND state the strength of the evidence against H0. State
+        whether P is less than or greater than alpha and, based on this comparison, decide whether to reject or
+        not reject H0. If the exact P-value is given in output, then report it as is. If not, then you must estimate
+        the P-value (within a range of values) using the appropriate statistical table.
+v)      Based on the research problem and referring to the significance level given, write a conclusion in words.
+
+Note: If you need to use the t-table or F-table and the degrees of freedom you need are NOT on the
+table, round your degrees of freedom DOWN to the nearest one.
+
+
+
+1. (Two parts; 10 marks in total) Coral reefs are very important keystone ecosystems for many marine
+   organisms in the tropics and subtropics. Besides being threatened by global climate change, coral reefs are
+   under threat from outbreaks of the Crown-of-Thorns Starfish (COTs). A coral reef ecologist wanted to
+   determine whether there was a significant difference in COTs density between three reefs (Mbudya,
+   Pangavini, and Bongoyo). He chose a randomized block design where blocks were different depths on the
+   reef. He recorded COTs density at 5 different depths (1, 2, 4, 8 and 12 meters) on each of the three reefs.
+   Use of the SPSS output below (with some numbers missing) to answer the questions in parts (a) and (b).
+
+                        Tests of Between-Subjects Effects
+ Dependent Variable: COTs_Density
+ Source             Type III Sum      df      Mean Square            F         Sig.
+                     of Squares
+ Corrected Model          64.667a         6        10.778          28.116         .000
+ Intercept                256.267         1       256.267         668.522         .000
+ Reef                        4.933        2         2.467           6.435         .022
+ Depth                     59.733         4        14.933          38.957         .000
+ Error                       3.067        8           .383
+ Total                    324.000        15
+ Corrected Total           67.733        14
+ a. R Squared = .955 (Adjusted R Squared = .921)
+
+
+
+
+                                                                                                                   1
+                                   Stat 252 – Homework # 5 – Part B (NOT for Marks) – Solutions
+(a) (5 marks) At the 5% significance level, test whether there is a difference in mean COTs density between the
+    three reefs.
+
+H0: There is no difference in mean COTs density between the three reefs.
+Ha: There is a difference in mean COTs density between reefs (means of at least two reefs are different).
+                                                                                        (1 mark)
+                         SSTR / (k − 1)      MSTR   4.933 / (3 − 1)     2.4665
+        FTreatment =                       =      =                   =        = 6.434
+                       SSE / (k − 1)(b − 1) MSE 3.067 / (3 − 1)(5 − 1) 0.3834
+                                                                                                  (2 marks)
+                 df = [(k − 1), (k − 1)(b − 1)] = [(3 − 1), (3 − 1)(5 − 1)] = (2,8)
+                         ( k −1)        ((3−1)
+                OR F( k −1)(b−1) = F(3−1)(5−1) = F8
+                                                     2
+
+
+                0.01 < P < 0.025          There is strong evidence against H0.
+                Since P < α (0.05), reject H0.                                                    (1.5 marks)
+
+Conclusion: At the 5% significance level, the data provide sufficient evidence to conclude that there is a
+       difference in mean COTs density between reefs (the means of at least two reefs are different).
+                                                                                          (0.5 marks)
+
+
+(b) (5 marks) At the 5% significance level, test whether there is a difference in mean COTs density between
+    blocks (depths on the reef).
+
+H0: There is no effect of the block factor (depth on reef) on mean COTs density.
+Ha: There is an effect of the block factor.
+                                                                                                  (1 mark)
+                       SSBL / (b − 1)      MSBL   59.733 / (5 − 1)    14.933
+         FBlocks =                       =      =                   =        = 38.957
+                     SSE / (k − 1)(b − 1) MSE 3.067 / (3 − 1)(5 − 1) 0.3834
+                                                                                                  (2 marks)
+                 df = [(b − 1), (k − 1)(b − 1)] = [(5 − 1), (3 − 1)(5 − 1)] = (4,8)
+                         ( b −1)        ((5−1)
+                OR F( k −1)(b−1) = F(3−1)(5−1) = F8
+                                                     4
+
+
+                P < 0.001        There is extremely strong evidence against H0.
+                Since P < α (0.05), reject H0.
+                                                                                          (1.5 marks)
+Conclusion: At the 5% significance level, the data provide sufficient evidence to conclude that there is a
+       difference in mean COTs density between blocks (depths on the reef) or there is an effect of blocks
+       (depth on the reef) on mean COTs density.
+                                                                                          (0.5 marks)
+
+
+
+
+                                                                                                                  2
+
