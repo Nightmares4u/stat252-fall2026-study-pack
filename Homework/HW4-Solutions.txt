@@ -1,0 +1,292 @@
+                                   Stat 252 – Homework # 4 Solutions – Fall 2026
+
+
+STAT 252 Homework 4 Solutions (36 marks) – Due Friday, November 20 by 9:59 pm
+
+For questions that state, “SHOW ALL STEPS”, write all the steps of a hypothesis test or confidence interval
+as indicated below. For other questions that say do “NOT” show all steps, read the question carefully and
+follow the exact instructions regarding what is required.
+
+Whenever you are asked to “carry out the most appropriate test” and “SHOW ALL STEPS”:
+
+i)   State the most appropriate hypothesis test and define the parameter(s) of interest, unless they are
+     already defined in the question.
+ii) State clearly the null and alternative hypothesis in terms of the parameter(s).
+iii) Calculate the test statistic, being sure to state its components.
+iv) Calculate df. Determine the P-value for the test AND state the strength of the evidence against H0. State
+     whether P is less than or greater than alpha and, based on this comparison, decide whether to reject or
+     not reject H0. If the exact P-value is given in output, then report it as is. If not, then you must estimate
+     the P-value (within a range of values) using the appropriate statistical table.
+v) Based on the research problem and referring to the significance level given, write a conclusion in words.
+
+Whenever you are asked to calculate a “confidence interval” and “SHOW ALL STEPS”:
+
+i)       State the critical value of the test statistic.
+ii)      Calculate the confidence interval, showing calculations of all its components.
+iii)     Interpret the interval.
+
+Note: If you need to use the t-table or F-table and the degrees of freedom you need are NOT on the
+table, round your degrees of freedom DOWN to the nearest one.
+
+
+
+1. (Seven parts; 30 marks in total) Psychology of waiting in line: A study was conducted to determine the
+   level of customers’ annoyance while waiting in line for service, as affected by affected the number of
+   people ahead of them. Also, the study tried to determine whether the number of people waiting behind
+   them has a psychological effect of reducing the annoyance level. A random sample of 16 people who had
+   already been waiting in line for 10 minutes at a certain bank were asked to rate their level of negative
+   feelings (annoyance, anxiety, etc.) in order to calculate an index. The number of people ahead of them and
+   the number behind them were recorded and an interaction term was calculated. Based on the following
+   partial computer output from multiple linear regression analysis, answer parts (a) – (i) below.
+
+                        Model Summaryb
+                                    Adjusted R      Std. Error of
+ Model         R       R Square      Square         the Estimate
+ 1             .947a        .898             .872             .492
+ a. Predictors: (Constant), Interaction, Number_ahead,
+ Number_behind
+ b. Dependent Variable: Annoyance
+
+
+
+
+                                                                                                                    1
+                                         Stat 252 – Homework # 4 Solutions – Fall 2026
+
+
+
+                                                    ANOVAa
+                               Sum of
+Model                          Squares                df        Mean Square                   F            Sig.
+1        Regression                  25.529                 3                8.510          35.103          .000b
+         Residual                     2.909                12                 .242
+         Total                       28.438                15
+a. Dependent Variable: Annoyance
+b. Predictors: (Constant), Interaction, Number_ahead, Number_behind
+
+
+                                                    Coefficientsa
+                                        Unstandardized                    Standardized
+                                         Coefficients                      Coefficients
+Model                                   B             Std. Error                 Beta                  t            Sig.
+1        (Constant)                         1.286               .705                                   1.824          .093
+         Number_ahead                        .275               .058                     .798          4.741          .000
+         Number_behind                      -.196               .081                    -.763          -2.420         .032
+         Interaction                         .003               .006                     .163          0.500          .626
+a. Dependent Variable: Annoyance
+
+(a) (5 marks) At the 5% significance level, perform a hypothesis test to determine whether the overall
+    multiple regression model is useful for making predictions about annoyance level. Show ALL steps.
+
+    H0 : 1 = 2 = 3 = 0
+    Ha : at least one i  0,            i = 1, 2,3
+                                                                                                                             (1 mark)
+                    SSR / k          MSR
+        F=                         =
+               SSE / (n − (k + 1)) MSE
+                    25.529 / 3        8.510
+             =                      =       = 35.103                                                                         (1.5 marks)
+                2.909 /16 − (3 + 1) 0.242
+
+        df = ( p, n − ( p + 1)) = (3,16 − (3 + 1)) = (3,12)
+        OR       Fnp−( p +1) = F163 −(3+1) = F123     OR    Fdfdf((fr))−df ( f ) = F1615−−412 = F123                         (0.5 marks)
+        P < 0.001, so there is extremely strong evidence against H0.
+        Since P < α (0.05), reject H0.                                                                                       (1 mark)
+
+    At the 5% significance level, the data provide sufficient evidence to conclude that at least one of variables
+    behind, ahead or their interaction is not zero and, therefore, is useful for predicting annoyance level. OR,
+    the overall regression model is useful for making predictions about the response variable (annoyance
+    level).
+                                                                                                   (1 mark)
+
+                                                                                                                                           2
+                                  Stat 252 – Homework # 4 Solutions – Fall 2026
+(b) (2 marks) What percentage of variation in annoyance level is explained by the regression model?
+    (Determine the unadjusted percentage.)
+
+           SSREGR 25.529
+    R2 =          =       = 0.898
+           SSTOTAL 28.438
+   Therefore, 89.8% (unadjusted) of the variation in annoyance level is explained by the regression model.
+
+(c) (2 marks) What percentage of variation in annoyance level is explained by the regression model?
+    (Determine the adjusted percentage.)
+
+              MSE         SSE / ( n − ( p + 1))
+     2
+    Radj = 1−      = 1−
+              MST            SST / (n − 1)
+                  0.242
+         = 1−                   = 1 − 0.128 = 0.872
+              28.438 / (16 − 1)
+   Therefore, 87.2% (adjusted) of the variation in annoyance level is explained by the regression model.
+
+(d) (2 mark) Find the standard error of the model.
+
+                    SSE         2.909
+        MSE =                =             = 0.242
+                 n − ( p + 1) 16 − (3 + 1)
+        Standard error of the model is: ˆ =   MSE = 0.24242 = 0.492
+
+
+(e) (5 marks) Determine whether the number of people waiting in line behind the customers has a
+    psychological effect of reducing the annoyance level. Do this by performing the most appropriate test (at
+    the 5% significance level) to determine whether there is a negative relationship between the number of
+    people behind a customer and annoyance level. Show ALL steps. Give both the exact P-value from the
+    computer output and the P-value from the appropriate statistical table.
+
+    H0:  2 = 0 (There is no significant relationship between the number of people behind a customer and
+        annoyance level.)
+    Ha:  2  0 (There is a significant negative relationship between the number of people behind a customer
+        and annoyance level.)                                                                    (1 mark)
+               ˆ2       −0.196
+        t=             =        = −2.420                                                         (1 mark)
+             SE ( ˆ2 ) 0.081
+        df = n − ( p + 1) = 16 − (3 + 1) = 12                                                    (0.5 marks)
+        From the computer output, the exact P-value = 0.032 / 2 = 0.016                          (0.5 marks)
+        From the t-table: 0.02 > P > 0.01                                                        (0.5 marks)
+        There is strong evidence against H0.
+        Since P < α (0.05), reject H0                                                            (1 mark)
+
+    Conclusion: At the 5% significance level, the data provide sufficient evidence to conclude that there is a
+    significant negative relationship between the number of people behind a customer and annoyance level.
+                                                                                                  (0.5 marks)
+
+
+
+
+                                                                                                                 3
+                                         Stat 252 – Homework # 4 Solutions – Fall 2026
+(f) (4 marks) Calculated a 99% confidence interval for the slope of the interaction term (representing
+    interaction between the number of people ahead and the number behind the customers). SHOW ALL
+    STEPS. Using this confidence interval, what conclusion can you make about whether there is significant
+    interaction between these two predictor variables? Explain your answer.
+
+        For 99% confidence level, alpha = 0.01
+        At df = n − ( p + 1) = 16 − (3 + 1) = 12
+        tn−( p+1), /2 = t16−(3+1),0.01/2 = t12,0.005 = 3.055                                    (1 mark)
+        ˆ  t  SE (ˆ )
+          3     /2          3
+        0.003  3.055 0.006
+        0.003  0.01833
+       (−0.0153, 0.0213)                                                                       (1.5 marks)
+    Conclusion: With 99% confidence, the slope of the interaction term is between - 0.0153 and 0.0213.
+                                                                                               (0.5 marks)
+
+    Since 0 is inside this interval, we can say, with 99% confidence, that there is no significant interaction
+    between the number of people ahead and the number behind the customers in the way that these affect
+    annoyance level.                                                                                  (1 mark)
+
+(g) (2 marks) Suppose the actual annoyance level, as expressed by a customer who had 10 people ahead of
+    him 12 people behind him, was 2. What is the residual or error of this observation?
+
+     yˆ = 1.286 + (0.275)(10) + ( −0.196)(12) + (0.003)(10)(12) = 2.044                          (1 mark)
+    Residual = actual – predicted = ( yi − yˆ p ) = 2 − 2.044 = −0.044                           (1 mark)
+
+
+(h) (4 marks) Based on the values of the predictor variables given in part (g) (10 people ahead and 12 people
+    behind), what is the 95% prediction interval for all single observation responses of annoyance level at
+    those values of the predictor variables? SHOW ALL STEPS. [Note: SE(Fit) =SE( ̂ ) = 0.185]
+
+        For 95% confidence level, alpha = 0.05
+        At df = n − ( p + 1) = 16 − (3 + 1) = 12
+        tn−( p+1), /2 = t16−(3+1),0.05/2 = t12,0.025 = 2.179                                    (1 mark)
+        Based on the values of the predictor variables given in part (g), yˆ p = 2.044
+
+                  yˆ p  t /2  ˆ 2 + [ SE ( Fit )]2
+                  2.044  2.179  (0.492)2 + (0.185)2
+                  2.044  2.179  0.526
+                  2.044 1.1462
+                (0.898,3.190)                                                                  (2 marks)
+    We can be 95% confident that all single observation responses of annoyance level at those values of the
+    predictor variables given in part (g) is between 0.898 and 3.190.                          (1 mark)
+
+
+
+
+                                                                                                                 4
+                                        Stat 252 – Homework # 4 Solutions – Fall 2026
+(i) (4 marks) Based on the values of the predictor variables given in part (g) (10 people ahead and 12 people
+    behind), what is the 95% confidence interval for mean annoyance level at those values of the predictor
+    variables? SHOW ALL STEPS. [Note again: SE(Fit) = SE( ̂ ) = 0.185]
+
+        At df = 12, tn−( p+1), /2 = t16−(3+1),0.05/2 = t12,0.025 = 2.179
+        Calculated in part (g), yˆ p = 2.044                                                           (1 mark)
+                  yˆ p  t /2  SE( Fit )
+                  2.044  2.179  0.185
+                  2.044  0.403
+                  (1.641, 2.447)                                                               (2 marks)
+    We are 95% confident that the mean annoyance level at those values of the predictor variables given in
+    part (g) is between 1.641 and 2.447.                                                       (1 mark)
+
+
+
+
+2. (6 marks) A study was conducted with the objective of increasing muzzle velocity of mortar-like
+   antipersonnel weaponry with grenade-type golf-ball-size ammunition. Some researchers determined that
+   the addition of an O-ring can reduce propellant gas escape in the muzzle and increase muzzle velocity.
+   Three explanatory variables were considered in the study: vent hole volume (in cubic inches), the presence
+   of an O-ring (with or without), and discharge hole area (in inches) which might affect the pressure pulse of
+   propellant gases. The researcher measured the muzzle velocity 8 times for each combination of the four
+   levels of discharge hole area (0.016, 0.03, 0.048, and 0.062) as well as with or without an O-ring, for a total
+   of 64 observations. In each trial, vent hole volume was also observed.
+
+   Consider the three models defined below and use the three tables of computer output analyzing those
+   three models. Carry out the most appropriate test to determine if there are any differences in the mean
+   velocity for the four different levels of the discharge hole area, after accounting for the volume and
+   whether or not an O-ring is included. SHOW ALL STEPS. Use a 1% significance level.
+
+      Model 1:  (velocity | area} =  0 + 3 d1 +  4 d 2 + 5 d3
+
+      Model 2:  (velocity | volume, ring} =  0 + 1volume +  2 with
+
+      Model 3:  (velocity | volume, ring , area} =  0 + 1volume +  2 with + 3 d1 +  4 d 2 +  5 d3
+
+      ANOVA table for model 1:
+
+
+
+
+                                                                                                                  5
+                                          Stat 252 – Homework # 4 Solutions – Fall 2026
+ANOVA table for model 2:
+
+
+
+
+ ANOVA table for model 3:
+
+
+
+
+          H 0 : 3 =  4 = 5 = 0 (Model 2)
+         OR  (velocity | volume, ring} =  +  volume +  with
+                                              0   1            2
+(1 mark) 
+          H a : at least one i  0, i = 3, 4,5 (Model 3)
+         OR  (velocity | volume, ring , area} =  0 + 1volume +  2 with + 3d1 +  4 d 2 + 5d 3
+
+(0.5 marks) From ANOVA table for Model 3 (full model)
+                SS E = 6132.387 and df E = n – (p + 1) = 64 – (5 + 1) = 58
+(0.5 marks) From ANOVA table for Model 2 (reduced model)
+                SS E = 19666.592 and df E = n – (p + 1) = 64 – (2 + 1) = 61
+
+(1.5 marks) The value of the test statistic is:
+                      [ SSE (reduced ) − SS E ( full )] [df E (reduced ) − df E ( full )]
+                   F=
+                                         SSE ( full ) / df E ( full )
+                      [19666.592 − 6132.387] [61 − 58] 13534.205 / 3
+                   F=                                           =                  = 42.669
+                                 6132.387 / 58                    6132.387 / 58
+
+                df ( r ) − df ( f )
+(0.5 marks) Fdf ( f )                 = F6461−−658 = F583
+(1.5 marks) The P-value is: P < 0.001 OR P( F583  42.67)  P( F503  42.669)  0.001
+           There is extremely strong evidence against H0. Since P < α (0.05), reject H0.
+
+(0.5 marks) Conclusion: At the 5% significance level, the data provide sufficient evidence to conclude
+that the mean velocity for the four different levels of the discharge hole area, after accounting for the
+volume and whether or not an O-ring is included.
+
+                                                                                                            6
+
