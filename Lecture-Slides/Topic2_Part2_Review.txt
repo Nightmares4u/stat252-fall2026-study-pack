@@ -1,0 +1,475 @@
+ Inferences for One
+Populations (Review)
+
+
+
+                       1 / 18
+Outline
+ 1. Introduction: Background material and definitions.
+ 2. T-tools confidence interval, illustrated using μ.
+ 3. T-tools hypothesis test, illustrated using μ.
+ 4. T-tools for μ1 − μ2 .
+ 5. More on assumptions and transformations.
+
+
+
+
+                                                         2 / 18
+Inferential with T
+The T-tools are inferential procedures, including confidence intervals and
+hypothesis tests, based on
+
+                              Estimate − Parameter
+                 T -ratio =                            ∼ tdf .
+                                 S.E.(Estimate)
+
+
+
+
+General Assumptions
+We have random samples from Normal populations.
+
+The t-tools are robust to departures from Normality for large sample sizes.
+
+
+T-tools Confidence Interval
+A confidence interval is an interval containing the most believable values for
+a parameter, based on the information in the sample.
+
+
+
+                                                                                 3 / 18
+Definition: Confidence Interval
+The interval (L, U ) will be called a two-sided (1 − α)100% confidence
+interval for a parameter if, prior to sampling,
+
+                     P (L < parameter < U ) = 1 − α.
+
+
+The quantity
+
+                                    1 − α
+
+
+is called the confidence level or success rate, while
+                                      α
+
+
+is the error rate, where
+
+                                  0 < α < 1.
+
+
+Common values of α are
+
+                            0.01,    0.05,   0.10.
+
+
+
+
+                                                                         4 / 18
+Interpretation of a Confidence Interval
+After sampling, we calculate
+
+                                 L = l,    U = u.
+
+
+We can then estimate, with (1 − α)100% confidence, that the unknown
+parameter is between l and u.
+
+
+T-tools Confidence Interval: General Form
+If
+
+                                 Estimate − Parameter
+                   T -ratio =                                  ∼ tdf ,
+                                    S.E.(Estimate)
+
+
+then
+
+                             Estimate − Parameter
+               ∗                                           ∗
+       P (−t             <                           < t             ) = 1 − α.
+               df ,α/2                                     df ,α/2
+                                S.E.(Estimate)
+
+
+
+
+                                                                                  5 / 18
+Rearranging gives
+
+             ∗                                               ∗
+P (Est − t             S.E.(Est) < Parameter < Est + t                 S.E.(Est)) = 1 − α.
+             df ,α/2                                         df ,α/2
+
+
+
+
+Thus, a two-sided (1 − α)100% T-tools confidence interval is
+
+                                        ∗
+                         Estimate ± t             × S.E.(Estimate)
+                                        df ,α/2
+
+
+
+
+                                                                                        6 / 18
+Other Notes and Terminology
+The quantity
+                                                  ∗
+                                              t
+                                                  df ,α/2
+
+
+
+
+is called the Critical Value (C.V.).
+
+The quantity
+                                ∗
+                            t             × S.E.(Estimate)
+                                df ,α/2
+
+
+
+
+is called the Margin of Error (M).
+
+Hence,
+
+                                          ∗
+                   Estimate ± {t                      × S.E.(Estimate)}
+                                          df ,α/2
+
+
+
+
+can also be written as
+
+                   Estimate ± {C.V. × S.E.(Estimate)} ,
+
+
+or simply
+
+                                     Estimate ± M .
+                                                                          7 / 18
+T-tools C.I. Application 1: Parameter = μ        Y
+
+
+
+This is the one-sample T-tools confidence interval for a population mean.
+
+The parameter is
+                                     μY .
+
+
+The estimate is
+                                     ¯
+                                     Y.
+
+
+The standard error is
+
+                                            SY
+                                   ¯
+                              S.E.(Y ) =         .
+                                            √n
+
+
+The degrees of freedom are
+
+                                df = n − 1.
+
+
+
+
+                                                                            8 / 18
+       total number of observations minus the number of parameters in
+       the model for μY .
+
+If Y is Normal and/or we have large n, a (1 − α)100% confidence interval for
+μY is
+
+
+
+                                                SY
+                               ¯     ∗
+                               Y ± t
+                                      n−1,α/2
+                                                √n
+
+
+
+where the critical value is obtained using the t-table.
+
+
+
+
+                                                                               9 / 18
+Example 1: Brewery Alcohol Content
+A brewery wants to estimate the mean alcohol content, μ, of one of its new
+beers. Sixteen batches were measured, each from a different day, and the
+alcohol content was measured in percent.
+
+They observed n = 16, ȳ = 5.097, and sy = 0.3076.
+
+Assume all batches are brewed under the same conditions and that alcohol
+content varies approximately according to a Normal distribution.
+
+The questions are:
+
+ 1. What is a 90% confidence interval for the mean alcohol content in this
+    new beer?
+ 2. Suppose the brewery reports that the true mean alcohol percentage is
+    5.097 with a margin of error of 0.08. What confidence level is this based
+    on?
+ 3. Suppose they want to estimate the true mean within 0.08 with 90%
+    confidence. How many observations should they sample?
+
+
+
+
+                                                                                10 / 18
+Question 1
+What is a 90% confidence interval for the mean alcohol content in this
+new beer? Since the population standard deviation σ is unknown, we use a
+one-sample t confidence interval.
+
+The general form of the confidence interval is
+                                                sy
+                                 ȳ ± tα/2,df        .
+                                                √n
+
+
+The degrees of freedom are
+
+                        df = n − 1 = 16 − 1 = 15.
+
+
+For a 90% confidence interval,
+
+                             α = 1 − 0.90 = 0.10,
+
+
+so
+                                    α
+                                        = 0.05.
+                                    2
+
+
+
+                                                                           11 / 18
+From the t-table, with df = 15,
+
+                                 t0.05,15 = 1.753.
+
+
+The standard error is
+
+                        sy        0.3076       0.3076
+                SE =         =             =            = 0.0769.
+                        √n         √16           4
+
+
+
+The margin of error is therefore
+
+                              M E = tα/2,df SE
+
+
+
+                        = 1.753(0.0769) ≈ 0.1348.
+
+
+Thus, the 90% confidence interval is
+
+                                 5.097 ± 0.1348.
+
+
+Therefore,
+
+                                 (4.962, 5.232) .
+
+
+
+Interpretation: We are 90% confident that the true mean alcohol content of
+the new beer is between approximately 4.962% and 5.232%.
+                                                                             12 / 18
+Question 2
+Suppose the brewery reports that the true mean alcohol percentage is
+5.097 with a margin of error of 0.08. What confidence level is this based
+on?
+
+For a confidence interval for a population mean, the margin of error is
+                                                 sy
+                                             ∗
+                                  ME = t              .
+                                                 √n
+
+
+We are given
+
+                 M E = 0.08,           sy = 0.3076,        n = 16.
+
+
+First, calculate the standard error:
+
+                         sy       0.3076         0.3076
+                 SE =         =              =            = 0.0769.
+                        √n         √16                4
+
+
+
+Therefore,
+                                         ∗
+                              0.08 = t (0.0769).
+
+
+                                                                            13 / 18
+Solving for the critical value,
+
+                                          0.08
+                                 ∗
+                             t       =            ≈ 1.040.
+                                         0.0769
+
+
+The degrees of freedom are
+
+                          df = n − 1 = 16 − 1 = 15.
+
+
+For a t-distribution with 15 degrees of freedom, a critical value of
+approximately 1.040 corresponds to an upper-tail probability of
+approximately
+
+                             P (T > 1.040) ≈ 0.157.
+
+
+Since a standard confidence interval is two-sided, this probability occurs in
+each tail. Therefore,
+                                         α
+                                             ≈ 0.157,
+                                         2
+
+
+so
+
+                             α ≈ 2(0.157) = 0.314.
+
+
+
+
+                                                                                14 / 18
+The corresponding confidence level is
+
+                        1 − α = 1 − 0.314 = 0.686.
+
+
+Therefore, the confidence level is approximately
+
+                                   68.6% .
+
+
+
+
+                                                     15 / 18
+Question 3
+Suppose they want to estimate the true mean within 0.08 with 90%
+confidence. How many observations should they sample?
+
+The desired margin of error is
+
+                                    E = 0.08.
+
+
+For planning the sample size for estimating a population mean, we use
+                                                   2
+                                         zα/2 σ
+                                 n = (            ) .
+                                          E
+
+
+Since the population standard deviation σ is unknown, we use the sample
+standard deviation from the preliminary data as an estimate:
+
+                                 σ ≈ sy = 0.3076.
+
+
+For 90% confidence,
+                                              α
+                        α = 0.10      and          = 0.05.
+                                              2
+
+
+
+                                                                          16 / 18
+The corresponding standard Normal critical value is
+
+                               z0.05 = 1.645.
+
+
+Therefore,
+                                                  2
+                                 1.645(0.3076)
+                         n = (                   ) .
+                                     0.08
+
+
+This gives
+
+                                 n ≈ 40.00.
+
+
+The required sample size must always be rounded up to ensure that the
+desired margin of error is achieved.
+
+Therefore,
+
+                                  n = 40 .
+
+
+Thus, the brewery should sample at least 40 batches.
+
+
+
+
+                                                                        17 / 18
+Summary
+For a one-sample T-tools confidence interval for a population mean,
+
+                                                SY
+                                ¯     ∗
+                                Y ± t
+                                      n−1,α/2
+                                                √n
+
+
+
+with
+
+                                                                SY
+                                                ∗
+                       Margin of Error = t                           .
+                                                n−1,α/2
+                                                                √n
+
+
+Key relationships illustrated in the slides:
+
+    Higher confidence ⇒ larger critical value.
+    Larger critical value ⇒ larger margin of error.
+    Higher confidence ⇒ wider confidence interval.
+    Larger sample size ⇒ smaller standard error.
+    Smaller standard error ⇒ narrower confidence interval and greater
+    precision.
+    Required sample size can be approximated by
+
+                                                        2
+                                      C.V. × s
+                              n = (                 )       .            18 / 18
+                                          M
+
