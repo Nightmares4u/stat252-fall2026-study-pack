@@ -1,0 +1,171 @@
+                                       STAT 252 – COMMON MIDTERM FORMULA SHEET
+
+Numerical Summaries :                                                         Two Means - Paired Samples, d = 1 − 2 :
+For a random sample, ( y1 ,..., yn ), of size n                                                                           sd
+                          1 n
+                                                                              • Estimate = d , SE ( Estimate) = SE (d ) =
+• Sample Mean : ˆY = y =  yi                                                                                              n
+                          n i =1                                              • sd = the sample standard deviation of the differences
+                                                                          2
+                                  n
+                                                    1 n 
+                                                    n
+
+                                                −      yi
+                                                                                                                                          2
+                                   −                                                                               1 n 
+                                              2         2
+
+                                                    n  i =1 
+                              ( y    y )        y                                             n                     n
+
+                                                                                                               −      di
+                                                        i
+                                                                                                  −
+                                 i                                                                         2              2
+
+                                                                                                                   n  i =1 
+                                           i =1                                             ( d     d )        d
+• Sample Variance : sY =
+                     2   i =1
+                                         =                                                      i                        i
+                               n −1                n −1                           =    i =1
+                                                                                                        = i =1
+
+                                                                                             n −1                 n −1
+• Sample Standard Deviation = Sample Variance = sY
+                                                                              • For H 0 : d = d 0
+Sampling Distribution of Y :                                                                  d     d              d − 0
+                                                                                  t0* =          =        OR t0* =                            df = n − 1
+• The mean and standard deviation of the sample mean, Y ,                                  sd / n SE (d )          sd / n
+  based on a random sample of size n, from a population                       • A 100(1 −  )% C.I. for d :
+  with mean Y and standard deviation  Y are
+                                                                                                     s 
+    1. mean(Y ) = Y = Y             (unbiased estimator )                         d  tn* −1, /2  d 
+                                                                                                     n
+                             Y
+    2. S .D.(Y ) =  Y =          .
+                              n
+                                                                              Two Means - Independent Samples, 1 − 2 :
+                                         (
+• If Y ~ N ( Y ,  Y ) then Y ~ N Y = Y ,  Y =  Y           )
+                                                                n .
+                                                                              • Assume that  12 =  22 .
+• Central Limit Theorem:
+  If Y ~ ?( Y ,  Y ) then for large n,                                      • Estimate = y1 − y2 ,
+
+                              (
+                      Y  N Y = Y ,  Y =  Y         n . )                   SE ( Estimate) = SE ( y1 − y2 ) = s p
+                                                                                                                                     1 1
+                                                                                                                                       +
+                                                                                                                                     n1 n2
+General T - tools for "Parameter" :                                                                   (n1 − 1) s12 + ( n2 − 1) s22
+• For H 0 : Parameter = H 0 value :                                             where sp =
+                                                                                                            n1 + n2 − 2
+                             Estimate − H 0 value                             • For H 0 : 1 − 2 = 0
+    Test-Statistic = t0* = t =
+                                SE ( Estimate)
+                                                                                              y1 − y2              y1 − y2
+• A 100(1 −  )% Confidence Interval:                                            t0* =                      =                        df = n1 + n2 − 2
+                                                                                                  1 1           SE ( y1 − y2 )
+     Estimate  C.V .  SE ( Estimate)                                                   sp         +
+                                                                                                  n1 n2
+       C.V . = tdf* , /2
+                                                                              • A (1 −  )100% C.I. for 1 − 2 :
+
+One Population Mean,  :                                                                                                  1 1 
+                                                                                   ( y1 − y2 )  tn*1 + n2 − 2, /2  s p   + 
+                                               sY                                                                         n1 n2 
+• Estimate = y , SE ( Estimate) =
+                                                n
+                                                                              Natural Log Transformations:
+• df = n − 1
+                                                                              • LnY 1 − LnY 2 estimates
+• For H 0 : Y = 0 :
+                                                                               ln[Median(Y1 )] − ln[Median(Y2 )]
+          y − 0   y − 0
+     t =
+      *
+                 =                                                                                       Median(Y1 ) 
+                                                                                                   = ln 
+      0
+         sY / n SE ( y )                                                                                              
+                                                                                                         Median(Y2 ) 
+• A 100(1 −  )% C.I. for :
+                                                                                          LnY 1 − LnY 2                  Median(Y1 ) 
+                      s                                                     • And e                     estimates                  
+      y  tn −1, /2  Y 
+           *
+                                                                                                                         Median(Y2 ) 
+                      n
+                                                                      1
+                                     STAT 252 – COMMON MIDTERM FORMULA SHEET
+
+Mann - Whitney U test for two Independent Samples :                        Bonferroni’s Method
+If n1  10 or n 2  10, use the standardized version of M .                 Individual comparison-wise error rate (  I )
+                                                                             based on the experiment-wise (or family-wise) error
+                      n (1 + n1 + n2 )
+                  M− 1                                                       rate (  F ):
+           Z 0* =             2
+                   n1n2 (1 + n1 + n2 )                                                 F
+                                                                               I =                      df = n − k
+                           12                                                           m
+                                                                                                               1 1
+                                                                              MEij = tn−k , I /2  MS E         +
+ANOVA for Several Means, 1 , 2 ,...,  k :                                                                   ni n j
+H 0 : 1 = 2 =          =  k (1 − Mean Model )                              i −  j  0 , if yi − y j  MEij
+H a : Not all means are equal ( k − Mean Model )
+• Test-Statistic
+                                                                           Linear Combinations of Group Means :
+       MSTreatment SSTreatment / (k − 1)
+  F=              =                                                        • Parameter :  = C11 + C2 2 +  + Ck k
+        MS Error    SS Error / (n − k )
+• df = (k − 1, n − k )         F ~ Fnk−−k1                                 • Estimate: ˆ = C1 y1 + C2 y2 +  + Ck yk
+• Sum of squares :                                                                              C12 C22        C2
+                                                                           • SE (ˆ ) = s p        +    + ... + k
+                                                                                                n1 n2          nk
+     SSTreatment = SS Between =  ( y j − y ) 2 = n j ( y j − y ) 2
+                                                                                                          (n1 − 1) s12 + ... + (nk − 1) sk2
+                                                                            where s p =         MS E =
+     SS Error = SSWithin =  ( yij − y j ) 2                                                                          n−k
+     SSTotal =  ( yij − y ) 2 = SSTreatment + SS Error                             ˆ − 0
+                                                                           • t0 =            , df = n − k
+                                                                              *
+
+                                                                                    SE (ˆ )
+                                                                           • A (1 – α)100% CI for  :
+Extra-Sum-of-Squares F-test:                                               • ˆ  t *         SE (ˆ)
+H0: (r)reduced model                                                                n−k , /2
+Ha: (f)full model
+• Extra SS = SS E (reduced) - SS E (full)                                  Kruskal-Wallis Test:
+                                                                           H0: There are no differences between k population
+  Extra df = df E (reduced) – df E (full)                                  distributions (or medians).
+          ( Extra SS ) / ( Extra df )                                      Ha: There is a difference between at least two of the k
+• F0* =                                                                    population distributions (or medians).
+             SS E (Full)/df E ( Full )                                                                         k R    2
+                                                                                                       12
+  =
+    [ SS E (reduced ) − SS E ( full )] [df E (reduced ) − df E ( full )]   Test Statistic = H =                     j
+
+                                                                                                     n(n + 1) j =1 n j
+                                                                                                                       − 3(n + 1)
+                        SS E ( full ) / df E ( full )
+• df = [ Extra df , df E ( Full )] = [ Extra df , n − k ]                  Where n = total number of observations
+                                                                           n1, n2 ,..., nk denote sample sizes of k samples
+• F0* ~ Fdfdf((fr))−df ( f ) = Fdfextra
+                                    (f)
+                                        df
+
+                                                                           R1, R2 ,..., Rk denote the sums of the ranks
+                                                                           Critical value of H is 2 with df = k − 1
+Multiple-Comparisons:
+• Pairwise comparisons (m):
+      k ( k − 1)
+m=               , where k = number of means
+           2
+
+
+
+
+                                                                   2
+
