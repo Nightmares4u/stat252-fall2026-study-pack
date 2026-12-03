@@ -1,0 +1,102 @@
+Week    Date    Day               MWF                   TR                   Labs                  Important Dates
+ 1     01-Sep   Tuesday                      1         Intro
+       02-Sep   Wednesday   1       Intro
+       03-Sep   Thursday                     2       Topic 2
+       04-Sep   Friday      2       Intro
+       05-Sep
+       06-Sep
+ 2     07-Sep   Monday                                          Labour Day (No Classes)
+       08-Sep   Tuesday                      3       Topic 2
+       09-Sep   Wednesday   3      Topic 2
+       10-Sep   Thursday                     4       Topic 2           Intro (self study)
+       11-Sep   Friday      4      Topic 2                             Intro (self study)
+       12-Sep
+       13-Sep
+ 3     14-Sep   Monday      5      Topic 2                             Intro (self study)
+       15-Sep   Tuesday                      5       Topic 2           Intro (self study)    Last day to add/drop classes
+       16-Sep   Wednesday   6      Topic 2
+       17-Sep   Thursday                     6       Topic 3
+       18-Sep   Friday      7      Topic 2
+       19-Sep
+       20-Sep
+ 4     21-Sep   Monday     8       Topic 3
+       22-Sep   Tuesday                      7       Topic 3
+       23-Sep   Wednesday 9        Topic 3                           Lab 1 Help Sessions    Homework #1 Due (Topics 1, 2)
+       24-Sep   Thursday                     8       Topic 3         Lab 1 Help Sessions
+       25-Sep   Friday    10       Topic 3                           Lab 1 Help Sessions
+       26-Sep
+       27-Sep
+ 5     28-Sep   Monday    11       Topic 3                          Lab 1 Help Sessions      Lab 1 Due (Topics 1, 2)
+       29-Sep   Tuesday                      9        Topic 3
+       30-Sep   Wednesday                       National Day of Truth and Reconciliation (No Classes)
+       01-Oct   Thursday                     10       Topic 3                              Withdrawal (50% fee refund)
+       02-Oct   Friday    12       Topic 3
+       03-Oct
+       04-Oct
+       05-Oct   Monday    13       Topic 3
+ 6     06-Oct   Tuesday                      11      Topic 4
+       07-Oct   Wednesday 14       Topic 3
+       08-Oct   Thursday                     12      Topic 4
+       09-Oct   Friday    15       Topic 4
+       10-Oct
+       11-Oct
+ 7     12-Oct   Monday                                         Thanksgiving (No Classes)
+       13-Oct   Tuesday                      13      Topic 4
+       14-Oct   Wednesday 16       Topic 4                                                   Homework #2 Due (Topic 3)
+       15-Oct   Thursday                     14      Topic 4         Lab 2 Help Session
+       16-Oct   Friday    17       Topic 4                           Lab 2 Help Session
+       17-Oct
+       18-Oct   Saturday
+ 8     19-Oct   Monday    18       Topic 4                           Lab 2 Help Session
+       20-Oct   Tuesday                      15      Topic 4         Lab 2 Help Session          Lab 2 Due (Topic 3)
+       21-Oct   Wednesday 19       Topic 4
+       22-Oct   Thursday                     16      Topic 5
+       23-Oct   Friday    20       Topic 4
+       24-Oct
+       25-Oct   Saturday
+ 9     26-Oct   Monday    21       Topic 5
+       27-Oct   Tuesday                      17      Topic 5
+       28-Oct   Wednesday 22       Topic 5                                                   Homework #3 Due (Topic 4)
+       29-Oct   Thursday                     18      Review         Lab 3 Help Sessions
+       30-Oct   Friday    23       Review                           Lab 3 Help Sessions
+       31-Oct
+       01-Nov   Saturday                                        Midterm (2:30-4:00 pm)
+ 10    02-Nov   Monday    24       Topic 5                           Lab 3 Help Sessions
+       03-Nov   Tuesday                      19      Topic 5         Lab 3 Help Sessions         Lab 3 Due (Topic 4)
+       04-Nov   Wednesday 25       Topic 5
+       05-Nov   Thursday                     20      Topic 5
+       06-Nov   Friday    26       Topic 5
+       07-Nov
+       08-Nov
+ 11    09-Nov
+       10-Nov
+       11-Nov
+       12-Nov
+       13-Nov                                            Nov. 9-13, Reading Week (No Classes)
+       14-Nov
+       15-Nov
+ 11    16-Nov   Monday    27       Topic 5
+       17-Nov   Tuesday                      21      Topic 5
+       18-Nov   Wednesday 28       Topic 5
+       19-Nov   Thursday                     22      Topic 6
+       20-Nov   Friday    29       Topic 6                                                   Homework #4 Due (Topic 5)
+       21-Nov
+       22-Nov   Saturday
+ 12    23-Nov   Monday    30       Topic 6                           Lab 4 Help Sessions
+       24-Nov   Tuesday                      23      Topic 6         Lab 4 Help Sessions
+       25-Nov   Wednesday 31       Topic 6                           Lab 4 Help Sessions
+       26-Nov   Thursday                     24      Topic 6         Lab 4 Help Sessions         Lab 4 Due (Topic 5)
+       27-Nov   Friday    32       Topic 6
+       28-Nov
+       29-Nov   Saturday
+ 13    30-Nov   Monday    33       Topic 6                                                   Homework #5 Due (Topic 6)
+       01-Dec   Tuesday                      25      Topic 6                                   Withdrawal deadline
+       02-Dec   Wednesday 34       Topic 6
+       03-Dec   Thursday                     26      Review
+       04-Dec   Friday    35       Review
+       05-Dec
+       06-Dec   Saturday
+ 14    07-Dec   Monday      36     Review
+       08-Dec   Tuesday                       27       Review                                        Last Class
+                                 Final Exam - Date & Time TBD
+
