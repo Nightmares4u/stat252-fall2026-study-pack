@@ -1,0 +1,281 @@
+Practice Problem Topic 2: Inferences for Two Population Means
+
+Does exercise (explanatory variable) have an effect on blood pressure (response variable)?
+
+Comparing Two Population Means Using an Independent Sample Design
+A sample of 16 people were randomly selected from a population that had high blood pressure (141-170
+mm Hg), got very little exercise, and were 50-60 years of age. Then, from this sample, researchers
+randomly assigned 8 participants to a control group, who continued with their same lifestyle and 8
+participants to a treatment group who performed moderate exercise, which consisted of 30 minutes per
+day of fast walking. After a period of 2 months, the systolic blood pressure (SBP) of participants in both
+groups was recorded, obtaining data as shown below. Note: this is a post-test design.
+
+      Participant                   Control Group                   Participant           Experimental Group
+                                   (SBP in mm Hg)                                           (SBP in mm Hg)
+      John                               145                        Aleisha                       154
+      Xia                                156                        Coleen                        166
+      Ikram                              160                        Bo                            132
+      Halima                             170                        Martin                        138
+      Monica                             141                        Fred                          154
+      Nancy                              164                        Sandra                        147
+      Henry                              148                        Jack                          153
+      Natasha                            151                        Hashim                        147
+
+
+
+
+                          Control                                                         Treatment
+
+
+
+                                        Tests of Normality
+                             Kolmogorov-Smirnova                               Shapiro-Wilk
+         Group         Statistic         df          Sig.          Statistic        df        Sig.
+SBP      Control            .133              8        .200*            .975             8       .937
+         Treatment          .188              8        .200*            .957             8       .782
+*. This is a lower bound of the true significance.
+a. Lilliefors Significance Correction
+
+Note: If the P-value of the Shapiro-Wilk Test is greater than 0.05, the distribution is not significantly
+different from a normal distribution, so the data are considered normal. If the P-value is below 0.05, the
+data significantly deviate from a normal distribution.
+
+
+
+                                                               1
+                                 Group Statistics
+         Group           N            Mean          Std. Deviation         Std. Error Mean
+SBP      Control                 8    154.375                   9.927                   3.510
+         Treatment               8    148.875                  10.508                   3.715
+
+
+
+                                                Independent Samples Test
+                         Levene's Test
+                         for Equality of
+                             Variances                                            t-test for Equality of Means
+                                                                                                                         99% Confidence
+                                                                                                                          Interval of the
+                                                                          Significance                                     Difference
+                                                                         One-       Two-          Mean      Std. Error
+                             F       Sig.       t         df            Sided p    Sided p      Difference Difference    Lower     Upper
+SBP    Equal variances   .008         .930   1.076             14          .150        .300         5.500        5.111   -9.714    20.714
+       assumed
+       Equal variances                       1.076 13.955                  .150        .300         5.500        5.111   -9.722    20.722
+       not assumed
+
+Although the SPPS output is shown, answer the questions below without using the numbers
+highlighted in yellow.
+
+(a) At the 1% significance level, test whether there was a difference in mean SBP between the control
+    and exercise group.
+
+Step 1: Pooled-sample t-test is selected because of the following:
+
+•   The explanatory variable is categorical, that is, the control group versus experimental group (two-
+    levels).
+• The response variable is a continuous, quantitative variable, that is, SBP.
+• Purpose of the study: To test for a difference between two population means (mean SBP in two
+    groups)
+• There is no pairing or link between participants in the control and experimental groups.
+• Assumptions:
+    1. Random selection from population and random allocation to groups
+    2. Two independent samples
+    3. Both populations are normally distributed. Shapiro Wilk test results in both P-values (0.937 and
+         0.782) being greater than 0.05, so the distributions are not significantly different from a normal
+         distribution.
+    4. The two standard deviations are nearly equal as indicated by Levene’s test, which gives P =
+         0.930, which is greater than 0.05.
+>>>>>>>>>>
+Step 2:
+H0: µ1 = µ2 or µ1 - µ2 = 0 (There is no difference in mean SBP between the control and exercise group.)
+Ha: µ1 ≠ µ2 or µ1 - µ2 ≠ 0 (There is a difference in mean SBP between the control and exercise group.)
+Parameter: 1 −  2 = Contol − Treatment
+
+
+
+                                                                    2
+Step 3:
+Estimate of the difference between means = y1 − y2 = 154.375 − 148.875 = 5.500 mm Hg
+Estimate of the pooled population standard deviation:
+
+
+                 (n1 − 1) s12 + (n2 − 1) s2 2
+          sp =
+                        n1 + n2 − 2
+
+               (8 − 1)(9.927) 2 + (8 − 1)(10.508) 2
+             =                                      = 10.221629
+                            8+8−2
+Standard error of the estimate of the difference between means:
+          SE ( yControl − yTreatment ) = sp (1 / n1) + (1 / n2 )
+                                   = 10.221629 (1 / 8) + (1 / 8) = 5.110815
+
+                       y1 − y2                    y1 − y2        5.500
+          t=                               =                  =
+             sp (1 / n1) + (1 / n2 )            SE ( y1 − y2 ) 5.110815
+           = 1.0761
+Step 4: df = n1 + n2 − 2 = 8 + 8 − 2 = 14
+P-value: (0.15 > P > 0.10) x 2 = 0.30 > P > 0.20 [SSPS: P-value = 0.300]
+OR P-value = 2P(t14  1.0763)  2(0.10,0.15) = (0.20,0.30)
+There is weak evidence against H0 because P-value is greater than 10% (Guidelines)
+P > α (0.01), therefore do not reject H0.
+
+Step 5: At the 1% significance level, the data do not provide sufficient evidence to conclude that there is
+a difference in mean SBP between the control and exercise group.
+
+
+
+>>>>>>>>>>
+(b) Determine a 99% confidence interval for the difference in mean SBP between the control and
+    exercise group.
+>>>>>>>>>>
+
+Step 1: Critical value is:
+For a 99% confidence interval, α = 1 – 0.99 = 0.01.
+At df = n1 + n2 − 2 = 8 + 8 − 2 = 14 , t /2 = t0.01/2 = t0.005 = 2.977
+
+Step 2:
+Parameter: 1 −  2 = Contol − Treatment
+
+Estimate = y1 − y2 = 154.375 − 148.875 = 5.500 mm Hg
+
+Standard error of the estimate: SE ( yControl − yTreatment ) = 5.110815
+
+
+
+
+                                                        3
+Calculation of the confidence interval:
+        ( y1 − y2 )  t /2  SE( y1 − y2 )
+        5.500  2.977  5.110815
+        5.500 ± 15.2149
+        (-9.715, 20.715) mm Hg
+
+Step 3: We can be 99% confident that the difference in mean SBP between the control and exercise
+groups is between -9.715 and 20.715 mm Hg.
+
+
+>>>>>>>>>>
+Comparing Two Populations Using a Paired Sample Design
+
+A sample of 8 people were randomly selected from a population that had high blood pressure (141-170
+mm Hg), got very little exercise, and were 50-60 years of age. The researchers recorded the initial
+systolic blood pressure (SBP) of each participant and then put them in a treatment program of moderate
+exercise, which consisted of 30 minutes per day of fast walking. After 2 months of this exercise
+treatment, the SBP of each participant was again recorded. Data are shown in the table below. At the 1%
+significance level, test whether there was a difference in the mean SBP before and after treatment with
+the exercise program.
+
+                              Systolic blood pressure (mm Hg)
+    Participant
+                          Before treatment         After treatment
+    Fred                        144                      137
+    Zainab                      162                      153
+    Ryan                        143                      132
+    Isabel                      172                      164
+    Hassan                      160                      154
+    Maryam                      149                      149
+    Cheng                       153                      153
+    George                      150                      145
+
+
+
+
+                                                   4
+                                   Tests of Normality
+                     Kolmogorov-Smirnova                                  Shapiro-Wilk
+             Statistic        df             Sig.           Statistic           df           Sig.
+diff                .175              8          .200*             .912                8          .369
+*. This is a lower bound of the true significance.
+a. Lilliefors Significance Correction
+
+
+
+                            Paired Samples Statistics
+                            Mean             N            Std. Deviation       Std. Error Mean
+Pair 1      Before           154.13                 8                 9.906                 3.502
+            After            148.38                 8              10.197                   3.605
+
+
+
+                             Paired Samples Correlations
+                                                                                Significance
+                                      N            Correlation        One-Sided p          Two-Sided p
+Pair 1      Before & After                  8               .922                <.001               .001
+
+
+
+                                                         Paired Samples Test
+                                                        Paired Differences                                              Significance
+                                                                          99% Confidence Interval
+                                            Std.         Std. Error           of the Difference                        One-       Two-
+                             Mean         Deviation        Mean            Lower           Upper           t     df   Sided p    Sided p
+Pair 1     Before - After     5.750             3.991         1.411             .812         10.688      4.075    7     .00236    .00472
+
+Although the SPPS output is shown, answer the questions below without using the numbers
+highlighted in yellow.
+
+Step 1: Paired-sample t-test is selected because of the following:
+
+•      There explanatory variable is categorical, that is, “Before and After treatment” (two-levels).
+•      The response variable is a continuous, quantitative variable, that is, SBP.
+•      Purpose of the study: To test for a difference in mean SBP before and after treatment and the
+       measurements taken before and after are paired, matched or linked on the same participants, as
+       indicated by the arrows in the table of raw data.
+•      Assumptions:
+       1. Random selection from population
+       2. This is a paired sample because measures are paired on the same participants
+       3. The paired differences are normally distributed. The Shapiro Wilk test results in P-value = 0.369,
+            which is greater than 0.05, so the paired differences are not significantly different from normal
+            distribution.
+
+
+
+
+                                                                      5
+>>>>>>>>>>
+
+Step 2:
+H0: µ1 = µ2 or d = 0
+        (There was no difference in the mean SBP before and after treatment with the exercise program.)
+Ha: µ1 ≠ µ2 or d  0
+          (There was a difference in the mean SBP before and after treatment with the exercise program.)
+Parameter:  d =  Before −  After
+
+Step 3:
+
+          Estimate of the mean difference: d = 5.750
+                                                               sd       3.991
+          Standard error of the mean difference = SE ( d ) =        =         = 1.41103
+                                                                n          8
+                  d     d      5.750
+          t=         =       =        = 4.075
+               sd / n SE (d ) 1.41103
+
+Step 4:    df = n − 1 = 8 − 1 = 7
+P-value = (0.001 < P < 0.0025) x 2 = 0.002 < P < 0.005. [SSPS: P-value = 0.00472]
+There is very strong evidence against H0.
+Since P-value < α (0.01), reject H0.
+
+Step 5: At the 1% significance level, there is sufficient evidence to conclude that there was a difference in
+the mean SBP before and after treatment with the exercise program.
+
+
+>>>>>>>>>>
+
+Compare the two-sample t-test for independent samples and the paired t-test
+
+•   The two-sample t-test for independent samples requires that the study units be randomly allocated to
+    the two groups, whereas, in the paired design, all study units are subjected to the two conditions
+    (before and after treatment).
+•   The variation from one participant to the other is much larger than the change from before to after,
+    thus the paired design makes the test more powerful in rejecting H0 because it eliminates the
+    variation between study units
+•   The non-paired design did NOT give conclusive results.
+
+
+
+
+                                                      6
+
