@@ -1,0 +1,1923 @@
+TOPIC 4: SIMPLE LINEAR REGRESSION AND SIMPLE LINEAR CORRELATION
+
+Linear Regression and Linear Correlation
+    • analyze the relationship between quantitative variables
+    • “Simple” means only two variables (x and y) are involved
+    • In the next section, we will discuss situations where there are more than two variables (multiple
+       linear regression)
+    • There are other types of regression that are not linear (e.g., curvilinear), but the analysis of these
+       are not dealt with in this course
+
+Scatterplot or scatter diagram
+   • Illustrates the relationship between two quantitative variables, by placing points on the graph that
+       correspond to the values of both variables (x, y) at the same time
+   • If a the data points in a scatterplot fall (roughly) in a straight line, this indicates a probably linear
+       relationship between the two variables
+
+Simple Linear Regression
+   • Used to analyze the relationship between two quantitative variables when one variable responds
+       to the other
+   • Explanatory variable (or predictor variable) (plotted on x-axis)
+       = the variable that may affect the other variable or that can be used to make predictions about the
+       other variable
+   • Response variable (plotted on y-axis)
+       = the variable that reacts to or is affected by the explanatory variable. It responds to changes in
+       the predictor variable
+
+Simple Linear Correlation
+   • Used to analyze the relationship between two quantitative variables when a change in one
+       variable appears to be related to (or associated with) a change in the other, but one is not
+       necessarily responding to the other
+   • So, the two variables are co-related
+   • Either variable may be plotted as x or y
+   • Therefore, correlation can be applied in a wider variety of situations even when the variables
+       cannot be identified as explanatory and response variables
+
+
+   Notation and Formulas for Quantities Used in Regression and Correlation
+
+      Quantity                      Defining formula                Computing formula
+
+                                                                                  (  xi )
+      Sum of Squares of                     n                                                 2
+                                    S xx =  ( xi − x )
+                                                          2
+                                                                    S xx =  i
+       (the deviations in) x
+                                           i =1
+                                                                              x2−
+                                                                                         n
+
+                                                                                  (  yi )
+      Sum of Squares of                         n                                             2
+       (the deviations in) y        S yy =  ( yi − y )2            S yy =  iy −2
+                                             i =1                                         n
+      Sum of Products of
+       (the deviations in) x
+                                            n
+                                    S xy =  ( xi − x )( yi − y )   S xy =  xi yi −
+                                                                                       (  xi )(  yi )
+      and y                                i =1                                               n
+
+
+
+
+                                                        1
+4.1 The Linear Regression Model
+    • Usually, data obtained from a sample of a population do not fall exactly along a straight line
+    • Linear regression line – the “best fit” line that passes through the points and is calculated using
+       the “least squares criterion”
+
+    Simple Linear Regression Model
+
+    Model for the population regression line:
+
+                 (Y | X ) =  0 + 1 X
+            [  (Y | X ) means "predicted mean of Y at a given X ]
+            Where Y is the response variable
+                 X is the explanatory variable
+                 Parameters:  0 is the y-intercept
+                                   1 is the slope (change in Y over change in X)
+
+    Estimated Model or sample regression line (based on a set of n data points):
+                yˆ = ˆ (Y | X ) = ˆ0 + ˆ1 x          [‘^’ denotes an estimate]
+            Where ŷ is used to denote the y-value predicted by a regression equation
+                     ˆ0 and ˆ1 are least squares estimates
+
+
+            Slope = ˆ1 =
+                            S xy ( xi − x )( yi − y )
+                                   =
+                           S  xx     ( xi − x )2
+            y-intercept = ˆ = y − ˆ x =
+                                           y − ˆ  x
+                             0          1              1
+                                                 n         n
+    .
+Different types of slopes
+
+                       y                                             y
+
+
+
+                                         x                                              x
+
+
+             Positive slope ( 1  0 )                         Negative slope ( 1  0 )
+
+
+                       y                                             y
+
+
+
+                                        x                                               x
+
+             No slope ( 1 = 0 )                            Infinite slope ( 1 =  )
+
+
+
+
+                                                       2
+Three Sources of Variation (Deviation) in Regression
+
+ 3.5
+
+   3
+
+ 2.5
+             Deviation
+   2       explained by
+            regression                                                                      y mean
+             (y hat – y
+ 1.5           mean)
+                                                              Total deviation
+   1                                                           (yi – y mean)
+           Deviation not
+           explained by
+ 0.5        regression
+            (yi – y hat)
+   0
+       0             1            2             3            4             5            6              7
+
+
+   Three Sums of Squares in Regression
+   [Representing the three sources of variation or deviation]
+
+   Total Sum of Squares (SSTOTAL = Syy)
+         = total variation in the observed values of the response variable
+              SSTOTAL = S yy =  ( yi − y )2
+
+   Regression Sum of Squares (SSREGR)
+         = variation in the observed values of the response variable explained by regression model
+                                                                            2
+                                                       
+                                       ( S xy )2  ( xi − x )( yi − y ) 
+                                  2
+             SS REGR = ( yˆi − y ) =            =
+                                         S xx                
+                                                         ( xi − x )2
+   Error (Residual) Sum of Squares (SSERROR)
+          = variation in the observed values of the response variable that is not explained by the
+            regression model
+               SSERROR = SSRES =  ( yi − yˆi )2
+               SS ERROR = SSTOTAL − SS REGR
+
+       •      It is SSERROR that regression tries to minimize in order to obtain the “best fit” line
+
+   Regression identity: SSTOTAL = SS REGR + SS ERROR
+
+
+
+
+                                                         3
+Analysis of Residuals
+Residual = error (e) = vertical distance from the regression line to a data point (may be + or – )
+            e = yi − yˆi
+Residual Sum of Squares = Error Sum of Squares
+       = the variation in the observed values of the response variable that is not explained by the
+       regression
+        SSRES = SSError =  ( yi − yˆi )2
+Least-squares criterion
+   • Tries to minimize the Residual or Error Sum of Squares (SSE) in order to get the “best fit” line
+   • Thus, regression tries to minimize the errors due to deviations not explained by the regression
+       equation
+
+
+Residual Plots and Residual Analysis
+   • Can be used for checking whether a certain data set fits the assumptions of regression analysis
+   • Each data point is plotted as the residual (error) against the corresponding the x-value
+   • If the assumptions for regression inferences are met, the plot of the residuals against the values
+       of the predictor variable should:
+       fall roughly in a horizontal band centered and symmetric about the x-axis
+
+
+Example of Residual Analysis (heights of the trees of different ages)
+Using the linear regression equation ( y ˆ = −0.08087 + 0.66809 x ), we can determine ŷ and the
+residual for every data point and find the Residual Sum of Squares (SSE)
+
+  Age (years)       Height (m)                   Residual (error)                   (error)2
+       x                y              ŷ            ( yi − yˆi )                 ( yi − yˆi )2
+        1               0.9          0.587            0.313                         0.0980
+        2               1.0          1.255            -0.255                        0.0652
+        3               1.4          1.923            -0.523                        0.2735
+        3               2.2          1.923            0.277                         0.0767
+        4               2.6          2.591            0.009                         0.0001
+        5               3.0          3.260            -0.260                        0.0676
+        5               3.7          3.260            0.440                         0.1936
+                                                     Sum = 0
+                                                                       SSRES =  ( yi − yˆi )2 = 0.7747
+
+Sketch of a residual plot for the heights of trees [plot Error against x]
+
+
+
+
+Residual     0
+
+
+
+
+                                            x
+
+
+
+
+                                                     4
+Standard error of the model (= Common standard deviation of the model)
+(= Standard deviation of the residuals)
+
+                 •        Quantifies the amount of scatter around the regression line
+
+                 •        Given by: se = ˆ =
+                                                  e2
+                                                      =
+                                                             ( yi − yˆi )2
+                                                                            =
+                                                                              SS ERROR
+                                                                                       =    MS ERROR
+                                                  n−2              n−2          n−2
+
+Prediction: Interpolation and Extrapolation
+
+Interpolation = using the regression equation to make predictions about the response variable, within the
+        range of the observed values of x
+    • can be reasonably accurate
+
+Extrapolation = using the regression equation to make predictions about the response variable, outside
+       the range of the observed values of x
+    • can sometimes lead to seriously incorrect predictions because the relationship may not hold
+       beyond the observed range
+    • to avoid errors due to extrapolation, researchers sometimes define the range of the observed
+       values along with a regression equation
+           o e.g., yˆ = 24.7 + 3.4 x , 6 ≤ x ≤ 45
+
+Example of Calculation of the Regression Line
+Effort Index (on a scale of 0 – 10) was calculated based on a combination of factors such as attendance
+in classes, hours per week spent studying and completion of assignments on time. The table below
+shows the Effort Index and Chemistry and Biology marks (in %) of a random sample of 6 students.
+
+                                          Halima        John         Jing      Jasmin      Vanessa     Harry
+      Effort Index                          9.5          4.5         7.5         6           7.5        6
+      Chemistry (%)                         90            45         84         66           78         57
+      Biology (%)                           90            56         96         65           81         74
+
+Graph Showing Relationship between Effort Index and Performance in Chemistry
+                 100
+
+                     80
+ Chemsitry (%)
+
+
+
+
+                     60
+
+                     40
+
+                     20
+
+                      0
+                           0          2           4            6           8      10
+                                                   Effort Index
+                                     Relationship between Effort Index and
+                                             Chemistry marks (%)
+
+This above graph shows that the relationship is appropriate for linear regression analysis because: (1)
+linear relationship (2) no significant outliers
+
+
+                                                                         5
+Calculation of the regression line:
+
+Table showing calculation of the deviations in x and y and the product of the deviations
+                                             Deviations       Deviations     Product of deviations in x and y
+             Effort index     Chemistry
+                   x            (%) y      in x  ( xi − x ) in y ( yi − y )           ( xi − x )( yi − y )
+  Halima           9.5              90        2.6667              20                     53.334
+  John             4.5              45        -2.3333             -25                    58.3325
+  Jing             7.5              84        0.6667              14                     9.3338
+  Jasmin           6.0              66        -0.8333             -4                     3.3332
+  Vanessa          7.5              78        0.6667              8                      5.3336
+  Harry            6.0              57        -0.8333             -13                    10.8329
+
+  Totals            41              420          0                0        S xy =  ( xi − x )( yi − y ) = 140.5
+  Mean          6.833333            70
+  SD            1.722401      17.146428
+
+          Squared deviations in x            Squared deviations in y
+                        2                                  2
+                ( xi − x )                           ( yi − y )
+                  7.1113                                 400
+                  5.4443                                 625
+                  0.4445                                 196
+                  0.6944                                 16
+                  0.4445                                 64
+                  0.6944                                 169
+
+   S xx =  ( xi − x ) = 14.8333
+                         2
+                                          S yy =  ( yi − y )2 = 1470
+
+Calculate the linear regression equation describing the relationship between Effort Index and
+performance (%) in Chemistry. Also, interpret the meaning of the slope.
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+
+
+                                                     6
+4.2 Linear Correlation (r) and Coefficient of Determination (R2)
+    • The most common measure of correlation is the Pearson product-moment correlation coefficient.
+
+Three Aspects of a Relationship between Variables (Correlation and Regression)
+• Direction:
+   o Positive correlation: if r has + sign, then the slope must have + sign
+   o Negative correlation: if r has ─ sign, then the slope must have ─ sign
+• Form:
+   o May be a straight line relationship (linear) or curved (Here we only deal with linear)
+• Strength: The magnitude of r indicates the strength of the linear relationship between the two
+   variables.
+   o r close to -1 or 1 indicates a strong linear relationship and the regression equation is very useful
+       for making predictions
+   o r close to 0 indicates no relationship or a weak linear relation and the regression equation is
+       either useless or not very useful for making predictions
+
+Sketch 6 scatterplots showing different types of linear correlation
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+Warnings on the Use of the Linear Correlation Coefficient (and linear regression analysis)
+   • The linear correlation coefficient should only be used when a scatterplot indicates that the data
+      points are scattered roughly about a straight line
+
+Outliers, Leverage and Influential Points
+   Outlier
+        • Any data point that does not follow the general pattern of the rest of the data or that stands
+            away from other data points
+        • May be either due to having a large residual (on the y-scale) or having high leverage (being
+            far away from other points on the x-scale)
+   Leverage
+        • Data points whose x-values are far from the mean of x have leverage
+        • Data points having leverage can have a great affect on the linear regression line
+        • They can completely change the slope and y-intercept
+   Influential Points
+        • A data point which, if omitted, results in a very different regression model
+
+    Serious outliers and influential observations
+           o They can make a weak correlation appear to be a strong correlation
+           o They can change the slope considerably
+           o They can even make a positive correlation to be calculate as a negative correlation
+
+
+
+                                                    7
+>>>>>>>>>>
+Graphs
+
+
+
+
+>>>>>>>>>>
+Correlation versus Prediction/Response
+• Correlation between variables does not necessarily mean that one variable affects or can be used to
+   predict the other variable
+
+Calculation of the Correlation Coefficient
+
+   The Linear Correlation Coefficient, r
+
+   For a set of n data points,
+
+                               covariance of x and y
+           r=
+                (standard deviation of x )  (standard deviation of y )
+
+
+           Where: Covariance of x and y = sxy =
+                                                           ( x − x )( y − y )
+                                                                i           i
+
+                                                                  (n − 1)
+                                                  ( xi − x )( yi − y )
+                            sxy                         (n − 1)
+           Thus,     r=              =
+                          sx  s y
+                                              ( xi − x )2   ( y − y )2
+                                                                     i
+
+                                                n −1                n −1
+                Where s x and s y are the sample standard deviations of the x-values and y-values,
+                respectively.
+
+
+           Also,    r=
+                            S xy
+                                         =
+                                                    ( xi − x )( yi − y )
+                           S xx S yy            ( x − x )2   ( y − y )2 
+                                                    i              i      
+
+
+                           SS REGR
+           Also,    r=
+                           SSTOTAL (then add correct sign, + or –)
+
+
+                    Always: – 1 ≤ r ≤ 1
+   r has no units because they cancel out during calculations
+
+
+                                                            8
+Coefficient of Determination (R2) and Adjusted R2
+   • Adjusted R2 takes into account (adjusts for) samples size, though it makes little difference in SLR
+               Coefficient of determination (R2) = [correlation coefficient]2
+
+                        R2 = the fraction or percentage of variation in the observed values of the response
+                              variable that is accounted for by the regression analysis
+
+                                                   Explained variability
+                                          R2 = r 2 =
+                                                       Total variability
+                                               SS             SS         SS    − SSError
+                                          R 2 = REGR = 1 − Error = TOTAL
+                                               SSTOTAL       SSTOTAL        SSTOTAL
+
+               Adjusted Coefficient of Determination
+                                               MSE
+                                    2
+                                   Radj = 1−
+                                               MST
+                                        Always: 0 ≤ R2 ≤ 1
+                                         OR: 0% ≤ R2 ≤ 100%
+               This implies that 1 – R2 of the variation in the observed values of the response variable are
+               accounted for by other factors, not the explanatory variable used in the regression analysis
+
+               •    If r2 is close to 0, this suggests that the regression equation is not very useful for accounting for
+                    the response variable or for making predictions
+               •    If r2 is close to 1, this suggests that the regression equation is very useful for accounting for the
+                    response variable or for making predictions
+
+Relationship Between the Correlation Coefficient and the Coefficient of Determination
+   • Both are measures for indicating the strength of a linear relationship or the usefulness of the
+       regression equation for making predictions.
+   • If you have already calculated the coefficient of determination and we know the direction of the
+       relationship (positive or negative), we can calculate the correlation coefficient as:
+                             r = R2             [And then add the appropriate sign, + or -]
+
+
+Example: Correlation between Chemistry and Biology marks
+Note: Since this is correlation, either variable could be considered as x or y
+
+        150
+ Biology (%)
+
+
+
+
+        100
+
+               50
+
+                0
+                    0         20          40           60        80         100
+                                          Chemistry (%)
+                        Correlation between Chemistry and Biology
+                                          marks
+This above graph shows that the relationship is appropriate for analysis with linear correlation because:
+(1) linear relationship (2) no significant outliers
+
+
+                                                                      9
+Table showing calculation of the deviations in x and y and the product of the deviations
+
+                    Chem                      Biol         Deviations             Deviations        Product of deviations in x and y
+                    (%) x                    (%) y        in x ( xi − x )        in y ( yi − y )            ( xi − x )( yi − y )
+  Halima                90                    90                20                     13               20 x 13 = 260
+  John                  45                    56               -25                    -21                          525
+  Jing                  84                    96                14                     19                          266
+  Jasmin                66                    65                -4                    -12                           48
+  Vanessa               78                    81                 8                      4                           32
+  Harry                 57                    74               -13                     -3                           39
+
+  Totals             420                       462               0                      0
+                                                                                                   S xy =  ( xi − x )( yi − y ) = 1,170
+  Mean               70                        77
+  SD              17.14643                  15.09967
+
+          Squared deviations in x                           Squared deviations in y
+                        2                                                 2
+                   ( xi − x )                                        ( yi − y )
+                        400                                               169
+                        625                                               441
+                        196                                               361
+                        16                                                144
+                        64                                                  16
+                        169                                                 9
+       S xx =  ( xi − x )2 = 1,470                       S yy =  ( yi − y )2 = 1,150
+
+Covariance of x and y is:
+
+          sxy =
+                   ( x − x )( y − y ) = 1,170 = 234
+                          i             i
+
+                              (n − 1)              6 −1
+Correlation coefficient (r) is:
+                  sxy                 234
+          r=              =                       = 0.9038
+               sx  s y        17.14643 15.09967
+
+Correlation coefficient can also be calculated as:
+
+
+          r=
+                   S xy
+                                =
+                                             ( xi − x )( yi − y )      =
+                                                                               1,170
+                                                                                          = 0.900
+                  S xx S yy              ( x − x )2   ( y − y )2    (1, 470)(1,150)
+                                             i              i      
+
+
+Does the strong positive correlation indicate that the performance of the students in Chemistry
+explains their performance in Biology?
+
+
+
+
+                                                                     10
+4.3 Assumptions for Regression Inferences and Analysis of Residuals
+
+   Assumptions (Conditions) for Regression Inferences
+
+       1. Population regression line (linearity): The relationship between the two variables
+          must be approximately linear. In other words, there are constants β0 and β1 such that,
+          for each value x of the predictor variable, the conditional mean of the response
+          variable is β0 + β1x.
+
+       2. Equal standard deviations (homoscedasticity): The standard deviations of y-
+          values must be approximately the same for all values of x
+
+       3. Normal populations: For each value of x, the corresponding y-values must be
+          normally distributed)
+
+       4. No Serious Outliers: Significant outliers can drastically change the regression model
+          (just as for correlation)
+
+       5.    Independent observations: The observations of the response variable are
+            independent of one another. This implies that the observations of the predictor
+            variable do not need to be independent.
+
+   Note: All assumptions (except independence) can be checked by examining a scatterplot
+   and/or residual plot. The assumption for normality is best checked with a NPP.
+
+Illustrations for the first 2 assumptions of regression inferences each with xy scatterplot and a
+residual plot, for data that fit each assumption and data that do not (for normality, just use xy
+scatterplots)
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>
+
+
+                                                    11
+4.4 Testing the Significance of the Model using the Regression ANOVA Test
+    • Regression ANOVA tests the overall significance of the regression model
+    • In SLR, regression ANOVA can also be used to test for the significance of the slope, since there
+        is only one slope
+   Mean Squares and F-Statistic in Simple Linear Regression ANOVA
+
+   Regression mean square (MSRegr) = regression sum of squares divided by regression df
+                           MS REGR = SS REGR /1
+   Error mean square (MSERROR) = error sum of squares divided by error df
+                        MS ERROR = SS Error / (n − 2)
+                          SSREGR /1          MSREGR
+   F-Statistic (F)   F=                  =                     Where n = number of x,y observations
+                        SSError / (n − 2) MS ERROR
+
+   ANOVA Test for Significance of the Model and the Slope of a Population Regression line
+
+   Purpose: To determine whether there is a relationship between two quantitative variables OR to
+   decide whether the slope of the line is significantly different from zero.
+   Assumptions: see textbox on assumptions above
+
+   Step 1: Select appropriate test by checking purpose and assumptions
+
+   Step 2: H0: β1 = 0 (There is no relationship between the two variables)
+           Ha: β1 ≠ 0 (There is a relationship between the two variables)
+
+   Step 3: Calculate the three sums of squares (see page 3) and construct an ANOVA table
+   ANOVA Table for Simple Linear Regression
+    Source of      SS          df      MS = SS/df                       F-statistic
+    variation
+    Regression      SS  REGR
+                               2-1     MS       = SS
+                                               REGR     /1
+                                                        REGR             F = MS     / MS
+                                                                                     REGR      ERROR
+    Error            SS Error   n–2      ˆ = MSERROR = SSError / (n − 2)
+                                           2
+
+    Total            SSTOTAL    n-1
+
+                   SSREGR /1        MSREGR
+            F=                    =
+                 SSError / (n − 2) MS ERROR
+   Step 4: Decide to reject or not reject Ho
+           df = (numerator degrees of freedom, denominator degrees of freedom)
+           df = (1, n − 2)                   (Where n = no. of xy observations)
+           If P-value ≤ α, reject H0 (otherwise, do not reject H0)
+   Step 5: Conclusion in terms of the research problem
+           Note:
+              1. MSERROR = ˆ 2 = (standard error of the model)2 = variance of the model
+              2. t 2 = F
+              3. The P-value will be the same for both the F-test and the t-test (two-tailed)
+
+Note: In general, the regression df is the number of parameters being estimated minus 1. Since here we
+are estimating two parameters, the y-intercept and slope ( 0 and 1 ), the regression df = 2 – 1 = 1
+
+
+
+                                                      12
+Computer Output for the Example on Effort Index and Chemistry Performance
+
+  SUMMARY OUTPUT
+           Regression Statistics
+  Multiple R                    0.951477
+  R Square                      0.905308
+  Adjusted R Square             0.881636
+  Standard Error                5.899081
+  Observations                            6
+
+  ANOVA table for Simple Linear Regression
+                    df            SS       MS                    F          Significance F
+  Regression             1    1330.8034 1330.8034              38.2424       0.003474604
+  Residual               4    139.19663 34.799157
+  Total                  5          1470
+
+                                  Standard
+                 Coefficients       Error          t Stat        P-value       Lower 95%       Upper 95%
+  Intercept        5.275281       10.739903       0.4911851      0.649026        -24.54347       35.09403
+  Effort index      9.47191       1.5316692       6.1840442      0.003475          5.21931       13.72451
+
+Example: At the 5% significance level, test for a relationship between Effort Index and performance in
+Chemistry. [In other words, test whether the slope of the regression line is significant.] The regression line
+has been shown to be linear. Assume that all other assumptions are met.
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+Comparison between Regression t-test and ANOVA F-test (Applies ONLY to SLR)
+      F-statistic = (t-statistic)2 = (6.1840442)2 = 38.24
+      Two-tailed P-values are always equal for the F-test and t-test
+               For both the t-test and the F-test, the exact P-value = 0.003475
+
+
+                                                     13
+4.5 Inferences for the Slope of the Population Regression Line
+
+   •    In SLR, either a Regression t-test OR Regression ANOVA can be used to test the slope
+   •    However, the Regression t-test is more flexible because it is suitable for doing two-tailed tests or
+        one-tailed tests
+
+   Regression t-Test for Significance of the Slope of a Population Regression line
+
+   Purpose: To determine whether there is a relationship between two quantitative variables OR to
+   decide whether the slope of the line is significantly different from zero.
+
+   Assumptions: see textbox on assumptions above
+
+   Step 1: Select appropriate test by checking purpose and assumptions
+
+   Step 2:
+     Null hypothesis
+            H0: β1 = 0 (There is no relationship between the two variables)
+
+       Alternative hypotheses
+            Two-tailed test: Ha: β1 ≠ 0 (There is a relationship between the two variables)
+            Left-tailed test: Ha: β1 < 0 (There is a negative relationship between the two variables)
+            Right-tailed test: Ha: β1 > 0 (There is a positive relationship between the two variables)
+
+   Step 3: Compute the calculated value of the test statistic
+                     SSTOTAL = S yy =  ( yi − y )2
+                                                                                                    2
+                                                          ( S xy )2     ( xi − x )( yi − y ) 
+                     SS REGR =  ( yˆi − y ) =     2
+                                                                      =
+                                                            S xx            ( xi − x )2
+                     SS ERROR = SSTOTAL − SS REGR
+
+            Standard error of the model (residual standard deviation) (se):
+                             SS ERROR
+                    ˆ =              = MS ERROR
+                              n−2
+
+            Standard Error of the Estimate of the Slope:
+                                    ˆ
+                     SE ( ˆ1 ) =                      Where S xx = ( n − 1) s x
+                                                                                   2
+
+                                    S xx
+
+            The Regression t-statistic:
+                              ˆ1              ˆ1
+                     t=                  =
+                          ˆ / S xx          SE ( ˆ1 )
+
+   Step 4: Decide to reject or not reject Ho and state the strength of the evidence against Ho.
+           df = n − 2          (Where n = no. of xy observations)
+            If P-value ≤ α, reject H0; otherwise, do not reject H0
+
+   Step 5: Conclusion in terms of the research problem
+
+
+
+                                                                   14
+Testing the Significance of the Slope using the Regression t-test
+At the 5% significance level, test for a relationship between Effort Index and performance in Chemistry.
+[In other words, test whether the slope of the regression line is significant.] The regression line has been
+shown to be linear. Assume that all other assumptions are met.
+
+Step 1: Regression t-test is selected because the purpose is to test if the slope is significantly different
+from 0.
+
+Step 2: H0: β1 = 0 (There is no relationship between performance in Chemistry and Effort index.)
+        Ha: β1 ≠ 0 (There is a relationship between performance in Chemistry and Effort index.)
+
+Step 3: Compute the three sums of squares
+                 SSTOTAL = S yy =  ( yi − y )2 = 1, 470
+                             ( S xy ) 2
+                                    (140.5) 2
+                 SS REGR =                =   = 1330.8064
+                             S xx   14.8333
+                 SS ERROR = SSTOTAL − SS REGR = 1470 − 1330.8064 = 139.1936
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+
+
+
+                                                      15
+4.6 Confidence Interval for the Slope of the Population Regression Line
+    • The confidence interval for the slope follows the same general formula as for other t-procedures:
+
+               Confidence Interval: Estimate  Critical Value  SE(Estimate)
+
+    Confidence Interval for the Slope of the Population Regression Line
+    [Regression t-Interval Procedure]
+
+    Purpose: To find a confidence interval for the slope, β1, of the population regression line
+
+    Assumptions: The four assumptions for regression inferences
+
+    Step 1: For a given confidence level (1 – α), use the t-table to find tα/2 in the row for the
+            appropriate df, where df = n – 2.
+
+    Step 2: The endpoints of the confidence interval for β1 are:
+                                      ˆ
+                      ˆ1  t /2                  ˆ1  t /2  SE (ˆ1 )
+                                      S xx
+    Step 3: Interpret the confidence interval.
+
+Example of Finding a Confidence Interval For the Slope
+Calculate a 95% confidence interval for the slope of the regression line for the relationship between Effort
+Index and Chemistry Performance.
+[Previously calculated: Slope( ˆ1 ) = 9.4719, S xx = 14.8333, ˆ = 5.8990 (Standard error of the model)]
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+See Computer Output on page 13
+             SS ERROR     139.19663
+        ˆ =          =              = MS ERROR = 5.8991
+                n−2         6−2
+             ˆ1     9.47191
+        t=         =         = 6.184          Confidence interval ( 1 ) = (5.21931, 13.7245)
+                 ˆ
+           SE (  ) 1.53167
+                  1
+
+
+
+
+                                                      16
+Sketch the confidence interval for the slope:
+>>>>>>>>>>
+                  120
+                  100
+  Chemsitry (%)
+
+
+
+
+                  80
+                  60
+                  40
+                  20
+                   0
+                        0            2              4             6           8           10
+                                                     Effort Index
+                            Correlation btw Effort index and Chemistry marks,
+                                 based on a random sample of students
+
+
+>>>>>>>>>>
+
+
+4.7 Confidence Intervals for Estimation of Mean Response and Predicted Response
+
+Confidence Interval for Mean Response (or Conditional Mean)
+• Used to estimate the confidence interval for the mean response of the response variable for a given
+   value of the explanatory variable
+• The predicted value of the response variable (y) for a given value of the predictor variable (x) can be
+   determined by simply substituting that value of the given x into the regression equation.
+
+           Confidence Interval for the Mean response of y for a Given x
+           [Conditional Mean t-interval Procedure]
+
+           Purpose: To find a confidence interval for the mean response of the response variable for any
+           given value (x*) of the predictor or explanatory variable
+
+           Assumptions: The four assumptions for regression inferences.
+
+           Step 1: For a given confidence level (1 – α), use the t-table to find tα/2 at df = n – 2
+
+           Step 2: Compute the point estimate (the predicted value of response variable for a given value
+                 of the predictor variable) by using the linear regression equation:
+                                     ŷ = ˆ0 + ˆ1 x*
+                        Then, calculate the endpoints of the confidence interval by:
+                                                             1 ( x* − x ) 2
+                                     yˆ  tn−2, /2  ˆ      +                  Where S xx = ( n − 1) s x
+                                                                                                          2
+                                                             n     S xx
+
+           Step 3: Interpret the confidence interval.
+
+
+
+
+                                                                      17
+Prediction Interval
+   • A confidence interval for predicting all single observations of the response variable at a given
+        value of the explanatory or predictor variable
+
+   Prediction Interval (OR Confidence Interval for the prediction of all single observations of
+   the response of y for a Given x]
+
+   Purpose: To find a prediction interval for all single observation responses of the response variable
+   for any given value (x*) of the predictor or response variable
+
+   Assumptions: The four assumptions for regression inferences.
+
+   Step 1: For a given confidence level (1 – α), use the t-table to find tα/2 at df = n – 2.
+
+   Step 2: Compute the point estimate (the predicted value of response variable for a given value of
+         the predictor variable) by using the linear regression equation:
+                             ŷ = ˆ0 + ˆ1 x*
+          Then, calculate the endpoints of the confidence interval by:
+
+
+                                                         1 ( x* − x ) 2
+                             yˆ  tn−2, /2  ˆ  1 +     +
+                                                         n     S xx
+                                           S = ( n − 1) s 2
+                            Note also: xx                 x
+   Step 4: Interpret the confidence interval in terms of the research problem.
+
+
+
+
+Example of Finding the Mean Response and Predicted Response
+    Age (years)        Height (m)
+         x                 y        Given: yˆ = −0.08087 + 0.66809 x
+         1                0.9
+                                            S xx = 13.42857
+         2                1.0
+         3                1.4                ˆ = 0.39367
+         3                2.2                 x = 3.28571
+         4
+         5
+                          2.6
+                          3.0
+                                                 x = 23  
+         5                3.7                 sx = 1.496026
+
+Find a 95% confidence interval for the mean height of all 3-year-old trees.
+Also, find a 95% prediction interval for the height of a 3-year-old tree.
+>>>>>>>>>>
+
+
+
+
+                                                         18
+Comparison Of Confidence Intervals For the Mean Response and Predicted Response
+Graph
+
+
+
+
+>>>>>>>>>>
+Note: The prediction interval is always wider than the confidence interval because:
+           o The estimate of a mean is always close to the population mean, whereas variation in all
+               observed values is more disperse
+
+
+                                                 19
+4.8 Hypothesis Test for Linear Correlation
+    • A hypothesis test for the significance of the correlation between two quantitative variables
+    • This hypothesis test can be performed either:
+           o When one variable can be identified as the explanatory variable (and regression can also
+               be performed).
+           o Or, when neither variable can be considered as the explanatory variable (and regression
+               would not be performed)
+
+   Linear Correlation Hypothesis Test
+
+   Purpose: To perform a hypothesis test to decide whether two quantitative variables are
+   significantly correlated.
+
+   Step 1: Select the appropriate test by checking purpose and assumptions
+
+   Step 2: State the null and alternative hypotheses
+
+          H0:  = 0 (There is no correlation between the two variables.)
+      Just like regression, correlation can be a two-tailed, left-tailed or right-tailed test, so the
+      alternative hypothesis may be:
+          Two-tailed: Ha:   0 ; Left-tailed: Ha:   0 (negative); Right-tailed: Ha:   0 (positive)
+
+   Note: Rho (  ) is the Greek letter for population correlation coefficient
+
+   Step 3: Compute the correlation coefficient (r)
+
+
+           Using    r=
+                           sxy
+                                                Where sxy =
+                                                               ( x − x )( y − y )
+                                                                   i             i
+
+                         sx  s y                                      (n − 1)
+
+           OR       r=
+                            S xy
+                                       =
+                                                ( xi − x )( yi − y )
+                           S xx S yy        ( x − x )2   ( y − y )2 
+                                                i              i      
+                           SS REGR
+           OR       r=             (then add correct sign, + or −)
+                           SSTOTAL
+
+   Step 4: Decide to reject H0 or not reject H0 and state the strength of the evidence against H0
+           df = n – 2 (where n = no. of xy observations)
+
+           Utilize the Table for the correlation coefficient, r
+           If the P-value ≤ , we reject H0 (otherwise do not reject H0)
+
+   Step 5: Interpretation (conclusion) in words in terms of the research problem being investigated.
+
+
+
+
+                                                       20
+Example of Linear Correlation Hypothesis Test
+At the 5% significance level, test whether there was a correlation between performance in Chemistry and
+Effort index (based on a random sample of 6 students).
+
+Recall: We previously calculated the following (page 5)
+        Sum of Products of deviations of x and y: S xy =    ( xi − x )( yi − y ) = 140.5
+        Sum of Squares of deviations in x: S xx =    ( xi − x )2 = 14.8333
+        Sum of Squares of deviations in y: S yy =    ( yi − y )2 = 1470
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+Comparative Examples Correlation Coefficients
+
+1. An education researcher wanted to test (at α = 0.01) whether there is significant correlation between
+   the amount of time per week that high school students spend watching TV and their academic
+   performance. Upon analyzing data obtained from a random sample of 50 students, she found the
+   correlation coefficient r = – 0.374. What P-value and conclusion did she obtain?
+
+    (a) P < 0.001; significant correlation
+    (b) 0.005 < P < 0.01; no significant negative correlation
+    (c) P > 0.50; no significant correlation
+    (d) 0.005 < P < 0.01; significant negative correlation
+    (e) 0.02 < P > 0.01; significant correlation
+
+2. The correlation coefficient between two variables was r = 0.903, sample size = 6. State the P-value
+   and conclude whether the correlation is significant at the 1% significance level.
+
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+
+
+                                                      21
+Example on Biotechnology: Using the water fern Azolla to produce Hydrogen Fuel
+                                     [Example Combining All Concepts]
+Use information in the Excel output and Residual plot below to answer questions 8 – 12:
+Azolla is a water fern that fixes nitrogen and can be used as a biofertilizer on rice. However, experiments
+in biotechnology have shown that when Azolla is grown at reduced levels of atmospheric nitrogen, it
+produces hydrogen gas, a high energy, non-polluting fuel. Below is incomplete SPSS output showing
+regression analysis of data from an experiment in which Azolla was exposed to atmospheric N2 levels
+ranging from 80% to 0% and the production of H2 (in nmol H2 g-1 fresh weight hour-1) was measured.
+Consider also that n = 8, x = 36.25 and S XX = 4,987.5 .
+
+                Atmospheric nitrogen (N2)             Hydrogen Production (nmol H2 g-1 fresh weight hour-
+                                                                             1
+                                                                              )
+                           80.00                                                          2.00
+                           60.00                                                         66.00
+                           50.00                                                         240.00
+                           40.00                                                         420.00
+                           30.00                                                         430.00
+                           20.00                                                         580.00
+                           10.00                                                         600.00
+                           0.00                                                          780.00
+
+
+                         SPSS: xy graph                                       SPSS: Normal Probability Plot
+
+
+
+
+                          Excel: Line Plot                                           Excel: Residual Plot
+
+                       Atmospheric N2 Line Fit Plot                              Atmospheric N2 Residual Plot
+              1000
+                                                                               100
+               800                                    Hydrogen
+                                                                  Residuals
+   Hydrogen
+
+
+
+
+               600
+                                                      Predicted                  0
+               400
+                                                      Hydrogen                       0                 50          100
+               200
+                 0                                                            -100
+                                                                                                  Atmospheric N2
+              -200 0            50             100
+                           Atmospheric N2
+
+
+
+                                                           22
+                           Model Summaryb
+
+Model           R        R Square      Adjusted R              Std. Error of the
+                                         Square                   Estimate
+
+1                .981a        .962                  .956              56.86996
+
+a. Predictors: (Constant), Atmospheric_N2
+b. Dependent Variable: Hydrogren_Production
+
+
+                                               ANOVAa
+
+Model                     Sum of Squares            df           Mean Square         F          Sig.
+
+        Regression            493414.347                   1         493414.347     152.562       .000b
+
+1       Residual                 19405.153                 6             3234.192
+
+        Total                 512819.500                   7
+
+a. Dependent Variable: Hydrogren_Production
+b. Predictors: (Constant), Atmospheric_N2
+
+
+                                                         Coefficientsa
+
+Model                       Unstandardized          Standardized             t       Sig.       95.0% Confidence Interval
+                              Coefficients           Coefficients                                           for B
+
+                             B       Std. Error            Beta                                   Lower             Upper
+                                                                                                  Bound             Bound
+
+    (Constant)            750.306       35.446                             21.168    7.25E-07      663.574          837.038
+1
+    Atmospheric_N2          -9.946           .805                -.981    -12.352    1.72E-05          -11.917        -7.976
+
+a. Dependent Variable: Hydrogren_Production
+
+Suppose the numbers highlighted in yellow in the table above were not given
+>>>>>>>>>>
+(a) According to the regression model what would you predict to be the rate of the hydrogen production at
+    25% atmospheric nitrogen? Would this be a reliable estimate?
+
+
+
+
+(b) What was the residual (error) of this regression model at an atmospheric N2 level of 60%?
+
+
+
+
+                                                                23
+(c) Calculate the linear correlation coefficient for the relationship between atmospheric N2 and hydrogen
+    production. What is the exact P-value?
+
+
+
+
+(d) What is the standard error of the model?
+
+
+
+
+(e) What percentage of variability in hydrogen production is explained by the level of atmospheric N2?
+
+
+
+
+(f) At the 1% significance level, test the hypothesis that there is a negative relationship between atmospheric
+     N2 and hydrogen production. Carry out the most appropriate, showing all steps (give both the exact P-
+     value and the value from the table).
+
+
+
+
+                                                      24
+(g) What is the F-statistic and the P-value (both the exact value and the value from the table?
+
+
+
+
+(h) Find the margin of error for a 99% confidence interval for the expected value of hydrogen production at
+    20% atmospheric nitrogen.
+
+
+
+
+>>>>>>>>>>
+
+Example on Sea Level Rise in Seychelles (Combing all concepts in the section)
+A marine biologist used a tidal gauge to monitor mean annual sea level rise (in mm) in Seychelles for a
+period of 9 years from 2001 to 2009, using the year 2000 as baseline. The data fit the required assumptions.
+The table below shows incomplete SPSS output from regression analysis. Perform all calculations
+assuming that the numbers highlighted in yellow are not given.
+
+          Year            Sea level rise (mm)
+                         above 2000 baseline
+          2001                     2
+          2002                     5
+          2003                     5
+          2004                     9
+          2005                    14
+          2006                    16
+          2007                    16
+          2008                    18
+          2009                    22
+
+
+
+
+                                                    25
+                           Model Summaryb
+
+Model            R       R Square         Adjusted R              Std. Error of the
+                                           Square                    Estimate
+
+1                .982a          .964                   .958                  1.405
+
+a. Predictors: (Constant), Year
+b. Dependent Variable: Sea_level_rise
+
+
+                                                ANOVAa
+
+Model                     Sum of Squares               df           Mean Square                 F           Sig.
+
+         Regression                 365.067                   1            365.067          184.881           .000b
+
+1        Residual                      13.822                 7                 1.975
+
+         Total                      378.889                   8
+
+a. Dependent Variable: Sea_level_rise
+b. Predictors: (Constant), Year
+
+
+                                                              Coefficientsa
+
+Model                       Unstandardized                  Standardized                t           Sig.    95.0% Confidence Interval for B
+                                Coefficients                Coefficients
+
+                            B           Std. Error                Beta                                      Lower Bound       Upper Bound
+
+         (Constant)      -4933.778         363.730                                    -13.564        .000      -5793.862         -4073.693
+1
+         Year               2.467               .181                     .982         13.597         .000             2.038          2.896
+
+a. Dependent Variable: Sea_level_rise
+
+
+                                                                   26
+(a) At the 1% significance level, test whether there is a relationship between time (in years) and mean
+    annual sea level rise in Seychelles. In other words, test for the significance of the slope of the
+    regression line.
+
+H0: β1 = 0 (There is no relationship between time (in years) and mean annual sea level rise)
+Ha: β1 ≠ 0 (There is a relationship between time (in years) and mean annual sea level rise)
+                        ˆ1       2.467
+                 t=             =       = 13.630
+                      SE ( ˆ1 ) 0.181
+df = n – 2 = 9 – 2 = 7
+P-value = 2 X (P < 0.0005) ==> P < 0.001
+Since P ≤ α (0.01), we reject Ho with extremely strong evidence
+
+Interpretation: At the 1% significance level, the data provide sufficient evidence to conclude that the slope
+         of the population regression line is not 0 and therefore there is a relationship between time (in
+         years) and mean annual sea level rise.
+
+(b) Find a 95% confidence interval for the slope of the regression line that relates mean annual sea level
+    rise to time (in years). Use this confidence interval to determine whether the slope is significant.
+>>>>>>>>>>
+
+
+
+
+(c) Calculate a 95% confidence interval for the effect of an additional 5 years on the average sea level.
+
+
+
+
+>>>>>>>>>>
+
+
+                                                     27
+(d) What is the standard error of the model?
+
+        SS Error = SSTOTAL − SS REGR = 378.889 − 365.067 = 13.822
+                             SS Error   13.822
+        ˆ = MS ERROR =               =        = 1.9746 = 1.405
+                              n−2        9−2
+
+
+
+Rise in Global Mean Sea Level
+The change in global mean sea level per decade (10 years) from 1930 to 2010 (considering 1930 as
+baseline year 0, thus covering 8 decades), can be described by the following linear equation:
+yˆ = 20.07 + 18.35x . The correlation coefficient relating time and sea level is: r = 0.988703. [Years were
+coded as decades.]
+>>>>>>>>>>
+   (a) What percentage of variability in global mean sea level is explained by time?
+
+
+
+
+    (b) What is the value of the F-statistic for determining whether the relationship between time and sea
+        level is significant?
+
+
+
+
+    (c) What is the standard error of the slope of the regression line?
+
+
+
+
+>>>>>>>>>>
+
+
+                                                    28
+4.9 More on Assumptions and Transformations of Data
+
+Assumptions (Conditions) for Regression Inferences and Robustness
+
+1. Linearity: If the problem is only with linearity (not with equal standard deviations), try transforming x.
+   If both problems exist, transform y first.
+2. Equal standard deviations: If this is violated try transforming y.
+3. Normal populations: If this is violated try transforming y.
+4. No Serious Outliers: If there are serious outliers, try transforming y.
+5. Independent observations: If violated, transformations will not help.
+
+
+Checking Assumptions with Scatterplots, Residual Plots and Normal Probability Plots
+
+Which assumption or assumptions are violated in the data sets below?
+
+                                   Example 1                                  Example 2
+
+
+                              x Residual Plot                                                                      x Residual Plot
+                  5                                                                                     10
+                                                                                   Residuals
+      Residuals
+
+
+
+
+                  0                                                                                      0
+                          0                 5                  10                                              0         5         10    15   20
+                                                                                                        -10
+                  -5
+                                            x                                                                                      x
+
+                                   Example 3                                  Example 4
+
+
+                              x Residual Plot                                                             Normal Probability
+                  30                                                                                            Plot
+                  20                                                                                    200
+      Residuals
+
+
+
+
+                                                                                   Oxygen consumption
+
+
+
+
+                  10                                                                                    150
+                      0                                                                                 100
+                                                                                                         50
+                  -10 0            5            10        15        20
+                                                                                                          0
+                  -20                                                                                          0                   50         100
+                                                x
+                                                                                                                         Sample Percentile
+
+
+
+
+Data for Example 3 above:
+  x               3       5    6   8    8   10       11   13   13   15        16          16                  17    18   19   19
+  y               4       4    6   9   15       8    16   16   25   35        20          40                  50    40   50   70
+
+
+
+
+                                                                         29
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+
+Checking the Assumptions of Regression for the Data on Global Surface Temperature Against
+Time (1969 – 2011)
+[Examine the NOAA Graph: 1880 – 2011]
+
+                      Residual Plot: Global surface temperature against time
+               0.2
+
+
+               0.1
+   Residuals
+
+
+
+
+                 0
+                  1960         1970     1980        1990        2000    2010   2020
+               -0.1
+
+
+               -0.2
+                                                 Time (years)
+
+
+
+
+                               Normal Probability Plot
+               0.8
+
+               0.6
+
+               0.4
+   0.1089
+
+
+
+
+               0.2
+
+                 0
+                       0        20       40           60           80   100    120
+               -0.2
+                                               Sample Percentile
+
+
+Conclusion:
+   • The data points in the residual plot fall roughly in a horizontal band centered and symmetric about
+      the x-axis
+   • The normal probability plot is approximately linear
+   • Therefore, these data fit all the assumptions of regression analysis
+
+
+                                                                30
+Interpretation of Model Effects in SLR after Log Transformation
+
+SLR model of Blood Pressure on Age: The effect of age on mean blood pressure is measured as the
+change in the mean blood pressure associated with a 1-unit (one year) increase in age. This effect is
+measured as β1 in the model below.
+         μ(bp | age) = β0 + β1age
+This is known as an additive effect.
+
+IN GENERAL, for Y vs. X:
+
+Additive change of k units in X   →        Additive change of kβ1 in the mean of Y.
+(X + k)
+
+Suppose (in separate circumstances) that the following natural log transformations were required.
+Interpretation of the model effect on the original scale will follow.
+i)      a natural log transformation was used on the response variable only. (ln Y vs. X)
+ii)     a natural log transformation was used on the predictor variable only. (Y vs. ln X)
+iii)    a natural log transformation was used on both variables. (ln Y vs. ln X)
+
+
+Case i): (ln Y vs. X)
+
+IN GENERAL, for ln Y vs. X:
+
+                                                                       k
+Additive change of k units in X   →        Multiplicative change of e 1 in the
+                                                    median of Y. (Take antilog of the slope)
+                                                    (Where k = Final – Initial)
+Suppose we had this model:
+Model: μ(ln(bp) | age) = β0 + β1age          →               ˆ (ln(bp) | age) = 4.481 + 0.010age
+The additive effect of age on μln(bp) is β1.
+
+
+Back Transform and Interpret on the Original Scale
+
+Example 1: the additive effect of 1-year (k = 1) in age is associated with a multiplicative effect of
+ e1( 1 ) = e 1 on Median(bp). It is estimated that a 1-year increase in age is associated with a multiplicative
+change of e0.010 = 1.01 in Median(bp). In other words, the median bp at age + 1 is estimated to be 1.01
+times (1.01 – 1 = 0.01 ==> 1% higher than) the median bp at the given age.
+
+Example 2: It is estimated that a 5-year increase in age is associated with a multiplicative change of
+e5(0.010) = 1.051 in Median(bp). In other words, the median bp at age + 5 is estimated to be 1.051 times
+(1.051 – 1 = 0.051 ==> 5.1% higher than) the median bp at the given age.
+
+
+Example 3: The median blood pressure of 55-year-olds will be 1.22 times (1.22 – 1 = 0.22 ==> 22%
+higher than) the median blood pressure of 35-year-olds (e20(0.010) = 1.22).
+
+
+[Likewise for confidence intervals, take the antilog of the two endpoints.]
+
+
+
+
+                                                       31
+Case ii): (Y vs. ln X)
+
+IN GENERAL, for Y vs. ln X:
+
+Multiplicative change by a factor            →      Additive change of β1ln(k) in the
+of k in X (X × k)                            mean of Y.     (Where k = Final / Initial)
+
+Suppose we had this model:
+Model: μ(bp | ln(age)) = β0 + β1ln(age) → ˆ (bp | ln(age)) = -81.784 + 58.967ln(age)
+The additive effect of ln(age) on μbp is β1.
+
+Back Transform and Interpret on the Original Scale
+
+Example 1: A multiplicative change in age by a factor of k is associated with an additive change of
+(β1ln(k)) in μbp. It is estimated that a multiplicative change in age by a factor of k is associated with an
+additive change of 58.967ln(k) in μbp.
+
+Example 2: It is estimated that aging from 40 to 50 (k = 50/40 = 1.25) is associated with an additive
+increase in μbp of 58.967(ln(1.25)) = (58.967)(0.22314) = 13.16.
+
+Example 3: It is estimated that aging from 30 to 50 (k = 50/30 = 1.67) is associated with an additive
+increase in μbp of 58.967(ln(5/3)) = (58.967)(0.5108) = 30.12.
+
+
+
+Case iii): (ln Y vs. ln X)
+
+IN GENERAL, for ln Y vs. ln X:
+
+                                                                               
+Multiplicative change by a factor            →      Multiplicative change of k 1 in the
+of k in X (X × k)                            median of Y.    (Where k = Final / Initial)
+
+Suppose we had this model:
+Model: μ(ln(bp) | ln(age)) = β0 + β1ln(age)          → ˆ (ln(bp) | ln(age)) = 3.332 + 0.426ln(age)
+The additive effect of ln(age) on μln(bp) is β1.
+
+Back Transform and Interpret on the Original Scale
+
+Example 1: A multiplicative change in age by a factor of k is associated with a multiplicative change of
+k 1 in Median(bp). It is estimated that a multiplicative change in age by a factor of k is associated with a
+multiplicative change of k0.426 in Median(bp).
+
+Example 2: It is estimated that aging from 40 to 50 (k = 50/40 = 1.25) is associated with a multiplicative
+change of 1.250.426 = 1.0997 in Median(bp). That is, the Median blood pressure will be 1.0997 times
+(1.0997 – 1 = 0.0997 ==> 9.97% higher) what it was at the age of 40.
+
+Example 3: It is estimated that aging from 35 to 55 (k = 55/35 = 1.57) is associated with a multiplicative
+change of 1.570.426 = 1.212 in Median(bp), that is there is a 21.2% increase (1.212 – 1 = 0.212).
+
+
+
+
+                                                        32
+Example on Log Transformed Data [Like Case (i) described above]
+Suppose the relationship between the annual rate of hip fractures (per 100,000 people) and age follows
+the following model: ˆ (ln( fractures ) | age) = −2.09 + 0.0912 age . Suppose further that a 98%
+confidence interval for the slope based on the logged data is (0.0723, 0.1101)
+
+(a) For an increase in age from 40 to 50 years old, what would be your interpretation regarding the rate of
+    hip fractures on the original scale?
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+(b) Interpret the 98% confidence interval for the slope on the original scale. Also, based on this
+    confidence interval back transformed to the original scale, would you conclude that there is a
+    relationship between the annual rate of hip fractures and age? Explain your answer.
+
+Taking antilogs of the endpoints, we obtain a 98% confidence interval for the multiplicative effect:
+         (e0.0723 , e0.1101 )  (1.075,1.116)
+
+Thus, it is estimated with 98% confidence that the median rate of hip fractures (per 100,000 people) at a
+given age plus one year, will be between 1.075 and 1.116 times the median rate of hip fractures at the
+given age.
+OR
+It is estimated with 98% confidence that a one-year increase in age is associated with a multiplicative
+change of 1.075 to 1.116 in the median rate of hip fractures (per 100,000 people).
+
+Since the back transformed confidence interval for the slope does not contain 1, the slope is significant,
+indicating that there is a relationship between the annual rate of hip fractures and age. (Note: We did
+not look for 0 in the confidence interval after taking antilogs.)
+
+(c) What is the estimated rate of hip fractures on the original scale for people that are 80 years old?
+
+         ˆ (ln( fractures ) | age) = −2.09 + 0.0912(80) = 5.206
+                  e5.206 = 182.363
+
+Interpretation: It is estimated that the rate of hip fractures for people that are 80 years old is on average
+182.4 fractures per 100,000 people.
+
+(d) A 95% prediction interval for the natural log of the rate of hip fractures for a person that is 80 years old
+    is (5.029, 5.384). Interpret this prediction interval on the original scale.
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+
+
+
+                                                      33
+4.10 Application of Indictor Variables in Simple Linear Regression
+
+Indictor Variables (=Dummy Variables)
+• These are categorical variables that are coded in order to obtain quantitative predictor variables that
+    can be analyzed in regression analysis.
+• Two categories are coded as 0 and 1.
+• Three categories are coded as combinations of 0 and 1.
+
+Refer to data analyzed in Section 2: The heights of randomly selected Acropora formosa colonies along
+the reef crests of Mbudya Island and Bongoyo (Dar es Salaam) are shown below, along with summary
+statistics.
+
+  Heights (in cm) of random samples colonies of A. formosa at Mbudya and Bongoyo
+  Mbudya          81 48 74 69 79 56 59 64 51 61 72 74 84 81                                                              67   57     69    68
+  Bongoyo         86 87 70 62 73 71 85 57 82 74 81 60 63 59                                                              63   78
+
+                                                Descriptive Statistics
+
+                            N            Minimum           Maximum                  Mean                  Std. Deviation
+
+                         Statistic        Statistic         Statistic       Statistic       Std. Error       Statistic
+
+Mbudya                              18          48.00           84.00        67.4444            2.49211        10.57312
+Bongoyo                             16          57.00           87.00        71.9375            2.59562        10.38248
+Valid N (listwise)                  16
+
+
+
+SPSS Output: Hypothesis test and Confidence Interval
+                                                          Independent Samples Test
+                           Levene's Test
+                           for Equality of
+                             Variances                                                  t-test for Equality of Means
+                                                                                                                               95% Confidence
+                                                                                                                                   Interval of the
+                                                                            Significance                                            Difference
+                                                                           One-          Two-        Mean      Std. Error
+                                F        Sig.         t        df         Sided p   Sided p        Difference Difference       Lower         Upper
+A.formosa Equal                 .026     .873    -1.247             32       .111          .221     -4.49306      3.60228 -11.83067          2.84456
+             variances
+             assumed
+             Equal                               -1.249 31.662               .110          .221     -4.49306      3.59831 -11.82565          2.83954
+             variances
+             not
+             assumed
+
+
+
+
+                                                                     34
+Now, define the indicator variable Z, where Z = 0 for Mbudya and Z = 1 for Bongoyo. The SPSS output
+below is based on the SLR model  ( Height | Z ) =  0 + 1Z
+
+ Coded Data                                                       Analysis
+  Reef cm                                                         ANOVAa
+      0  81         Model              Sum of Squares             df           Mean Square        F       Sig.
+      0  48
+                         Regression              171.000                 1            171.000     1.556     .221b
+      0  74
+                    1 Residual                  3517.382                32            109.918
+      0  69
+                         Total                  3688.382                33
+      0  79
+      0  56         a. Dependent Variable: Height
+
+      0  59         b. Predictors: (Constant), Reef
+
+      0  64                                                     Coefficientsa
+
+      0  51         Model                 Unstandardized Coefficients           Standardized      t       Sig.
+      0  61                                                                     Coefficients
+      0  72                                      B             Std. Error          Beta
+      0  74              (Constant)                  67.444            2.471                     27.293     .000
+      0  84         1
+                         Reef                         4.493            3.602              .215    1.247     .221
+      0  81
+                    a. Dependent Variable: Height
+      0  67
+      0  57        In terms of the regression coefficients, define the mean heights of Acropora formosa
+         69        at Mbudya and Bongoyo. Estimate these means based on the regression model
+      0
+                   and compare these estimates with the estimated sample means in the table of
+      0  68        descriptive statistics above.
+      1  86
+      1  87         ( Height | Z ) =  0 + 1Z
+      1  70        Mbudya:  ( Height | Z = 0) =  0 + 1 (0)
+      1  62                   ( Height | Z = 0) = 0 = 67.444
+      1  73                Note: 0 = yMbudya = 67.444
+      1  71        Bongoyo:  ( Height | Z = 1) =  0 + 1 (1)
+      1  85
+                               ( Height | Z = 1) = 0 + 1 = 67.444 + 4.493 = 71.937
+      1  57
+                           Note: 0 + 1 = yBongoyo = 71.937
+      1  82
+         74         Note:  ( Height | Z = 1) −  ( Height | Z = 0) = Bongoyo − Mbudya = 1
+      1
+      1  81
+                   Summary of the two tests:
+      1  60        Pooled t-test:
+      1  63                  y1 − y2          −4.4931
+                    t=                    =           = −1.247 , df = 32, P = 0.221
+      1  59              SE ( y1 − y2 )       3.60228
+      1  63        Regression t-test:
+      1  78               1 − 0 4.493
+                    t=            =      = 1.247 , df = 32, P = 0.221
+                         SE ( 1 ) 3.602
+
+
+                                                          35
+Practice Question on Inferences for Regression: Changes in Human Ventilation Rate over Time
+A group of medical researchers suspected that various growing health issues such as lack of fitness,
+obesity and increasing prevalence of diseases such as cancer, diabetes and heart disease may have
+caused ventilation rates in humans to change over the past few decades. Examination of past records
+provided data as shown below, using 1940 as a baseline. At the 5% significance level, test whether the
+data provide sufficient evidence to conclude that there has been significant change in human ventilation
+rates over time.
+
+(a) Check whether the data fit the assumptions of regression analysis.
+
+                                    Year             Average human
+                                                     ventilation rate
+                                                         (L/min)
+                                    1940                   4.6
+                                    1950                   6.9
+                                    1983                   7.8
+                                    1997                    11
+                                    2005                    12
+                               x = 1975
+              sx = 28.714108
+
+
+
+                              14
+                                                                Year Line Fit Plot
+   Ventilation rate (L/min)
+
+
+
+
+                              12
+                              10
+                               8
+                               6                                                                                  Ventilation rate
+                               4                                                                                  Predicted Ventilation rate
+                               2
+                               0
+                                1920              1940          1960          1980                        2000             2020
+                                                                       Year
+
+
+
+                                    Year Residual Plot                                                   Normal Probability Plot
+                               2                                                                         15
+                                                                                      Ventilation rate
+
+
+
+
+                               1                                                                         10
+                  Residuals
+
+
+
+
+                                0                                                                         5
+                               -11920      1940    1960     1980   2000   2020
+                                                                                                          0
+                               -2                                                                             0       20       40      60      80   100
+                                                         Year
+                                                                                                                           Sample Percentile
+
+
+Conclusion regarding the assumptions: These graphs show that the data approximately fit the linear
+regression model. Though there are few data points, the residual plot (right) shows no noticeable violation
+of equal standard deviations and linearity, while the normal probability plot shows that the data are
+approximately normally distributed.
+
+
+                                                                                 36
+          Regression Statistics
+  Multiple R                     0.950454
+  R Square                       0.903362
+  Adjusted R Square               0.87115
+  Standard Error                 1.088061
+  Observations                           5
+
+  ANOVA table for Regression analysis
+                            df               SS          MS            F          Significance F
+  Regression                1           33.20037      33.20037      28.04375             0.01314
+  Residual                  3             3.55163     1.183878
+  Total                     4                36.752
+
+  t-test for the Significance of the Slope
+                                      Standard
+                       Coefficients     Error           t Stat      P-value      Lower 95%         Upper 95%
+  Intercept                -189.699     37.42242       -5.06912     0.014823         -308.794         -70.6039
+  Year                     0.100334     0.018946      5.295635       0.01314         0.040037          0.16063
+
+Note: Suppose the numbers highlighted in yellow are missing values in the table.
+
+Linear Correlation Coefficient (r) = 0.950
+
+(a) Give the regression equation and interpret the meaning of the slope and the y-intercept in terms of the
+    research problem.
+
+                            ˆ = −189.699 + 0.1003x
+The regression equation is: y
+The meaning of the slope is that ventilation rates in humans have increased, on average, by 0.1003 L/min
+per year from 1940 to 2005 (or 1.003 liters per decade).
+The meaning of the y-intercept is WOW!!!!
+
+
+(b) At the 5% significance level, test for the significance of the slope. In other words, determine if there
+    has been a significant change in human ventilation rates over time.
+
+Step 1: Regression t-test is selected because the purpose is to test of the slope is significantly different
+from 0.
+
+Step 2:
+H0: β1 = 0 (There has been no significant change in human ventilation rates over time or there is no
+relationship between time and human ventilation rates.)
+Ha: β1 ≠ 0 (There has been significant change in human ventilation rates over time or there is a
+relationship between time and human ventilation rates.)
+
+
+
+
+                                                      37
+Step 3:
+
+          Standard Error of the Slope:
+                  Given in the computer output as: SE ( ˆ1 ) = 0.018946
+
+          The Regression t-statistic:
+                         ˆ1       0.100334
+                  t=             =          = 5.296
+                       SE ( ˆ1 ) 0.018946
+
+Step 4: Decide to reject or not reject Ho
+          df = n − 2 = 5 − 2 = 3
+          So, P-value is between (0.005 and 0.01) x 2: 0.01 < P < 0.02
+          Since P-value ≤ α, reject H0 with strong evidence.
+
+Step 5: At the 5% significance level, the data provide sufficient evidence to conclude that there has been
+significant change in human ventilation rates over time.
+
+
+
+Alternate Method
+The significance of the slope could likewise be tested with ANOVA as follows:
+                  SS REGR /1       33.20037 /1 33.20037
+          F=                     =            =         = 28.04
+               SS Error / (n − 2) 3.55163 / 3 1.183878
+
+          At df = (1, n − 2) = (1,3) , P-value: 0.01 < P < 0.025
+
+[Note: Exact P-value = 0.01314 for both tests]
+
+
+(c) Calculate a 95% confidence interval for the slope of the regression line.
+At the 95% confidence level and df = 5 – 2 = 3, t /2 = 3.182
+                    ˆ1  t /2  SE ( ˆ1 )
+                    0.100334  3.182  0.018946
+                   0.100334 ± 0.060286
+                   Or 0.040 to 0.161 L/min per year
+
+Interpretation: We can be 95% confident that the increase in human ventilation rates over time is
+somewhere between 0.040 and 0.161 L/min per year.
+
+
+
+
+                                                      38
+(d) Calculate a 95% confidence interval for the mean response of variable y (human ventilation rate) in
+    1990.
+
+At the 95% confidence level and df = 5 – 2 = 3, tCrit = 3.182
+The point estimate of variable y in 1990 was:
+        yˆ p = ˆ0 + ˆ1 x p
+         yˆ = −189.699 + 0.1003(1990) = 9.966 L/min
+The endpoints are given by:
+
+                              1 (xp − x )
+                                          2
+        yˆ p  t /2,n−2  ˆ   +
+                              n    S xx
+
+
+Three Methods of Finding S xx
+
+Method 1:
+                                ˆ                  ˆ
+                 SE ( ˆ1 ) =           S xx =
+                                S xx              SE (ˆ1 )
+                                         2
+                            ˆ   1.08806 2
+                  S xx =             =               = 3298.15 = 3298
+                                  ˆ )   0.018946 
+                                  
+                            SE (  1 
+
+
+Method 2:
+                 S xx = (n − 1)sx2
+                       = (5 − 1)(28.714108) 2 = 3298.0000
+
+Method 3:
+                 S xx =  ( xi − x )2
+                 [Calculate from raw data]
+
+
+                                1 (1990 − 1975) 2
+        9.966  3.182  1.08806   +
+                                5     3298
+        9.966 ± 1.793
+        Or 8.173 to 11.759 L/min
+
+Interpretation: We can be 95% confident that the mean ventilation rate of humans at 30 years after
+baseline was somewhere between 8.173 and 11.759 L/min.
+
+
+
+
+                                                        39
+
