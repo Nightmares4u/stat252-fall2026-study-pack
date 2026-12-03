@@ -1,0 +1,59 @@
+Practice Problem Topic 1: Research Design
+
+In Orangetown in 2014, middle-aged people between the ages of 40-50 years old joined two different
+groups, an exercise group and a group that watched movies together. The participants had made their
+own decision about which group to join. In 2019, researchers selected random samples from each of
+these two groups to investigate any possible effects of activity group (exercise group versus movie group)
+on their mental and physical health. They took records of their systolic blood pressure (SBP) readings (in
+mm Hg), their Body Mass Index (BMI), that is body weight/(height) 2 (in kg/cm2), and their feelings of
+wellbeing (on a scale of 1-5).
+>>>>>>>>>>
+
+(a) Identify the study units.
+
+The study units are the randomly selected middle-aged people (40-50 years old) in the exercise and the
+movie groups in Orangetown (though sometimes they can be considered as the entire populations of
+interest).
+
+(b) What is/are the explanatory variable(s) or factor(s)? State the type of data scale used (e.g.,
+    categorical, ordinal, etc.) for recording each explanatory variable.
+
+There is one explanatory variable, that is, the activity group that the participants were in (exercise group
+versus movie group), which is a categorical variable with two categories.
+
+(c) What is/are the response variable(s)? State the type of data scale used (e.g., categorical, ordinal, etc.)
+    for recording each response variable.
+
+There are three response variables:
+   1. SBP, a continuous quantitative variable;
+   2. Body Mass Index (BMI), a continuous quantitative variable; and
+   3. feelings of wellbeing, an ordinal variable.
+
+(d) Give details of where the study was conducted.
+
+It was conducted in Orangetown.
+
+(e) Give details of regarding temporal aspects of the study.
+
+The activity groups began in 2014 and data were recorded 5 years later in 2019.
+
+(f) Is this an observational or experimental study? Very briefly explain your answer.
+
+This is an observational study since the researchers did not manipulate the explanatory variable, since
+there was no attempt to control extraneous variables, and since there was no random assignment of the
+study units to the groups. The participants had decided themselves to join these groups 5 years before
+the researchers started recording data.
+
+(g) Based on this study, will it be possible to make population inferences? Briefly explain your answer.
+
+It is possible to make population inferences regarding the people in these two groups since the
+researchers took random samples of people from these groups.
+
+(h) Based on this study, will it be possible to make causal inferences? Briefly explain your answer.
+
+Causal inferences can not be made since there was no random assignment of people to these groups;
+the individuals themselves had decided which group to join.
+>>>>>>>>>>
+
+                                                      1
+
