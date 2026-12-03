@@ -1,0 +1,4864 @@
+Simple and Multiple
+    Regression
+
+
+
+                      1 / 211
+Learning Objectives
+By the end of these notes, students should be able to:
+
+    distinguish a response variable from explanatory variables;
+    write and interpret simple and multiple linear regression models;
+    distinguish population regression parameters from estimated regression
+    coefficients;
+    interpret intercepts and slopes correctly and in context;
+    interpret a regression coefficient using the phrase after accounting for
+    the other variables in a multiple regression model;
+    work with quantitative and categorical explanatory variables;
+    create and interpret indicator variables and identify the reference
+    category;
+    derive group-specific regression equations from indicator-variable
+    models;
+    interpret two-way and three-way interaction terms;
+    recognize when a main-effect coefficient cannot be interpreted as a
+    constant effect because interactions are present;
+    calculate effects and comparisons from models containing interactions;
+    test a single regression coefficient using a t-test;
+    construct confidence intervals for individual regression coefficients;
+    construct confidence intervals for linear combinations of regression
+    coefficients;                                                            2 / 211
+distinguish a confidence interval for a mean response from a prediction
+interval for an individual future response;
+calculate fitted values and prediction intervals;
+construct and interpret the regression ANOVA table;
+perform the overall regression F -test;
+compare nested regression models using an Extra-Sum-of-Squares F -test;
+test a subset of regression coefficients simultaneously;
+formulate reduced and full regression models from verbal research
+questions;
+interpret transformed regression models, including log-log regression;
+check the major assumptions of linear regression;
+read regression output and connect software output to hypotheses, test
+statistics, degrees of freedom, P -values, and conclusions;
+solve integrated exam-style regression problems.
+
+
+
+
+                                                                          3 / 211
+Regression: The Main Idea
+Regression studies how a quantitative response variable changes with one or
+more explanatory variables.
+
+Examples include studying how:
+
+    box-office gross is associated with year, movie rating, and actor;
+    blood pressure is associated with age and weight;
+    house price is associated with size, location, and age of the house;
+    crop yield is associated with rainfall and fertilizer amount;
+    power cost is associated with oil consumption.
+
+Regression is fundamentally about the conditional mean of a response.
+
+If Y is the response and X is an explanatory variable, then
+
+                              μY ∣X = E(Y ∣ X)
+
+
+
+denotes the population mean of Y among units having a specified value of X.
+
+
+
+
+                                                                              4 / 211
+Response and Explanatory Variables
+The response variable is the outcome being modeled or explained.
+
+The explanatory variables, also called predictors or covariates, are variables
+used to explain variation in the response.
+
+For example, suppose:
+
+    Y = box-office gross;
+    X1 = year;
+    X2 = movie rating.
+
+
+Then box-office gross is the response and Year and Rating are explanatory
+variables.
+
+Regression can describe association, but association by itself does not
+establish causation.
+
+
+
+
+                                                                                 5 / 211
+Simple Linear Regression
+Simple linear regression uses one quantitative explanatory variable. The
+population conditional-mean model is
+
+                                 μY ∣X = β0 + β1 X.
+
+
+
+An equivalent random-error representation is
+
+                                Yi = β 0 + β 1 X i + ε i .
+
+
+The parameters are:
+
+                          β0 = population intercept,
+
+
+and
+
+                            β1 = population slope.
+
+
+The fitted regression line is
+
+                                   ^
+                                   Y = b0 + b1 X,
+
+
+
+where b0 and b1 estimate β0 and β1 .                                       6 / 211
+Interpretation of the Intercept
+The intercept β0 is the population mean response when
+
+                                   X = 0.
+
+
+Thus,
+
+                                μY ∣X=0 = β0 .
+
+
+
+The intercept should be interpreted only when X = 0 is scientifically
+meaningful and within a reasonable range of the data.
+
+For example, if X is calendar year, an intercept corresponding to Year = 0
+may have no useful practical interpretation.
+
+
+
+
+                                                                             7 / 211
+Interpretation of the Slope
+The slope β1 represents the expected change in the population mean response
+associated with a one-unit increase in X.
+
+If
+
+                                   β1 = 3.2,
+
+
+then a one-unit increase in X is associated with an increase of 3.2 units in the
+mean response.
+
+If
+
+                                  β1 = −3.2,
+
+
+then a one-unit increase in X is associated with a decrease of 3.2 units in the
+mean response.
+
+A careful interpretation uses language such as:
+
+       For each one-unit increase in X, the population mean of Y is
+       expected to change by β1 units.
+
+                                                                                   8 / 211
+Least Squares Estimation
+The observed residual for observation i is
+
+                                e i = yi − y
+                                           ^ .
+                                                  i
+
+
+
+Least squares chooses the fitted line or regression surface to minimize
+                                 n           n
+
+                                      2               2
+                       SSE = ∑ e                   ^ ) .
+                                          = ∑(yi − y
+                                      i              i
+
+                                i=1         i=1
+
+
+
+
+The fitted values are the model's predicted mean responses at the observed
+predictor values.
+
+
+
+
+                                                                             9 / 211
+Multiple Linear Regression
+Multiple linear regression uses two or more explanatory variables.
+
+A model with p predictors is
+
+                      μY ∣X ,…,X       = β0 + β1 X 1 + ⋯ + βp X p .
+                          1        p
+
+
+
+
+Equivalently,
+
+                       Yi = β0 + β1 Xi1 + ⋯ + βp Xip + εi .
+
+
+The fitted model is
+
+                          ^ = b + b X + ⋯ + b X .
+                          Y    0   1 1       p p
+
+
+
+
+                                                                      10 / 211
+The Meaning of "After Accounting For"
+Consider
+
+                       μY ∣X ,X       = β0 + β1 X 1 + β2 X 2 .
+                            1     2
+
+
+
+
+The coefficient β1 represents the association between X1 and the mean
+response after accounting for X2 .
+
+Equivalently, it compares observations that differ by one unit in X1 while
+holding X2 fixed.
+
+Thus,
+
+           β1 = change in mean Y for a one-unit increase in X1 ,
+
+           holding the other predictors fixed.
+
+
+
+This conditional interpretation is one of the most important ideas in multiple
+regression.
+
+
+
+
+                                                                                 11 / 211
+Example: Two Quantitative Predictors
+Suppose
+
+          μ(BoxOffice ∣ Year,Rating) = β0 + β1 Year + β2 Rating.
+
+
+Then:
+
+   β1 is the change in mean box-office gross associated with a one-year
+   increase in Year, after accounting for Rating;
+   β2 is the change in mean box-office gross associated with a one-unit
+
+   increase in Rating, after accounting for Year.
+
+
+
+
+                                                                          12 / 211
+Categorical Explanatory Variables
+Regression can include categorical explanatory variables by using indicator
+variables.
+
+Suppose Actor has three levels:
+
+    Ford;
+    Hanks;
+    Other.
+
+With three categories, we need
+
+                                  3 − 1 = 2
+
+
+indicator variables.
+
+
+
+
+                                                                              13 / 211
+Define
+
+                                    1,   Ford film,
+                        F ord = {
+                                    0,   otherwise,
+
+
+
+and
+
+                                    1,   Hanks film,
+                      H anks = {
+                                    0,   otherwise.
+
+
+
+Then Other is the reference category because
+
+                       F ord = 0,        H anks = 0
+
+
+for an Other film.
+
+
+
+
+                                                       14 / 211
+Regression Model with Indicator Variables
+Consider
+
+             μ(Y ∣ X, Actor) = β0 + β1 X + β2 F ord + β3 H anks.
+
+
+For Other:
+
+                         F ord = 0,     H anks = 0,
+
+
+so
+
+                             μOther = β0 + β1 X.
+
+
+For Ford:
+
+                         F ord = 1,     H anks = 0,
+
+
+so
+
+                          μFord = (β0 + β2 ) + β1 X.
+
+
+
+
+                                                                   15 / 211
+For Hanks:
+
+                        F ord = 0,      H anks = 1,
+
+
+so
+
+                        μHanks = (β0 + β3 ) + β1 X.
+
+
+The three groups have parallel regression lines because the model contains no
+interaction between X and Actor.
+
+
+
+
+                                                                            16 / 211
+Interpreting Indicator Coefficients
+Because Other is the reference category,
+
+                               β2 = μFord − μOther
+
+
+at the same value of X, and
+
+                              β3 = μHanks − μOther .
+
+
+The Ford-Hanks difference is
+
+                         μFord − μHanks = β2 − β3 .
+
+
+
+This is a linear combination of regression coefficients.
+
+
+
+
+                                                           17 / 211
+Comparing Levels of a Categorical Predictor
+For the preceding model:
+
+Ford versus Other
+
+                             Ford − Other = β2 .
+
+
+
+Hanks versus Other
+
+                            Hanks − Other = β3 .
+
+
+
+Ford versus Hanks
+
+                           Ford − Hanks = β2 − β3 .
+
+
+
+Always pay attention to the requested order.
+
+
+
+
+                                                      18 / 211
+Interactions: Why They Matter
+An interaction occurs when the effect of one explanatory variable depends
+on the value or level of another explanatory variable.
+
+Without interaction, effects are additive.
+
+With interaction, a single coefficient may no longer represent the effect of a
+variable for everyone.
+
+This is a major source of errors in regression interpretation.
+
+
+
+
+                                                                                 19 / 211
+How Interaction Variables Are Constructed
+An interaction term is often created directly from the observed predictor
+variables.
+
+Suppose a model contains two quantitative predictors,
+
+                                      X1
+
+
+and
+
+                                      X2 .
+
+
+The interaction variable is commonly defined as
+
+                                    X1 X2 .
+
+
+
+It is not necessarily a separately measured variable.
+
+
+
+
+                                                                            20 / 211
+Example: Depth and Light Intensity
+Suppose a marine ecologist records:
+
+                                  Depth = 70
+
+
+and
+
+                                  Light = 18.
+
+
+The interaction variable is
+
+                     Depth × Light = 70(18) = 1260.
+
+
+Thus,
+
+                              I nteraction = 1260.
+
+
+This value is computed from the two original predictors.
+
+
+
+
+                                                           21 / 211
+Regression Model with a Constructed Interaction
+Suppose
+
+             μ(Y ∣ X1 , X2 ) = β0 + β1 X1 + β2 X2 + β3 X1 X2 .
+
+
+For every observation, the interaction column in the dataset is obtained by
+multiplying its two predictor values:
+
+                          I nteractioni = X1i X2i .
+
+
+
+
+                                                                              22 / 211
+Example Data
+                                X1   X2   X1 X2
+
+
+                                  1 95       95
+                                  5 84      420
+                                 10 69      690
+                                 20 53     1060
+                                 70 18     1260
+
+This is exactly how a quantitative-by-quantitative interaction variable is
+formed.
+
+
+
+
+                                                                             23 / 211
+Interaction with an Indicator Variable
+Suppose
+
+                                   1,   Group A,
+                           G = {
+                                   0,   Group B.
+
+
+
+and X is quantitative.
+
+Then the interaction term is
+
+                                    XG.
+
+
+For Group B,
+
+                                   G = 0
+
+
+so
+
+                               XG = 0.
+
+
+
+
+                                                   24 / 211
+For Group A,
+
+                                    G = 1
+
+
+so
+
+                                  XG = X.
+
+
+This construction is what allows the regression slope of X to differ between
+the two groups.
+
+
+
+
+                                                                               25 / 211
+Two Indicator Variables
+Suppose two categorical variables are represented by indicators A and B.
+
+Then the interaction is
+
+                                    AB.
+
+
+It equals 1 only when
+
+                                   A = 1
+
+
+and
+
+                                  B = 1.
+
+
+Otherwise it equals 0.
+
+
+
+
+                                                                           26 / 211
+Three-Way Interaction Variables
+For three predictors,
+
+                                 X1 , X2 , X3 ,
+
+
+a three-way interaction is constructed as
+
+                                   X1 X2 X3 .
+
+
+
+If some of the predictors are indicators, their 0/1 values are used in the same
+multiplication.
+
+For example,
+
+                           Y ear × Rating × F ord
+
+
+is obtained by multiplying the three corresponding values for each
+observation.
+
+
+
+
+                                                                                  27 / 211
+Important Interpretation Point
+Constructing an interaction variable and interpreting an interaction are
+different tasks.
+
+The construction is multiplication:
+
+                                      X1 X2 .
+
+
+The interpretation is that the effect of one predictor depends on the value or
+level of the other.
+
+
+
+
+                                                                             28 / 211
+Common Mistake
+Do not treat an interaction as a mysterious additional variable that must have
+been collected independently.
+
+It is usually derived from existing variables.
+
+
+
+
+                                                                             29 / 211
+Practice Question 2
+A dataset contains
+
+                           T emperature = 22
+
+
+and
+
+                             H umidity = 60.
+
+
+If the regression model includes a Temperature × Humidity interaction, what
+is the interaction value?
+
+Solution
+
+                              22(60) = 1320.
+
+
+Therefore,
+
+                           I nteraction = 1320.
+
+
+
+
+                                                                          30 / 211
+Interaction Between Two Quantitative Variables
+Consider
+
+                μ(Y ∣ X1 , X2 ) = β0 + β1 X1 + β2 X2 + β3 X1 X2 .
+
+
+To determine the effect of X1 , compare the mean response at X1 + 1 and X1 ,
+holding X2 fixed.
+
+The effect is
+
+                                  β1 + β3 X 2 .
+
+
+
+Therefore, the effect of X1 depends on X2 .
+
+Similarly, the effect of X2 is
+
+                                  β2 + β3 X 1 .
+
+
+
+
+                                                                           31 / 211
+Quantitative-by-Categorical Interaction
+Suppose
+
+             μ(Y ∣ X, Actor) = β0 + β1 X + β2 F ord + β3 H anks
+
+                             + β4 (X × F ord) + β5 (X × H anks).
+
+
+For Other:
+
+                            μOther = β0 + β1 X.
+
+
+For Ford:
+
+                      μFord = (β0 + β2 ) + (β1 + β4 )X.
+
+
+For Hanks:
+
+                     μHanks = (β0 + β3 ) + (β1 + β5 )X.
+
+
+
+
+                                                                   32 / 211
+Therefore the slopes are:
+
+                              Other slope = β1 ,
+
+
+                            Ford slope = β1 + β4 ,
+
+
+                            Hanks slope = β1 + β5 .
+
+
+Thus, interaction permits different slopes for different actor groups.
+
+
+
+
+                                                                         33 / 211
+Categorical Effects When Interaction Is Present
+Using the previous model, Ford versus Other at a particular value X = x is
+
+                                 β2 + β4 x.
+
+
+
+Hanks versus Other is
+
+                                 β3 + β5 x.
+
+
+
+Ford versus Hanks is
+
+                          (β2 − β3 ) + (β4 − β5 )x.
+
+
+
+Therefore, when a quantitative predictor interacts with a categorical
+predictor, the difference between categories can depend on the quantitative
+predictor.
+
+
+
+
+                                                                              34 / 211
+Three-Way Interactions
+Consider a model involving Year, Rating, and Actor:
+
+μ(BoxOffice ∣ Year,Rating,Actor) = β0 + β1 Y ear + β2 Rating + β3 F ord
+
+                                          + β4 H anks + β5 Y ear × Rating
+
+                                          + β6 Y ear × F ord + β7 Y ear × H anks
+
+                                          + β8 Rating × F ord
+
+                                          + β9 Rating × H anks
+
+                                          + β10 Y ear × Rating × F ord
+
+                                          + β11 Y ear × Rating × H anks.
+
+
+A three-way interaction means that a two-way interaction itself changes
+according to a third variable.
+
+For example, the way the Rating effect changes with Year can itself differ
+across actor categories.
+
+
+
+
+                                                                             35 / 211
+Deriving the Effect of Rating from a Three-Way Model
+A reliable method is to collect every term containing Rating.
+
+For Other,
+
+                         F ord = 0,        H anks = 0,
+
+
+so the effect of a one-unit increase in Rating at Year = y is
+
+                                    β2 + β5 y.
+
+
+
+For Ford,
+
+                             β2 + β5 y + β8 + β10 y.
+
+
+
+For Hanks,
+
+                             β2 + β5 y + β9 + β11 y.
+
+
+
+Thus, there is no single universal Rating effect when these interactions are
+present.
+
+                                                                               36 / 211
+Deriving Actor Comparisons from a Three-Way Model
+Let Year = y and Rating = r.
+
+Ford versus Other
+
+Subtract the Other mean from the Ford mean:
+
+                          β3 + β6 y + β8 r + β10 yr.
+
+
+
+Hanks versus Other
+
+                          β4 + β7 y + β9 r + β11 yr.
+
+
+
+Ford versus Hanks
+
+           (β3 − β4 ) + (β6 − β7 )y + (β8 − β9 )r + (β10 − β11 )yr.
+
+
+
+This is the safest approach to complicated interaction questions: write the
+conditional mean for each group and subtract.
+
+                                                                              37 / 211
+Testing Whether an Effect Depends on a Categorical
+Variable
+Suppose we want to test whether the effect of Year depends on Actor after
+accounting for Rating.
+
+In the full three-way model, the terms that make the Year relationship actor-
+specific include
+
+                                Y ear × F ord,
+
+
+                               Y ear × H anks,
+
+
+                          Y ear × Rating × F ord,
+
+
+and
+
+                         Y ear × Rating × H anks.
+
+
+
+
+                                                                                38 / 211
+A simultaneous hypothesis may therefore be written as
+
+                        H0 : β6 = β7 = β10 = β11 = 0
+
+
+against
+
+              Ha : at least one of these coefficients is nonzero.
+
+
+This is not a single-coefficient t-test. It requires a simultaneous model-
+comparison F -test.
+
+
+
+
+                                                                             39 / 211
+Hierarchy Principle for Interaction Models
+A useful modeling principle is:
+
+      If a higher-order interaction is included, retain the corresponding
+      lower-order terms.
+
+For example, if
+
+                                   X1 X2 X3
+
+
+is in the model, one normally retains the main effects and relevant two-way
+interactions.
+
+This keeps the model interpretable and respects its hierarchical structure.
+
+
+
+
+                                                                              40 / 211
+Hierarchical Reasoning for Testing Variables Involved
+in Interactions
+When a variable appears in interaction terms, testing its overall contribution
+can require testing more than one coefficient.
+
+The main-effect coefficient alone may not represent the entire effect of that
+variable.
+
+
+
+
+                                                                                 41 / 211
+Start with a Simple Interaction Model
+Consider
+
+                     μ(Y ∣ X, Z) = β0 + β1 X + β2 Z + β3 XZ.
+
+
+The effect of X is
+
+                                   β1 + β3 Z.
+
+
+
+Therefore, asking whether X has any effect may involve both
+
+                                       β1
+
+
+and
+
+                                       β3 .
+
+
+A test of
+
+                                   H 0 : β1 = 0
+
+
+alone does not generally test whether X has no effect for every value of Z .
+
+                                                                               42 / 211
+Testing Whether X Has Any Effect
+For
+
+                        μ = β0 + β1 X + β2 Z + β3 XZ,
+
+
+a natural joint null for no X effect is
+
+                               H0 : β1 = β3 = 0.
+
+
+
+Under this null, the model becomes
+
+                                μR = β0 + β2 Z.
+
+
+The full model is
+
+                       μF = β0 + β1 X + β2 Z + β3 XZ.
+
+
+This is an Extra-Sum-of-Squares F -test with two numerator degrees of
+freedom.
+
+
+
+
+                                                                        43 / 211
+Testing Whether the Effect of X Depends on Z
+This is a different question.
+
+To test whether the effect of X changes with Z , test only the interaction
+coefficient:
+
+                                  H 0 : β3 = 0
+
+
+
+versus
+
+                                 Ha : β3 ≠ 0.
+
+
+Thus:
+
+    Does X have any effect? may require testing β1 and β3 jointly.
+    Does the effect of X depend on Z ? tests the interaction term β3 .
+
+
+
+
+                                                                             44 / 211
+Hierarchical Principle
+A hierarchical regression model generally retains lower-order terms
+whenever their higher-order interactions are included.
+
+If XZ is in the model, retain
+
+                                        X
+
+
+and
+
+                                        Z.
+
+
+If
+
+                                       XY Z
+
+
+is included, ordinarily retain:
+
+                                  X,    Y,    Z,
+
+
+all corresponding two-way interactions, and the three-way interaction.
+
+This helps maintain coherent interpretations.
+
+                                                                         45 / 211
+Three-Way Interaction Example
+Consider
+
+               μ = β0 + β1 X + β2 Z + β3 W
+
+                     + β4 XZ + β5 XW + β6 ZW + β7 XZW .
+
+
+The effect of X is
+
+                        β1 + β4 Z + β5 W + β7 ZW .
+
+
+
+Therefore, to test whether X has no effect anywhere in this model, a natural
+null hypothesis is
+
+                       H0 : β1 = β4 = β5 = β7 = 0.
+
+
+
+This is a simultaneous test of every term containing X.
+
+
+
+
+                                                                           46 / 211
+Testing Whether the Effect of X Depends on Z or W
+If the question asks:
+
+       Does the effect of X depend on Z or W ?
+
+then the terms responsible for dependence are the interactions involving X:
+
+                         XZ,         XW ,      XZW .
+
+
+Thus the null hypothesis is
+
+                              H0 : β4 = β5 = β7 = 0.
+
+
+
+The main-effect coefficient β1 remains in both models because the question is
+not whether X has an effect; it is whether the X effect changes according to
+Z or W .
+
+
+
+
+                                                                              47 / 211
+Example: Magazines, TV, and Radio
+Consider
+
+ μ(Sales) = β0 + β1 M ag + β2 T V + β3 Radio
+
+              + β4 (M ag × T V ) + β5 (M ag × Radio) + β6 (T V × Radio)
+
+              + β7 (M ag × T V × Radio).
+
+
+The effect of Magazines is
+
+                 β1 + β4 T V + β5 Radio + β7 (T V )(Radio).
+
+
+
+Therefore, the effect of magazine advertising depends on the levels of TV and
+Radio advertising.
+
+
+
+
+                                                                                48 / 211
+Testing Whether Magazines Have Any Effect
+To test whether Magazines have no effect at any combination of TV and Radio
+values, test every term containing Magazines:
+
+                        H0 : β1 = β4 = β5 = β7 = 0.
+
+
+
+The reduced model retains
+
+                       TV ,    Radio,   T V × Radio.
+
+
+Thus,
+
+             μR = β0 + β2 T V + β3 Radio + β6 (T V × Radio).
+
+
+The full model retains all terms.
+
+
+
+
+                                                                          49 / 211
+Example: Age, Education, and Gender
+Suppose
+
+  μ = β0 + β1 Age + β2 Education + β3 Gender
+
+       + β4 (Age × Education) + β5 (Age × Gender)
+
+       + β6 (Education × Gender) + β7 (Age × Education × Gender).
+
+
+The effect of Age is
+
+       β1 + β4 Education + β5 Gender + β7 (Education)(Gender).
+
+
+
+
+                                                                    50 / 211
+Does the Effect of Age Depend on Education or Gender?
+The dependence is created by terms involving Age and the other predictors:
+
+                             Age × Education,
+
+
+                              Age × Gender,
+
+
+and
+
+                       Age × Education × Gender.
+
+
+Therefore,
+
+                          H0 : β4 = β5 = β7 = 0.
+
+
+
+Under this null, Age can still have a common effect represented by
+
+                                     β1 .
+
+
+
+
+                                                                             51 / 211
+Reduced and Full Models
+For a hierarchical test:
+
+  1. Begin with the full model.
+  2. Identify the exact scientific question.
+  3. Identify the coefficients corresponding to that question.
+  4. Set those coefficients equal to zero under H0 .
+  5. Retain all terms required by the scientific adjustment and hierarchy.
+  6. Verify that the reduced model is nested in the full model.
+  7. Use the Extra-Sum-of-Squares F -test when multiple coefficients are tested
+     jointly.
+
+
+
+
+                                                                              52 / 211
+A Useful Exam Question to Ask Yourself
+When testing a variable involved in interactions, ask:
+
+      Which terms in the model contain this variable, and which of
+      those terms correspond to the scientific question being tested?
+
+Do not automatically delete every term containing the variable unless the
+question is truly asking whether that variable has no effect whatsoever.
+
+
+
+
+                                                                            53 / 211
+Distinguish Three Common Questions
+Suppose μ = β0 + β1 X + β2 Z + β3 XZ.
+
+Question A: Does X Have Any Effect?
+
+Test
+
+                              H0 : β1 = β3 = 0.
+
+
+
+Question B: Does the Effect of X Depend on Z?
+
+Test
+
+                                 H0 : β3 = 0.
+
+
+
+Question C: What Is the Effect of X at Z=z?
+
+Calculate
+
+                                  β1 + β3 z.
+
+
+
+These are three different questions.              54 / 211
+Common Mistakes in Hierarchical Testing
+Mistake 1: Testing Only the Main-Effect Coefficient
+
+If X appears in interactions, βX = 0 alone may not imply no X effect.
+
+Mistake 2: Removing Adjustment Variables
+
+If a question says "after accounting for Z ," retain Z in both reduced and full
+models.
+
+Mistake 3: Confusing "Has an Effect" with "Effect Depends On"
+
+These correspond to different null hypotheses.
+
+Mistake 4: Breaking Hierarchy Unnecessarily
+
+Avoid keeping a higher-order interaction while deleting lower-order terms
+required for interpretation.
+
+
+
+
+                                                                                  55 / 211
+Practice Question 4
+Suppose
+
+                       μ = β0 + β1 X + β2 Z + β3 XZ.
+
+
+State the null hypothesis for:
+
+a. testing whether the effect of X depends on Z ;
+
+b. testing whether X has any effect after accounting for Z .
+
+Solution
+
+For dependence,
+
+                                   H0 : β3 = 0.
+
+
+
+For no overall effect of X,
+
+                                 H0 : β1 = β3 = 0.
+
+
+
+
+                                                               56 / 211
+Practice Question 5
+Suppose
+
+                 μ = β0 + β1 A + β2 B + β3 C
+
+                      + β4 AB + β5 AC + β6 BC + β7 ABC.
+
+
+State a null hypothesis for testing whether A has any effect.
+
+Solution
+
+Every term involving A must vanish:
+
+                        H0 : β1 = β4 = β5 = β7 = 0.
+
+
+
+
+                                                                57 / 211
+Inference for a Single Regression Coefficient
+To test a single coefficient,
+
+                                H0 : βj = βj,0 ,
+
+
+use
+
+                                      bj − βj,0
+                                t =               .
+                                      SE(bj )
+
+
+
+Most commonly,
+
+                                   βj,0 = 0.
+
+
+
+Then
+
+                                         bj
+                                t =               .
+                                      SE(bj )
+
+
+
+
+                                                      58 / 211
+If the model contains q estimated regression parameters including the
+intercept, then
+
+                               dfE = n − q.
+
+
+
+Under H0 ,
+
+                                 T ∼ tdfE .
+
+
+
+
+                                                                        59 / 211
+One-Sided Regression Tests
+Suppose the research question asks whether the response has a negative
+association with Xj , after accounting for the other predictors.
+
+Then
+
+                                   H 0 : βj = 0
+
+
+versus
+
+                                   Ha : βj < 0.
+
+
+
+If the observed t statistic is negative, the one-sided P -value is the lower-tail
+probability.
+
+If software reports a two-sided P -value and the observed coefficient is in the
+direction of the one-sided alternative, the one-sided P -value is commonly half
+the two-sided value.
+
+
+
+
+                                                                                    60 / 211
+Two-Sided Regression Tests
+To test whether there is any linear association after accounting for the other
+predictors,
+
+                                 H 0 : βj = 0
+
+
+versus
+
+                                 Ha : βj ≠ 0.
+
+
+Use
+
+                                         bj
+                                 t =
+                                       SE(bj )
+
+
+with the model's residual degrees of freedom.
+
+
+
+
+                                                                                 61 / 211
+Confidence Interval for a Single Regression Coefficient
+A (1 − α)100% confidence interval for βj is
+
+                             bj ± tα/2,df SE(bj ).
+                                         E
+
+
+
+
+If the interval excludes 0, the corresponding two-sided test of
+
+                                  H 0 : βj = 0
+
+
+is significant at level α.
+
+
+
+
+                                                                  62 / 211
+Linear Combinations of Regression Coefficients
+Sometimes the desired comparison is not a single coefficient.
+
+Suppose
+
+                       L = c0 β0 + c1 β1 + ⋯ + cp βp .
+
+
+Its estimate is
+
+                       ^
+                       L = c0 b 0 + c1 b 1 + ⋯ + cp b p .
+
+
+A confidence interval has the form
+
+                             ^              ^
+                             L ± tα/2,df SE(L).
+                                         E
+
+
+
+
+The standard error may be supplied directly by software or calculated using
+the estimated covariance matrix of the coefficients.
+
+
+
+
+                                                                              63 / 211
+Confidence Interval for a Difference Between
+Categories
+Suppose the additive model is
+
+   μ(Y ∣ X1 , X2 , Actor) = β0 + β1 X1 + β2 X2 + β3 F ord + β4 H anks,
+
+
+with Other as the reference category.
+
+Ford versus Other is simply
+
+                                        β3 .
+
+
+Therefore a 95% confidence interval is
+
+                              b3 ± t0.025,dfE SE(b3 ).
+
+
+
+Ford versus Hanks is
+
+                                     β3 − β4 ,
+
+
+so its standard error is not generally obtained by simply adding the individual
+standard errors.
+                                                                              64 / 211
+Point Prediction
+For a new predictor vector
+                                          x0 ,
+
+
+the fitted value is
+
+                        y
+                        ^       = b0 + b1 x01 + ⋯ + bp x0p .
+                            0
+
+
+
+
+For indicator variables, substitute the correct 0 and 1 values.
+
+For example, if Hanks is coded by
+
+                         F ord = 0,              H anks = 1,
+
+
+those values must be used in the fitted equation.
+
+
+
+
+                                                                  65 / 211
+Mean Response Versus Individual Response
+This distinction is crucial.
+
+A confidence interval for the mean response estimates
+
+                                 E(Y ∣ x0 ).
+
+
+A prediction interval estimates the value of a single future observation
+
+                                    Ynew
+
+
+at x0 .
+
+Prediction intervals are wider because individual responses vary around the
+regression mean.
+
+
+
+
+                                                                              66 / 211
+Confidence Interval for a Mean Response
+If software provides
+
+                                  SE(fit),
+
+
+then a confidence interval for the mean response at x0 is
+
+                            ^ ± tα/2,df SE(fit).
+                            y 0         E
+
+
+
+
+This interval concerns the population mean response for all units having
+those predictor values.
+
+
+
+
+                                                                           67 / 211
+Prediction Interval for an Individual Future Response
+Let
+
+                                   s = √M SE
+
+
+be the residual standard deviation.
+
+The prediction standard error is
+
+                                                      2         2
+                         SEpred = √SE(fit)                + s .
+
+
+
+
+Thus a (1 − α)100% prediction interval is
+
+                                                          2         2
+                       ^ ± tα/2,df √SE(fit)
+                       y                                      + s .
+                         0             E
+
+
+
+
+Since
+                                   2         2                  2
+                         SE(fit)       + s       > SE(fit) ,
+
+
+the prediction interval is wider than the corresponding confidence interval
+for the mean response.                                                      68 / 211
+Prediction Interval Workflow
+When asked for a prediction interval:
+
+ 1. Write the fitted regression model.
+ 2. Substitute the requested predictor values.
+ 3. Code categorical variables correctly.
+ 4. Calculate y^0 .
+ 5. Find
+
+                                  s = √M SE.
+
+
+ 6. Use the supplied or calculated SE(fit).
+ 7. Calculate
+
+                                         2            2
+                          SEpred = √s        + SE(fit) .
+
+
+
+ 8. Find the appropriate critical t value.
+ 9. Calculate the margin of error.
+10. State the interval.
+11. Interpret it as an interval for one future individual response, not the
+    mean response.
+                                                                              69 / 211
+Mean-Response Confidence Interval versus Prediction
+Interval
+Regression questions often ask for an interval at a specified set of predictor
+values.
+
+Two different intervals may be requested:
+
+ 1. a confidence interval for the mean response; or
+ 2. a prediction interval for a single future response.
+
+These intervals answer different scientific questions.
+
+
+
+
+                                                                                 70 / 211
+Mean Response at Specified Predictor Values
+Suppose a regression model is used to predict the response at predictor values
+represented by
+                                     x0 .
+
+
+The fitted response is
+
+                                     y
+                                     ^ .
+                                       0
+
+
+
+The corresponding population mean response is
+
+                                 E(Y ∣ x0 ).
+
+
+A confidence interval for this mean response estimates the average response
+among all population units having those predictor values.
+
+
+
+
+                                                                              71 / 211
+Confidence Interval for the Mean Response
+Suppose the estimated standard error of the fitted mean is
+
+                                  SE(Fit).
+
+
+A (1 − α)100% confidence interval for the population mean response is
+
+                           ^ ± tα/2,df SE(Fit).
+                           y 0         E
+
+
+
+
+The standard error used here measures uncertainty in estimating the
+regression mean at x0 .
+
+
+
+
+                                                                        72 / 211
+Interpretation of a Mean-Response Confidence Interval
+A correct interpretation has the form:
+
+      We are (1 − α)100% confident that the population mean response
+      for units having the specified predictor values lies between the two
+      endpoints of the interval.
+
+For example:
+
+      We are 95% confident that the mean diatom density among
+      locations with depth 70 m and light intensity 18% lies between the
+      calculated lower and upper limits.
+
+The interval is not an interval for one individual future observation.
+
+
+
+
+                                                                             73 / 211
+Prediction Interval for a Single Future Response
+Suppose a future individual unit has predictor vector
+                                       x0 .
+
+
+The future response is
+
+                                      Ynew .
+
+
+The prediction interval must account for two sources of uncertainty:
+
+ 1. uncertainty in estimating the mean response;
+ 2. natural individual variation around the regression mean.
+
+Let
+
+                                s = √M SE
+
+
+be the residual standard deviation.
+
+
+
+
+                                                                       74 / 211
+Then
+
+                                              2          2
+                        SEpred = √SE(Fit)          + s .
+
+
+
+
+Therefore, a (1 − α)100% prediction interval is
+
+                                                   2         2
+                      y
+                      ^       ± tα/2,df √SE(Fit)       + s .
+                          0          E
+
+
+
+
+                                                                 75 / 211
+Why Is the Prediction Interval Wider?
+For the confidence interval for the mean response, the standard error is
+
+                                SEmean = SE(Fit).
+
+
+For an individual prediction,
+
+                                                    2      2
+                        SEpred = √SE(Fit)               + s .
+
+
+
+Since
+                                         2
+                                     s       > 0,
+
+
+we have
+
+                                SEpred > SEmean .
+
+
+
+Therefore, when the same confidence level and degrees of freedom are used,
+
+             Prediction interval is wider than the confidence
+
+              interval for the mean response.
+
+                                                                             76 / 211
+Side-by-Side Comparison
+                    Mean-Response Confidence      Individual Prediction
+Feature
+                    Interval                      Interval
+Target              E(Y ∣ x0 )                    Ynew ∣ x0
+
+
+Center              ^
+                    y 0
+                                                  ^
+                                                  y 0
+
+
+
+Standard error      SE(Fit)                       √SE(Fit)
+                                                              2
+                                                                  + s
+                                                                        2
+
+
+
+
+Includes residual
+                    No                            Yes
+variation?
+Relative width      Narrower                      Wider
+                    Mean response for population One future individual's
+Interpretation
+                    units with specified predictors response
+
+
+
+
+                                                                            77 / 211
+Worked Example: Mean Response and Individual
+Prediction
+Suppose
+
+                      y
+                      ^       = 20.5,
+                          0
+
+
+
+                   SE(Fit) = 0.793,
+
+
+                    M SE = 1.875,
+
+
+and
+
+                       dfE = 5.
+
+
+Then
+
+                  s = √1.875 ≈ 1.369.
+
+
+
+
+                                               78 / 211
+Mean-Response Confidence Interval
+
+A 95% confidence interval for the mean response is
+
+                           20.5 ± t0.025,5 (0.793).
+
+
+
+Individual Prediction Interval
+
+The prediction standard error is
+
+                                          2             2
+                        SEpred = √0.793       + 1.369 .
+
+
+
+Thus the 95% prediction interval is
+
+                                               2            2
+                      20.5 ± t0.025,5 √0.793       + 1.369 .
+
+
+
+The second interval must be wider.
+
+
+
+
+                                                                79 / 211
+Fast Decision Rule for Intervals
+Ask exactly what the question says.
+
+If it asks for:
+
+      mean response,
+      average response,
+      expected response,
+
+use
+
+                                   SE(Fit).
+
+
+
+If it asks for:
+
+      one future observation,
+      single response,
+      individual response,
+
+use
+
+                                           2      2
+                                √SE(Fit)       + s .
+
+                                                       80 / 211
+Common Mistakes with Regression Intervals
+Mistake 1: Using a Prediction Interval for a Mean
+
+If the target is a population mean response, do not include the extra s2 term.
+
+Mistake 2: Using a Mean-Response CI for an Individual
+
+An individual future response varies around the regression mean, so its
+uncertainty is larger.
+
+Mistake 3: Interpreting a Prediction Interval as a Statement About the
+Population Mean
+
+Prediction intervals refer to a future individual response.
+
+Mistake 4: Forgetting That Both Intervals Have the Same Center
+
+Both are centered at
+
+                                      ^ .
+                                      y 0
+
+
+
+The difference is in the standard error and therefore the width.
+                                                                                 81 / 211
+Practice Question 1
+Suppose
+
+                   ^ = 45,
+                   y             SE(Fit) = 2,       s = 5.
+                     0
+
+
+
+Which standard error should be used for:
+
+a. a confidence interval for the mean response?
+
+b. a prediction interval for one future response?
+
+
+
+
+                                                             82 / 211
+Solution
+
+For the mean response,
+
+                                  SE = 2.
+
+
+For an individual prediction,
+                                       2         2
+                         SEpred = √2       + 5       = √29.
+
+
+Thus,
+
+                                SEpred = √29.
+
+
+
+
+                                                              83 / 211
+Regression Sums of Squares
+Let ȳ be the overall sample mean.
+
+The total sum of squares is
+
+                                      n
+
+                                               2
+                              SST = ∑(yi − ȳ ) .
+
+                                     i=1
+
+
+
+
+The regression sum of squares is
+
+                                      n
+
+                                               2
+                                      ^ − ȳ ) .
+                              SSR = ∑(y i
+
+                                     i=1
+
+
+
+
+The residual or error sum of squares is
+
+                                      n
+
+                                               2
+                                           ^ ) .
+                              SSE = ∑(yi − y i
+
+                                     i=1
+
+
+
+
+                                                    84 / 211
+They satisfy
+
+               SST = SSR + SSE.
+
+
+
+
+                                  85 / 211
+Regression ANOVA Table
+For a model containing p predictors in addition to the intercept:
+
+  Source      df          SS     MS                            F
+  Regression p            SSR    M SR = SSR/p                  M SR/M SE
+
+
+  Error       n − p − 1 SSE      M SE = SSE/(n − p − 1)
+
+
+  Total       n − 1       SST
+
+
+
+The residual standard deviation is
+
+                                 s = √M SE.
+
+
+
+
+                                                                           86 / 211
+Overall Regression F-Test
+The overall regression test asks whether the model contains any useful linear
+predictor effects.
+
+For
+
+                        μY ∣X ,…,X       = β0 + β1 X 1 + ⋯ + βp X p ,
+                            1        p
+
+
+
+
+the hypotheses are
+
+                             H 0 : β1 = β2 = ⋯ = βp = 0
+
+
+
+versus
+
+                                Ha : at least one βj ≠ 0.
+
+
+
+The test statistic is
+
+                                M SR                 SSR/p
+                          F =               =                     .
+                                M SE            SSE/(n − p − 1)
+
+
+
+                                                                            87 / 211
+Under H0 ,
+
+                                 F ∼ Fp,n−p−1 .
+
+
+
+A significant overall F -test means there is evidence that at least one predictor
+contributes to explaining the mean response.
+
+It does not tell us which predictor is responsible.
+
+
+
+
+                                                                                88 / 211
+Extra-Sum-of-Squares F-Test for Regression
+The Extra-Sum-of-Squares F -test compares two nested regression models.
+
+Let:
+
+       Reduced model = simpler model under H0 ;
+       Full model = larger model under Ha .
+
+Let
+
+                                     SSER
+
+
+and
+
+                                     SSEF
+
+
+be their residual sums of squares.
+
+Because the full model has at least as much flexibility,
+
+                               SSEF ≤ SSER .
+
+
+
+
+                                                                          89 / 211
+The extra sum of squares explained by the added terms is
+
+                        SSextra = SSER − SSEF .
+
+
+
+
+                                                           90 / 211
+Extra-Sum-of-Squares F Statistic
+Suppose the reduced model has qR parameters and the full model has qF
+parameters, including intercepts.
+
+Then
+
+                                   dfR = n − qR ,
+
+
+                                   dfF = n − qF ,
+
+
+and
+
+                         dfextra = dfR − dfF = qF − qR .
+
+
+The test statistic is
+
+                              (SSER − SSEF )/(dfR − dfF )
+                        F =                                 .
+                                       SSEF /dfF
+
+
+
+Under H0 ,
+
+                                 F ∼ FdfR −dfF , dfF .
+
+                                                                        91 / 211
+Testing a Subset of Regression Coefficients
+Suppose the full model is
+
+                        μ = β0 + β1 X 1 + β2 X 2 + β3 X 3 .
+
+
+We want to test whether X1 and X2 contribute after accounting for X3 .
+
+The hypotheses are
+
+                                 H 0 : β1 = β2 = 0
+
+
+versus
+
+                         Ha : at least one of β1 , β2 ≠ 0.
+
+
+The reduced model is
+
+                                 μR = β 0 + β 3 X 3 ,
+
+
+and the full model is
+
+                        μF = β 0 + β 1 X 1 + β 2 X 2 + β 3 X 3 .
+
+
+The phrase after accounting for X3 means X3 must appear in both models.
+                                                                          92 / 211
+Translating "After Accounting For" into Models
+Suppose the question asks:
+
+         Does mean box-office gross depend on Rating and Year after
+         accounting for Actor?
+
+The full additive model might be
+
+            μF = β0 + β1 Y ear + β2 Rating + β3 F ord + β4 H anks.
+
+
+The reduced model retains Actor but removes Year and Rating:
+
+                       μR = β0 + β3 F ord + β4 H anks.
+
+
+Therefore,
+
+                               H 0 : β1 = β2 = 0
+
+
+versus
+
+                        Ha : at least one of β1 , β2 ≠ 0.
+
+
+This is a two-degree-of-freedom Extra-Sum-of-Squares F -test.
+                                                                      93 / 211
+Testing Whether a Categorical Predictor Matters
+Suppose Actor has three levels and is represented by Ford and Hanks
+indicators.
+
+To test whether Actor contributes after accounting for Year and Rating:
+
+                          H0 : βF ord = βH anks = 0
+
+
+versus
+
+               Ha : at least one actor coefficient is nonzero.
+
+
+Both indicator coefficients must be tested simultaneously because Actor is one
+categorical variable with three levels.
+
+
+
+
+                                                                             94 / 211
+Single-Coefficient t-Test Versus Partial F-Test
+If exactly one coefficient is tested, the t-test and corresponding one-degree-of-
+freedom partial F -test are equivalent:
+
+                                           2
+                                    F = t .
+
+
+For two or more coefficients tested simultaneously, use the Extra-Sum-of-
+Squares F -test.
+
+
+
+
+                                                                                95 / 211
+Full and Reduced Model Checklist
+Before calculating a partial F statistic, ask:
+
+ 1. What effect or group of effects is being tested?
+ 2. Which variables must be controlled for?
+ 3. What is the full model?
+ 4. Which terms disappear under H0 ?
+ 5. What is the reduced model?
+ 6. Are the models nested?
+ 7. How many coefficients are being tested?
+ 8. What are SSER and SSEF ?
+ 9. What are the residual degrees of freedom?
+10. What is the reference F distribution?
+
+
+
+
+                                                       96 / 211
+Regression Assumptions
+Classical linear regression commonly assumes:
+
+ 1. Linearity of the conditional mean;
+ 2. Independence of observations/errors;
+ 3. Constant variance of errors;
+ 4. Approximate Normality of errors for small-sample t and F inference;
+ 5. no exact linear dependence among predictors.
+
+A useful error model is
+
+                                ind       2
+                              εi ∼ N (0, σ ).
+
+
+
+
+                                                                          97 / 211
+Linearity
+The model should adequately represent the shape of the conditional mean.
+
+For a simple regression, the assumption is
+
+                            E(Y ∣ X) = β0 + β1 X.
+
+
+Curvature in a residual-versus-fitted plot can indicate that a straight-line
+specification is inadequate.
+
+Possible remedies may include:
+
+    transformation;
+    polynomial terms;
+    interactions;
+    another scientifically appropriate model.
+
+
+
+
+                                                                               98 / 211
+Independence
+Independence is primarily justified by study design.
+
+Potential violations include:
+
+    repeated observations from the same person;
+    clustered observations;
+    time-series dependence;
+    multiple measurements from the same experimental unit.
+
+A residual plot alone cannot establish independence.
+
+
+
+
+                                                             99 / 211
+Constant Variance
+The classical model assumes
+                                                2
+                                V ar(εi ) = σ
+
+
+for all observations.
+
+A residual-versus-fitted plot should show roughly constant vertical spread.
+
+A funnel-shaped pattern suggests heteroscedasticity.
+
+
+
+
+                                                                              100 / 211
+Normality of Errors
+For exact small-sample t and F inference, the errors are commonly assumed
+approximately Normal.
+
+A Q-Q plot of residuals can be used to assess this assumption.
+
+Normality concerns the errors/residual distribution, not necessarily the
+marginal distribution of the response variable itself.
+
+
+
+
+                                                                           101 / 211
+Comparing Normality Requirements Across Common
+Parametric Procedures
+Different parametric methods require Normality in different places.
+
+A major exam skill is identifying what quantity is assumed approximately
+Normal.
+
+The answer is not always the raw response variable itself.
+
+
+
+
+                                                                       102 / 211
+One-Sample t-Test
+For a one-sample t-test, the response variable in the population is assumed
+approximately Normal when the sample is small.
+
+If
+
+                                 Y1 , … , Yn
+
+
+are sampled from one population, the assumption is approximately
+
+                                            2
+                               Y ∼ N (μ, σ ).
+
+
+
+
+                                                                              103 / 211
+Two Independent-Sample t-Test
+For two independent groups, the response should be approximately Normal
+within each population/group.
+
+Thus,
+                                             2
+                               Y1 ∼ N (μ1 , σ )
+                                             1
+
+
+
+and
+                                             2
+                              Y2 ∼ N (μ2 , σ ).
+                                            2
+
+
+
+For a pooled equal-variance test, the variances are also assumed equal.
+
+The relevant Normality is not the distribution formed by combining both
+groups.
+
+
+
+
+                                                                          104 / 211
+Paired-Sample t-Test
+For paired data, the analysis is performed on differences
+
+                               Di = Y1i − Y2i .
+
+
+Therefore, the Normality assumption concerns the population distribution
+of the paired differences:
+
+                        D is approximately Normal.
+
+
+
+The two original measurements do not each need to be Normal if their
+differences satisfy the assumption.
+
+
+
+
+                                                                       105 / 211
+One-Factor ANOVA
+For one-factor ANOVA, the errors are assumed approximately Normal within
+each group:
+
+                                            2
+                              εij ∼ N (0, σ ).
+
+
+
+Equivalently, the response distribution within each group is modeled as
+approximately Normal.
+
+The groups may have different means, but under classical ANOVA they share a
+common variance.
+
+
+
+
+                                                                          106 / 211
+Two-Factor ANOVA
+For two-factor ANOVA, Normality concerns the errors within each factor-
+level combination or cell.
+
+For example, if factors are A and B,
+
+                                            2
+                              εijk ∼ N (0, σ ).
+
+
+
+Thus, the response within each A × B treatment combination is modeled as
+approximately Normal around its cell mean.
+
+
+
+
+                                                                          107 / 211
+Simple Linear Regression
+For simple linear regression,
+
+                            Yi = β 0 + β 1 X i + ε i ,
+
+
+the Normality assumption concerns the conditional errors:
+
+                                                 2
+                                εi ∣ Xi ∼ N (0, σ ).
+
+
+
+Equivalently,
+
+                                    Y ∣ X = x
+
+
+is approximately Normal around the regression mean for each relevant value
+of x.
+
+The predictor X does not need to be Normally distributed.
+
+The marginal distribution of Y does not need to be Normal.
+
+
+
+
+                                                                        108 / 211
+Multiple Linear Regression
+For multiple regression,
+
+                    Yi = β0 + β1 Xi1 + ⋯ + βp Xip + εi ,
+
+
+the Normality assumption again concerns the conditional errors:
+
+                                                       2
+                           εi ∣ Xi1 , … , Xip ∼ N (0, σ ).
+
+
+
+Equivalently, conditional on the predictor values, the response is modeled as
+approximately Normal around the regression mean.
+
+The predictors themselves do not need to be Normally distributed.
+
+
+
+
+                                                                            109 / 211
+Comparison Table
+Procedure          Quantity that should be approximately Normal
+One-sample t       Response in the population
+Two independent-
+                   Response within each population/group
+sample t
+Paired t           Paired differences
+                   Errors / responses around group means within each
+One-factor ANOVA
+                   group
+                   Errors / responses around cell means within each
+Two-factor ANOVA
+                   factor combination
+Simple linear
+                   Conditional errors given X
+regression
+Multiple linear
+                   Conditional errors given all predictors
+regression
+
+
+
+
+                                                                      110 / 211
+Key Distinctions
+Paired t-Test
+Do not check Normality separately for Before and After.
+
+Check the distribution of
+
+                            D = Bef ore − Af ter
+
+
+or
+
+                            D = Af ter − Bef ore.
+
+
+
+
+                                                          111 / 211
+ANOVA
+Do not require the entire combined response dataset to be Normal.
+
+Normality applies within the modeled groups or cells.
+
+
+
+
+                                                                    112 / 211
+Regression
+Do not require the predictor variables to be Normal.
+
+Regression Normality concerns
+
+              errors/residuals conditional on the predictors.
+
+
+
+
+                                                                113 / 211
+Residual Diagnostics for Regression Normality
+Because population errors are unobservable, we examine residuals.
+
+A Normal Q-Q plot of residuals should be approximately linear.
+
+A histogram of residuals may also be useful.
+
+Normality diagnostics should be interpreted along with:
+
+    residual-versus-fitted plots;
+    outlier assessment;
+    sample size;
+    study design.
+
+
+
+
+                                                                    114 / 211
+Practice Question 3
+State the Normality requirement for each procedure:
+
+a. paired t-test;
+
+b. one-factor ANOVA;
+
+c. multiple regression.
+
+
+
+
+                                                      115 / 211
+Solution
+
+a. The population distribution of the paired differences should be
+approximately Normal.
+
+b. The errors, equivalently the responses around their corresponding group
+means, should be approximately Normal within each group.
+
+c. The conditional errors given the predictor values should be
+approximately Normal.
+
+
+
+
+                                                                             116 / 211
+Outliers and Influential Observations
+Regression can be affected by unusual observations.
+
+Important ideas include:
+
+    outlier: unusual response relative to the fitted model;
+    high leverage: unusual predictor values;
+    influential observation: an observation whose removal substantially
+    changes the fitted model.
+
+Students should distinguish unusual Y values from unusual X values.
+
+
+
+
+                                                                          117 / 211
+Transformations in Regression
+Transformations may be used to:
+
+      improve linearity;
+      stabilize variance;
+      reduce skewness;
+      produce a scientifically meaningful multiplicative interpretation.
+
+Common forms include:
+
+                                  Y versus X,
+
+
+                                log(Y ) versus X,
+
+
+                                Y versus log(X),
+
+
+and
+
+                             log(Y ) versus log(X).
+
+
+
+
+                                                                           118 / 211
+Log-Linear Regression: log(Y ) versus X
+A common regression transformation models the natural logarithm of the
+response as a linear function of an untransformed explanatory variable.
+
+The population model is
+
+                          E[log(Y ) ∣ X] = β0 + β1 X.
+
+
+
+The fitted model is
+
+                              ˆ
+                          E[log(Y ) ∣ X] = b0 + b1 X.
+
+
+
+This is a log-linear regression model.
+
+The response is analyzed on the log scale, while X remains on its original
+scale.
+
+
+
+
+                                                                             119 / 211
+Why Use a Log-Linear Model?
+A log transformation of the response may help when:
+
+    the response is right-skewed;
+    response variability grows as the mean grows;
+    residual plots show nonconstant variance;
+    a multiplicative relationship is more scientifically meaningful;
+    percentage or proportional changes are easier to interpret than absolute
+    changes.
+
+
+
+
+                                                                           120 / 211
+Interpretation on the Log Scale
+For
+
+                         E[log(Y ) ∣ X] = β0 + β1 X,
+
+
+a one-unit increase in X changes the mean log response by
+
+                                      β1 .
+
+
+More generally, if X changes from x1 to x2 ,
+
+              Δ = E[log(Y ) ∣ X = x2 ] − E[log(Y ) ∣ X = x1 ]
+
+                 = β1 (x2 − x1 ).
+
+
+Thus,
+
+                              Δ = β1 (x2 − x1 ).
+
+
+
+
+                                                                121 / 211
+Back-Transformation to the Original Scale
+Exponentiating converts the additive difference on the log scale into a
+multiplicative factor on the original scale.
+
+Therefore,
+
+                                       β1 (x2 −x1 )
+                                   e
+
+
+is the multiplicative change associated with moving from x1 to x2 .
+
+Under the usual geometric-mean interpretation,
+
+                Geometric Mean(Y ∣ X = x2 )
+                                                            β1 (x2 −x1 )
+                                                      = e                  .
+                Geometric Mean(Y ∣ X = x1 )
+
+
+
+
+                                                                               122 / 211
+One-Unit Increase in X
+For a one-unit increase,
+
+                                   x2 − x1 = 1,
+
+
+so the multiplicative factor is
+
+                                               β1
+                                           e        .
+
+
+The exact percentage change is
+
+                                           β1
+                                  100 (e        − 1) %.
+
+
+
+
+For small |β1 |,
+
+                                      100β1 %
+
+
+is a useful approximation, but the exponential formula is the exact result.
+
+
+
+
+                                                                              123 / 211
+General Change from x to x        1                    2
+
+
+If
+
+                                 Δx = x2 − x1 ,
+
+
+then the exact multiplicative factor is
+
+                                           β1 Δx
+                                       e           .
+
+
+The exact percentage change is
+
+                                       β1 Δx
+                              100 (e           − 1) %.
+
+
+
+
+                                                           124 / 211
+Example 1: Study Time and Grade
+Suppose
+
+                     ˆ ∣ Study] = 4.587 − 0.0300(Study).
+             E[log(Grade)
+
+
+Study time increases from 3 hours to 5 hours.
+
+Then
+
+                              Δx = 5 − 3 = 2.
+
+
+The change in fitted mean log grade is
+
+                           −0.0300(2) = −0.0600.
+
+
+The multiplicative change on the original scale is
+                                  −0.0600
+                              e             ≈ 0.9418.
+
+
+
+
+                                                           125 / 211
+Therefore, the geometric mean grade at 5 hours is approximately
+
+                                  0.9418
+
+
+times the geometric mean grade at 3 hours.
+
+The corresponding percentage change is
+
+                      100(0.9418 − 1)% ≈ −5.82%.
+
+
+So the fitted model implies an estimated 5.8% decrease in geometric mean
+grade when study time increases from 3 to 5 hours per week.
+
+
+
+
+                                                                           126 / 211
+Predicting on the Original Scale
+At
+
+                                     X = x0 ,
+
+
+first calculate the fitted log response:
+
+                                ˆ) = b + b x .
+                               log(Y  0   1 0
+
+
+
+
+Then exponentiate:
+
+                                ^          b0 +b1 x0
+                                Y geom = e           .
+
+
+
+This has a natural geometric-mean interpretation.
+
+It should not automatically be described as the arithmetic mean of Y .
+
+
+
+
+                                                                         127 / 211
+Example 2: Predicting Grade at 3 Hours
+Using
+
+                     ˆ ∣ Study] = 4.587 − 0.0300(Study),
+             E[log(Grade)
+
+
+at
+
+                                    Study = 3,
+
+
+the fitted log response is
+
+                             4.587 − 0.0300(3) = 4.497.
+
+
+Hence the back-transformed fitted response is
+
+                                           4.497
+                                       e           .
+
+
+
+
+                                                           128 / 211
+Example 3: Hip-Fracture Rate and Age
+Suppose
+
+                     ˆRate) ∣ Age] = −2.09 + 0.0912(Age).
+          E[log(Fracture
+
+
+Compare age 50 with age 40.
+
+The age change is
+
+                                 50 − 40 = 10.
+
+
+The log-scale change is
+
+                              0.0912(10) = 0.912.
+
+
+Therefore, the multiplicative factor is
+                                     0.912
+                                 e           ≈ 2.49.
+
+
+
+
+                                                            129 / 211
+Thus, the geometric mean fracture rate at age 50 is approximately
+
+                                    2.49
+
+
+times the geometric mean fracture rate at age 40.
+
+This corresponds to an estimated increase of approximately
+
+                         100(2.49 − 1)% = 149%.
+
+
+
+
+                                                                    130 / 211
+Positive and Negative Slopes
+If
+
+                                   β1 = 0.12,
+
+
+then
+                                  0.12
+                              e          ≈ 1.1275.
+
+
+So a one-unit increase in X is associated with approximately a 12.75%
+increase in the geometric mean response.
+
+If
+
+                                  β1 = −0.08,
+
+
+then
+                                  −0.08
+                              e           ≈ 0.923.
+
+
+So a one-unit increase in X is associated with approximately a 7.7% decrease
+in the geometric mean response.
+
+                                                                          131 / 211
+Log-Linear Versus Log-Log Regression
+Log-Linear Model
+
+                           log(Y ) = β0 + β1 X.
+
+
+
+For x1 → x2 ,
+
+                                                     β1 (x2 −x1 )
+                multiplicative response factor = e                  .
+
+
+
+Log-Log Model
+
+                         log(Y ) = β0 + β1 log(X).
+
+
+
+For x1 → x2 ,
+
+                                                               β1
+                                                      x2
+                multiplicative response factor = (         )        .
+                                                      x1
+
+
+
+These formulas are different and should not be interchanged.
+                                                                        132 / 211
+Comparison Table
+                        Predictor   Original-scale multiplicative
+Model
+                        change      factor
+                                        β1 (x2 −x1 )
+log(Y ) = β0 + β1 X     x1 → x2     e
+
+                                                  β1
+                                         x2
+log(Y ) = β0 + β1 log(X) x1 → x2    (         )
+                                         x1
+
+
+
+
+                                                                133 / 211
+Fast Strategy for Log-Linear Regression
+If
+
+                                log(Y ) = b0 + b1 X
+
+
+and X changes from x1 to x2 :
+
+     1. Calculate
+
+                                     Δx = x2 − x1 .
+
+
+     2. Calculate
+
+                                       Δ = b1 Δx.
+
+
+     3. Exponentiate:
+                                                Δ
+                                        R = e       .
+
+
+     4. Interpret R as the multiplicative change.
+
+
+
+
+                                                        134 / 211
+5 If needed, calculate
+
+                                  100(R − 1)%.
+
+
+6 For a fitted original-scale response at x0 , calculate
+                                          b0 +b1 x0
+                                      e               .
+
+
+
+
+                                                           135 / 211
+Common Mistakes in Log-Linear Regression
+  Using the log-log formula instead of eβ (x −x ) .
+                                         1   2   1
+
+
+
+  Interpreting β1 as an absolute change in Y .
+  Forgetting to exponentiate.
+  Calling eE[log(Y )∣X] the arithmetic mean without qualification.
+
+
+
+
+                                                                     136 / 211
+Practice Question 1
+Suppose
+
+                         ˆ
+                     E[log(Y ) ∣ X] = 3.20 + 0.05X.
+
+
+Find the multiplicative change in the geometric mean response when X
+increases from 4 to 10.
+
+Solution
+
+                            Δx = 10 − 4 = 6.
+
+
+                          Δ = 0.05(6) = 0.30.
+
+
+Therefore,
+                                   0.30
+                           R = e          ≈ 1.350.
+
+
+The geometric mean response increases by approximately
+
+                       100(1.350 − 1)% = 35.0%.
+
+
+
+                                                                       137 / 211
+Practice Question 2
+Suppose
+
+                          ˆ
+                      E[log(Y ) ∣ X] = 5.4 − 0.04X.
+
+
+Find the percentage change associated with increasing X by 5 units.
+
+
+
+
+                                                                      138 / 211
+Solution
+
+                        Δ = −0.04(5) = −0.20.
+
+
+Thus,
+                                   −0.20
+                           R = e           ≈ 0.819.
+
+
+Therefore,
+
+                      100(0.819 − 1)% ≈ −18.1%.
+
+
+So the geometric mean response decreases by approximately 18.1%.
+
+
+
+
+                                                                   139 / 211
+Log-Log Regression
+Suppose
+
+                        μlog(Y )∣log(X) = β0 + β1 log(X).
+
+
+
+Consider changing X from x1 to x2 .
+
+The change in the mean log response is
+
+                          Δ = β1 [log(x2 ) − log(x1 )] .
+
+
+Using the log-ratio identity,
+
+                                                    x2
+                                Δ = β1 log(                  ).
+                                                    x1
+
+
+
+Exponentiating,
+
+                                                        β1
+                                               x2
+                                     Δ
+                                 e       = (        )        .
+                                               x1
+
+
+                                                                  140 / 211
+Thus the corresponding geometric-mean response is multiplied by
+                                             β1
+                                    x2
+                                (        )        .
+                                    x1
+
+
+
+
+                                                                  141 / 211
+Log-Log Regression and Percentage Interpretation
+In a log-log model, β1 is an elasticity.
+
+For a small percentage change in X,
+
+                    1% increase in X ≈ β1 % change in Y .
+
+
+
+For a large change, use the exact multiplicative formula
+                                                    β1
+                                           x2
+                                     (          )        .
+                                           x1
+
+
+Do not rely on the small-change approximation when X changes
+substantially.
+
+
+
+
+                                                               142 / 211
+Example: Large Change in X in a Log-Log Model
+Suppose
+
+                    μ̂                    = 2.908 + 0.458 log(X).
+                         log(Y )∣log(X)
+
+
+
+
+If X changes from 15 to 75, then
+                                            x2
+                                                  = 5.
+                                            x1
+
+
+The change in fitted mean log response is
+
+                                          0.458 log(5).
+
+
+The multiplicative change on the original scale is
+
+                                                 0.458
+                                             5           .
+
+
+
+Therefore, the original-scale geometric mean response is multiplied by 50.458 .
+
+
+
+
+                                                                             143 / 211
+The percentage change is
+
+                                       0.458
+                              100 (5           − 1) %.
+
+
+
+This is the correct exact interpretation for a large change.
+
+
+
+
+                                                               144 / 211
+Reading Regression Output
+Typical regression output provides:
+
+    coefficient estimates;
+    standard errors;
+    t statistics;
+    coefficient P -values;
+    residual standard error or MSE;
+    ANOVA information;
+    model F statistic;
+    residual degrees of freedom;
+    R and adjusted R .
+      2                 2
+
+
+
+
+Students should be able to connect each quantity to the appropriate formula
+and hypothesis.
+
+
+
+
+                                                                          145 / 211
+Coefficient Table Relationships
+For a coefficient bj ,
+
+                                         bj
+                                 t =
+                                       SE(bj )
+
+
+
+when testing
+
+                                 H0 : βj = 0.
+
+
+Thus, if two of the three quantities are known, the third can often be
+recovered.
+
+For example,
+
+                                              |bj |
+                               SE(bj ) =              .
+                                              |t|
+
+
+
+
+                                                                         146 / 211
+R-Squared
+The coefficient of determination is
+
+                              2
+                                      SSR           SSE
+                          R       =         = 1 −         .
+                                      SST           SST
+
+
+It represents the proportion of sample variation in Y explained by the fitted
+regression model.
+
+A high R2 does not by itself establish:
+
+    causation;
+    good model assumptions;
+    useful extrapolation;
+    absence of influential observations.
+
+
+
+
+                                                                                147 / 211
+Simple Linear Regression and Correlation
+In simple linear regression with one quantitative explanatory variable,
+regression and correlation are closely connected.
+
+Suppose
+
+                            Yi = β 0 + β 1 X i + ε i .
+
+
+Let r denote the sample Pearson correlation coefficient.
+
+
+
+
+                                                                          148 / 211
+                                     2
+Relationship Between R and Correlation
+For simple linear regression with an intercept,
+
+                                       2      2
+                                   R       = r .
+
+
+Thus,
+
+                                                  2
+                                  |r| = √R .
+
+
+
+Because R2 does not contain direction, use the sign of the fitted slope:
+
+                                                      2
+                              r = sign(b1 )√R .
+
+
+
+
+                                                                           149 / 211
+Example: Recovering r from R-Squared
+If
+                                        2
+                                    R       = 0.64
+
+
+and the fitted slope is positive,
+
+                              r = +√0.64 = 0.80.
+
+
+If the slope is negative,
+
+                             r = −√0.64 = −0.80.
+
+
+
+
+                                                     150 / 211
+                    2
+Recovering R from the ANOVA Table
+Recall
+
+                                    2
+                                            SSR
+                                R       =         .
+                                            SST
+
+
+Since
+
+                        SST = SSR + SSE,
+
+
+we can also write
+
+                            2
+                                            SSR
+                        R       =                     .
+                                    SSR + SSE
+
+
+
+
+                                                          151 / 211
+                     2
+Recovering R from F in Simple Linear Regression
+For simple linear regression,
+
+                                 dfRegression = 1
+
+
+and
+
+                                  dfE = n − 2.
+
+
+The overall regression statistic is
+
+                                           SSR
+                              F =                        .
+                                      SSE/(n − 2)
+
+
+
+Using the relationship between R2 , SSR, and SSE ,
+
+                                           2
+                                       R
+                              F =                  (n − 2).
+                                               2
+                                      1 − R
+
+
+
+
+                                                              152 / 211
+Solving for R2 gives
+
+                           2
+                                      F
+                       R       =               .
+                                   F + n − 2
+
+
+
+
+                                                   153 / 211
+                               2
+Example: Finding R from F
+Suppose
+
+                                     F = 8.423
+
+
+and
+
+                                      n = 50.
+
+
+Then
+
+                                     8.423
+                           2
+                       R       =                ≈ 0.1493.
+                                   8.423 + 48
+
+
+So approximately 14.9% of the sample variability in the response is accounted
+for by the fitted simple linear regression.
+
+
+
+
+                                                                           154 / 211
+Correlation Test and Regression Slope Test
+The regression slope test is
+
+                                  H 0 : β1 = 0
+
+
+versus
+
+                                  Ha : β1 ≠ 0.
+
+
+The Pearson correlation test is
+
+                                  H0 : ρ = 0
+
+
+versus
+
+                                  Ha : ρ ≠ 0.
+
+
+Under the usual simple linear regression assumptions, these tests are
+equivalent and produce the same two-sided P -value.
+
+
+
+
+                                                                        155 / 211
+t Statistic for Correlation
+The correlation test statistic is
+
+                                          r√n − 2
+                                    t =                .
+                                                   2
+                                          √1 − r
+
+
+
+Under
+
+                                     H0 : ρ = 0,
+
+
+
+                                      T ∼ tn−2 .
+
+
+
+
+                                                           156 / 211
+Relationship Between the Regression t-Test and F-Test
+For simple linear regression, the overall regression F -test has one numerator
+degree of freedom.
+
+Therefore,
+
+                                            2
+                                       F = t .
+
+
+Hence the following two-sided tests are equivalent:
+
+    regression ANOVA F -test;
+    regression t-test for the slope;
+    Pearson correlation t-test.
+
+
+
+
+                                                                            157 / 211
+Directional Alternatives
+The overall regression F -test is nondirectional.
+
+It tests
+
+                                   H 0 : β1 = 0
+
+
+versus
+
+                                   Ha : β1 ≠ 0.
+
+
+If the scientific alternative is
+
+                                   H a : β1 > 0
+
+
+or
+
+                                   Ha : β1 < 0,
+
+
+use the corresponding one-sided regression t-test.
+
+
+
+
+                                                     158 / 211
+Example: Positive Regression Relationship
+Suppose
+
+                         b1 = 1.790
+
+
+and
+
+                    SE(b1 ) = 0.230.
+
+
+Then
+
+                         1.790
+                   t =           ≈ 7.783.
+                         0.230
+
+
+If
+
+                          n = 8,
+
+
+then
+
+                    df = 8 − 2 = 6.
+
+
+
+
+                                            159 / 211
+For
+
+                               Ha : β1 > 0,
+
+
+the P -value is
+
+                              P (T6 ≥ 7.783).
+
+
+The corresponding two-sided regression ANOVA statistic is
+                                     2
+                             F = t       ≈ 60.57.
+
+
+
+
+                                                            160 / 211
+Fast Strategy: Correlation from Regression Output
+When asked for r from simple regression output:
+
+ 1. Locate R2 .
+ 2. Calculate
+
+                                              2
+                                    |r| = √R .
+
+
+ 3. Use the slope sign to determine the sign of r.
+ 4. State
+
+                                                     2
+                                r = sign(b1 )√R .
+
+
+When testing correlation:
+
+ 1. State
+
+                                    H0 : ρ = 0.
+
+
+
+
+                                                         161 / 211
+2 State the appropriate alternative.
+
+3 Use
+
+                                       r√n − 2
+                                t =                 .
+                                                2
+                                       √1 − r
+
+
+4 Use
+
+                                 df = n − 2.
+
+
+
+
+                                                        162 / 211
+Common Mistakes: Correlation and Regression
+  Writing r = √R2 without checking the slope sign.
+  Applying R2 = r2 to multiple regression.
+  Forgetting that simple-regression and correlation tests use df = n − 2.
+  Using an overall F -test for a directional alternative.
+
+
+
+
+                                                                            163 / 211
+Practice Question 3
+A simple linear regression has
+                                       2
+                                   R       = 0.81
+
+
+and a negative fitted slope.
+
+Find r.
+
+Solution
+
+                               |r| = √0.81 = 0.90.
+
+
+Because the slope is negative,
+
+                                   r = −0.90.
+
+
+
+
+                                                     164 / 211
+Practice Question 4
+A simple linear regression has
+
+                                          n = 30
+
+
+and
+
+                                      F = 12.
+
+
+Find R2 .
+
+Solution
+
+                                              12
+                              2
+                          R       =                = 0.30.
+                                      12 + 28
+
+
+Thus,
+
+                                          2
+                                      R       = 0.30.
+
+
+
+
+                                                             165 / 211
+Practice Question 5
+In a simple linear regression, the slope test gives
+
+                                       t = −3.2.
+
+
+Find the corresponding overall regression F statistic.
+
+Solution
+
+                                  2              2
+                          F = t       = (−3.2)       = 10.24.
+
+
+Therefore,
+
+                                      F = 10.24.
+
+
+
+
+                                                                166 / 211
+Formula Summary
+Log-Linear Regression
+
+                            log(Y ) = β0 + β1 X.
+
+
+Change from x1 to x2 :
+
+                                       β1 (x2 −x1 )
+                                   e                    .
+
+
+Percentage change:
+
+                                   β1 (x2 −x1 )
+                          100 [e                    − 1] %.
+
+
+
+
+Back-transformed fitted value:
+
+                                        b0 +b1 x0
+                                    e               .
+
+
+
+
+                                                              167 / 211
+Simple Linear Regression and Correlation
+                                                2      2
+                                            R       = r .
+
+
+                                                                    2
+                                r = sign(b1 )√R .
+
+
+
+
+                                            2
+                                                     SSR
+                                        R       =           .
+                                                     SST
+
+
+For simple linear regression,
+
+                                    2
+                                                      F
+                                R       =                               .
+                                                F + n − 2
+
+
+Correlation test statistic:
+
+                                                r√n − 2
+                                 t =                            .
+                                                            2
+                                                √1 − r
+
+
+
+
+                                                                            168 / 211
+Reference distribution:
+
+                                T ∼ tn−2 .
+
+
+
+For simple linear regression,
+
+                                       2
+                                 F = t .
+
+
+
+
+                                             169 / 211
+Adjusted R-Squared
+Adjusted R2 accounts for the number of predictors.
+
+Unlike ordinary R2 , it can decrease when unnecessary predictors are added.
+
+It is useful descriptively, but formal comparison of nested models should use
+the appropriate inferential procedure when hypothesis testing is required.
+
+
+
+
+                                                                            170 / 211
+Extrapolation
+Prediction outside the range of observed predictor values is called
+extrapolation.
+
+Regression relationships that hold within the observed range may not
+continue outside it.
+
+Therefore, predictions far beyond the observed data should be treated
+cautiously.
+
+
+
+
+                                                                        171 / 211
+Association Versus Causation in Regression
+A statistically significant regression coefficient indicates evidence of
+association under the model.
+
+It does not automatically imply causation.
+
+Causal interpretation depends on study design and assumptions about
+confounding, randomization, and other sources of bias.
+
+
+
+
+                                                                           172 / 211
+Complete Workflow: Single Regression Coefficient
+To test one regression coefficient:
+
+ 1. Identify the parameter βj .
+ 2. State
+
+                                      H0 : βj = 0.
+
+
+ 3. Choose the appropriate alternative:
+
+                     βj ≠ 0,          βj > 0,         or   βj < 0.
+
+
+ 4. Obtain bj and SE(bj ).
+ 5. Calculate
+
+                                                bj
+                                      t =             .
+                                            SE(bj )
+
+
+ 6. Determine
+
+                                      dfE = n − q.
+
+
+
+                                                                     173 / 211
+7 State
+
+                                   T ∼ tdf
+                                             E
+
+
+
+
+under H0 .
+
+8 Obtain the P -value.
+
+9 Compare the P -value with α.
+
+10 State the conclusion in context and include "after accounting for" the
+appropriate predictors.
+
+
+
+
+                                                                            174 / 211
+Complete Workflow: Extra-Sum-of-Squares Regression
+Test
+ 1. Translate the research question into coefficients.
+ 2. Write the full model.
+ 3. Write
+
+                          H0 : tested coefficients = 0.
+
+
+ 4. Write the reduced model implied by H0 .
+ 5. Verify that the models are nested.
+ 6. Obtain SSER and SSEF .
+ 7. Obtain dfR and dfF .
+ 8. Calculate
+
+                           SSextra = SSER − SSEF .
+
+
+ 9. Calculate
+
+                              dfextra = dfR − dfF .
+
+
+
+
+                                                          175 / 211
+10 Calculate
+
+                          (SSER − SSEF )/(dfR − dfF )
+                    F =                                 .
+                                    SSEF /dfF
+
+
+11 State
+
+                               F ∼ Fdf
+                                         R −dfF ,dfF
+
+
+
+
+under H0 .
+
+12 Obtain the P -value.
+
+13 Make the statistical decision.
+
+14 State the conclusion in plain English.
+
+
+
+
+                                                            176 / 211
+Common Mistakes
+Mistake 1: Ignoring "After Accounting For"
+
+If the question asks about X1 after accounting for X2 , X2 must remain in
+both the reduced and full models.
+
+Mistake 2: Interpreting a Main Effect as Constant When Interactions Are
+Present
+
+With an interaction, the effect of one variable may depend on another.
+
+Mistake 3: Forgetting the Reference Category
+
+With k categories and an intercept, use k − 1 indicator variables.
+
+Mistake 4: Using a t-Test for Several Coefficients Simultaneously
+
+Use an Extra-Sum-of-Squares F -test when testing multiple coefficients jointly.
+
+Mistake 5: Confusing a Mean-Response CI with a Prediction Interval
+
+A prediction interval is for an individual future response and is wider.     177 / 211
+Mistake 6: Using SE(fit) Alone for a Prediction Interval
+
+Use
+
+                                         2         2
+                              √SE(fit)       + s .
+
+
+
+
+Mistake 7: Forgetting the Full-Model MSE in a Partial F-Test
+
+The denominator is
+
+                                         SSEF
+                              M SEF =                  .
+                                             dfF
+
+
+
+Mistake 8: Confusing SSR and SSE
+
+SSR   is explained regression variation; SSE is residual variation.
+
+Mistake 9: Claiming Causation from a Significant Regression
+
+Regression significance alone establishes association, not causation.
+
+
+
+                                                                        178 / 211
+Mistake 10: Using a Small-Percentage Approximation for a Large Log-Log
+Change
+
+For a large change, use
+                                            β1
+                                   x2
+                               (        )        .
+                                   x1
+
+
+
+
+                                                                    179 / 211
+Problem 1: Additive Multiple Regression
+Suppose the fitted model is
+
+         ˆ = 120 − 0.80Y ear + 18Rating + 35F ord + 20H anks,
+         Y
+
+
+where Other is the reference actor category.
+
+Assume
+
+                                 dfE = 16.
+
+
+
+Questions
+
+ 1. Interpret the coefficient of Rating.
+ 2. What is the estimated Ford-Other difference?
+ 3. What is the estimated Hanks-Other difference?
+ 4. What is the estimated Ford-Hanks difference?
+ 5. If SE(bF ord ) = 12, construct the general form of a 95% confidence
+    interval for the Ford-Other population mean difference.
+
+
+
+                                                                          180 / 211
+Solution
+
+The Rating coefficient is 18.
+
+Holding Year and Actor fixed, a one-unit increase in Rating is associated with
+an estimated increase of 18 response units in the mean response.
+
+Ford versus Other is
+
+                                        35.
+
+
+Hanks versus Other is
+
+                                        20.
+
+
+Ford versus Hanks is
+
+                                 35 − 20 = 15.
+
+
+The Ford-Other confidence interval is
+
+                                35 ± t0.025,16 (12).
+
+
+
+
+                                                                             181 / 211
+Problem 2: Interaction Interpretation
+Suppose
+
+             μ(Y ∣ X, Group) = β0 + β1 X + β2 G + β3 XG,
+
+
+where G = 1 for Group A and G = 0 for Group B.
+
+Questions
+
+ 1. Write the regression line for Group B.
+ 2. Write the regression line for Group A.
+ 3. Give the slope for each group.
+ 4. Give the Group A minus Group B difference at X = x.
+ 5. State hypotheses for testing whether the relationship between X and Y
+    depends on group.
+
+
+
+
+                                                                            182 / 211
+Solution
+
+For Group B,
+
+                          G = 0,
+
+
+so
+
+                     μB = β0 + β1 X.
+
+
+For Group A,
+
+                          G = 1,
+
+
+so
+
+               μA = (β0 + β2 ) + (β1 + β3 )X.
+
+
+
+
+                                                183 / 211
+The slopes are
+
+                                         β1
+
+
+for Group B and
+
+                                       β1 + β3
+
+
+for Group A.
+
+The group difference at X = x is
+
+                             μA − μB = β2 + β3 x.
+
+
+
+To test whether the slopes differ,
+
+                                     H 0 : β3 = 0
+
+
+versus
+
+                                     Ha : β3 ≠ 0.
+
+
+
+
+                                                    184 / 211
+Problem 3: Prediction Interval
+Suppose a fitted model gives
+
+                                  y
+                                  ^       = 150,
+                                      0
+
+
+
+                                SE(fit) = 4,
+
+
+                                M SE = 25,
+
+
+and
+
+                                 dfE = 20.
+
+
+Construct the general form of a 90% prediction interval.
+
+
+
+
+                                                           185 / 211
+Solution
+
+First,
+
+                                s = √25 = 5.
+
+
+The prediction standard error is
+
+                                        2         2
+                         SEpred = √4        + 5       = √41.
+
+
+
+Therefore,
+
+                              150 ± t0.05,20 √41.
+
+
+
+This is an interval for one future individual response at the specified predictor
+values.
+
+A confidence interval for the mean response would instead use
+
+                               150 ± t0.05,20 (4),
+
+
+which is narrower.
+
+
+
+                                                                              186 / 211
+Problem 4: Testing a Single Coefficient
+Suppose an additive regression model contains Year, Rating, Ford, and Hanks.
+
+The estimated Year coefficient is
+
+                                    b1 = −2.4
+
+
+with
+
+                               SE(b1 ) = 0.90.
+
+
+There are n = 21 observations and five estimated parameters including the
+intercept.
+
+Test whether mean response has a negative association with Year after
+accounting for the other predictors.
+
+
+
+
+                                                                            187 / 211
+Solution
+
+The hypotheses are
+
+                                 H 0 : β1 = 0
+
+
+versus
+
+                                 Ha : β1 < 0.
+
+
+The test statistic is
+
+                                 −2.4
+                           t =          ≈ −2.667.
+                                 0.90
+
+
+The residual degrees of freedom are
+
+                           dfE = 21 − 5 = 16.
+
+
+Under H0 ,
+
+                                   T ∼ t16 .
+
+
+
+
+                                                    188 / 211
+The one-sided P -value is
+
+                             P (T16 ≤ −2.667).
+
+
+A sufficiently small P -value provides evidence that mean response decreases
+with Year after accounting for Rating and Actor.
+
+
+
+
+                                                                          189 / 211
+Problem 5: Partial F-Test
+Suppose the full model is
+
+          μF = β0 + β1 Y ear + β2 Rating + β3 F ord + β4 H anks,
+
+
+and the research question asks whether Year and Rating contribute after
+accounting for Actor.
+
+Suppose
+
+                               SSER = 520,
+
+
+                               SSEF = 360,
+
+
+                                 dfR = 18,
+
+
+and
+
+                                 dfF = 16.
+
+
+
+
+                                                                          190 / 211
+Solution
+
+The hypotheses are
+
+                                H 0 : β1 = β2 = 0
+
+
+versus
+
+                       Ha : at least one of β1 , β2 ≠ 0.
+
+
+The reduced model is
+
+                       μR = β0 + β3 F ord + β4 H anks.
+
+
+The extra sum of squares is
+
+                         SSextra = 520 − 360 = 160.
+
+
+The extra degrees of freedom are
+
+                                  18 − 16 = 2.
+
+
+Thus,
+
+                                           160
+                              M Sextra =         = 80.
+                                           2
+
+                                                           191 / 211
+The full-model MSE is
+
+                                          360
+                            M SEF =             = 22.5.
+                                          16
+
+
+Therefore,
+
+                                     80
+                             F =             ≈ 3.556.
+                                    22.5
+
+
+Under H0 ,
+
+                                   F ∼ F2,16 .
+
+
+
+The P -value is the upper-tail probability
+
+                               P (F2,16 ≥ 3.556).
+
+
+
+
+                                                          192 / 211
+Problem 6: Three-Way Interaction
+Consider
+
+   μ = β0 + β1 Y ear + β2 Rating + β3 F ord + β4 H anks
+
+           + β5 Y ear × Rating + β6 Y ear × F ord + β7 Y ear × H anks
+
+           + β8 Rating × F ord + β9 Rating × H anks
+
+           + β10 Y ear × Rating × F ord + β11 Y ear × Rating × H anks.
+
+
+
+Questions
+
+ 1. What is the effect of Rating for Other films at Year = y?
+ 2. What is the effect of Rating for Ford films at Year = y?
+ 3. What is the Ford-Other difference at Year = y and Rating = r?
+ 4. State a joint null hypothesis for testing whether the Year relationship
+    depends on Actor after accounting for Rating.
+
+
+
+
+                                                                              193 / 211
+Solution
+
+For Other,
+
+                             Rating effect = β2 + β5 y.
+
+
+
+For Ford,
+
+                    Rating effect = β2 + β5 y + β8 + β10 y.
+
+
+
+Ford minus Other is
+
+                             β3 + β6 y + β8 r + β10 yr.
+
+
+
+A joint null hypothesis is
+
+                        H0 : β6 = β7 = β10 = β11 = 0.
+
+
+
+The alternative is that at least one of these coefficients is nonzero.
+
+
+
+
+                                                                         194 / 211
+Problem 7: Log-Log Regression
+Suppose
+
+                    μ̂                    = 2.5 + 0.60 log(X).
+                         log(Y )∣log(X)
+
+
+
+
+Estimate the multiplicative change in the geometric mean response when X
+increases from 20 to 80.
+
+
+
+
+                                                                           195 / 211
+Solution
+
+The predictor changes by a factor of
+
+                                    80
+                                            = 4.
+                                    20
+
+
+Therefore, the response is multiplied by
+
+                                           0.60
+                                       4          .
+
+
+The corresponding percentage change is
+
+                                       0.60
+                               100(4          − 1)%.
+
+
+
+This is an exact multiplicative interpretation.
+
+
+
+
+                                                       196 / 211
+Practice Questions
+Question 1
+
+Explain the difference between the interpretations of β1 in simple regression
+and multiple regression.
+
+Question 2
+
+A categorical predictor has five levels. How many indicator variables are
+needed when the model contains an intercept?
+
+Question 3
+
+In a model with three actor categories, Other is the reference category. The
+coefficients for Ford and Hanks are 30 and 18. Find Ford minus Hanks.
+
+
+
+
+                                                                               197 / 211
+Question 4
+
+Consider
+
+                        μ = β0 + β1 X + β2 G + β3 XG.
+
+
+Find the effect of X when G = 0 and when G = 1.
+
+Question 5
+
+Explain why β2 by itself is not generally the overall effect of G in the
+preceding interaction model.
+
+Question 6
+
+A regression model has n = 50 observations and q = 7 estimated parameters
+including the intercept. What are the residual degrees of freedom?
+
+Question 7
+
+State the test statistic and reference distribution for testing
+
+                                   H0 : β4 = 0.
+
+
+
+                                                                           198 / 211
+Question 8
+
+Explain when a partial F -test should be used instead of a single-coefficient t-
+test.
+
+Question 9
+
+Write full and reduced models to test whether X1 and X2 contribute after
+accounting for X3 and X4 .
+
+Question 10
+
+Why is SSEF ≤ SSER for nested regression models?
+
+Question 11
+
+Explain the difference between SE(fit) and
+
+                                          2      2
+                               √SE(fit)       + s .
+
+
+
+
+                                                                               199 / 211
+Question 12
+
+Why is a prediction interval wider than a confidence interval for the mean
+response?
+
+Question 13
+
+In a log-log regression with slope 0.7, what is the exact multiplicative
+response change when X doubles?
+
+Question 14
+
+Why should a statistically significant regression coefficient not automatically
+be interpreted causally?
+
+Question 15
+
+What residual-plot patterns might indicate nonlinearity or nonconstant
+variance?
+
+
+
+
+                                                                              200 / 211
+Formula Summary
+Multiple Regression Model
+
+                      μ = β0 + β1 X 1 + ⋯ + βp X p .
+
+
+
+Single-Coefficient Test
+
+                                     bj − βj,0
+                               t =               .
+                                     SE(bj )
+
+
+
+Confidence Interval for a Coefficient
+
+                            bj ± tα/2,df SE(bj ).
+                                        E
+
+
+
+
+Residual Degrees of Freedom
+
+                               dfE = n − q,
+
+
+where q is the number of estimated parameters including the intercept.
+
+                                                                         201 / 211
+Regression Decomposition
+
+                            SST = SSR + SSE.
+
+
+
+Mean Square Error
+
+                                       SSE
+                              M SE =         .
+                                       dfE
+
+
+
+Residual Standard Deviation
+
+                               s = √M SE.
+
+
+
+Overall Regression F-Test
+
+                                   SSR/p
+                        F =                      .
+                               SSE/(n − p − 1)
+
+
+
+Extra-Sum-of-Squares F-Test
+
+                       (SSER − SSEF )/(dfR − dfF )
+                 F =                                 .
+                                 SSEF /dfF
+
+                                                         202 / 211
+Mean-Response Confidence Interval
+
+                          y
+                          ^       ± tα/2,df SE(fit).
+                              0                E
+
+
+
+
+Individual Prediction Interval
+
+                                                            2      2
+                      ^ ± tα/2,df √SE(fit)
+                      y                                         + s .
+                        0             E
+
+
+
+
+Log-Log Exact Multiplicative Change
+
+                                                   β1
+                                          x2
+                                    (          )        .
+                                          x1
+
+
+
+
+                                                                        203 / 211
+Final Decision Framework
+When faced with a regression question, first identify what is being asked.
+
+One coefficient?
+
+Use a regression t-test or coefficient confidence interval.
+
+Several coefficients simultaneously?
+
+Use an Extra-Sum-of-Squares F -test.
+
+Any regression effects at all?
+
+Use the overall regression ANOVA F -test.
+
+Comparison between categories?
+
+Translate indicator coding carefully and form the appropriate coefficient or
+linear combination.
+
+
+
+
+                                                                               204 / 211
+Interactions present?
+
+Do not interpret main-effect coefficients in isolation. Derive the requested
+conditional effect.
+
+Mean response at specified predictors?
+
+Use a confidence interval for the mean response.
+
+One future observation?
+
+Use a prediction interval.
+
+Log-transformed model?
+
+Determine whether the fitted comparison is additive on the log scale and
+multiplicative on the original scale.
+
+
+
+
+                                                                               205 / 211
+Final Summary
+Multiple regression models the conditional population mean using several
+explanatory variables:
+
+                         μ = β0 + β1 X 1 + ⋯ + βp X p .
+
+
+A coefficient is interpreted conditionally, holding the other predictors fixed.
+
+Categorical variables are represented using indicator variables, with one
+category serving as the reference category.
+
+Interactions mean that the effect of one predictor depends on another
+predictor. With interactions present, effects should be derived from the
+complete model rather than read from a single main-effect coefficient.
+
+A single coefficient is tested using
+
+                                        bj − βj,0
+                                  t =               ,
+                                        SE(bj )
+
+
+whereas several coefficients are tested simultaneously using an Extra-Sum-of-
+Squares F -test.
+                                                                                  206 / 211
+A confidence interval for a mean response and a prediction interval for an
+individual response answer different questions, with the prediction interval
+incorporating both uncertainty in the fitted mean and individual residual
+variation.
+
+Finally, regression questions are often tests of translation:
+
+            research question → model → parameters
+
+            → statistical procedure → contextual conclusion.
+
+
+
+Mastering that translation is the key to solving both routine and challenging
+regression problems.
+
+
+
+
+                                                                                207 / 211
+Mean Response versus Individual Prediction
+
+Mean-response confidence interval:
+
+                            ^ ± tα/2,df SE(Fit).
+                            y 0         E
+
+
+
+
+Individual prediction interval:
+
+                                                2      2
+                       ^ ± tα/2,df √SE(Fit)
+                       y                            + s .
+                         0         E
+
+
+
+
+The prediction interval is wider because it includes individual residual
+variation.
+
+
+
+
+                                                                           208 / 211
+Interaction Construction
+
+For quantitative predictors,
+
+                               I nteraction = X1 X2 .
+
+
+
+For indicator variables, use the same multiplication of their 0/1 values.
+
+
+
+
+                                                                            209 / 211
+Normality Requirements
+
+The quantity assumed approximately Normal depends on the procedure:
+
+    paired t: paired differences;
+    ANOVA: errors within groups or cells;
+    regression: conditional errors given predictors.
+
+Predictors themselves need not be Normal.
+
+
+
+
+                                                                      210 / 211
+Hierarchical Interaction Testing
+
+When a predictor appears in interactions, determine the full effect from all
+relevant terms.
+
+For
+
+                       μ = β0 + β1 X + β2 Z + β3 XZ,
+
+
+the effect of X is
+
+                                  β1 + β3 Z.
+
+
+Testing whether the effect depends on Z uses
+
+                                 H0 : β3 = 0,
+
+
+whereas testing whether X has any effect uses
+
+                              H0 : β1 = β3 = 0.
+
+
+This distinction is essential for solving more challenging regression questions
+involving interactions.
+
+
+
+                                                                               211 / 211
+
