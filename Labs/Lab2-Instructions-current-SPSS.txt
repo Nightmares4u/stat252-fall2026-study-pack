@@ -1,0 +1,264 @@
+                                  LAB 2 INSTRUCTIONS
+                             ONE-WAY ANALYSIS OF VARIANCE
+The One-Way ANOVA procedure in SPSS performs a one-way analysis of variance for a numerical dependent
+variable via a single categorical independent variable. The one-way analysis of variance F-test is used to test the
+hypothesis that several group means are equal. The F-test, even if successful in rejecting the hypothesis, is not able
+to tell which means are different from which other means. This analysis can be conducted by a priori contrasts (set
+up before running the experiment) and post hoc tests run after the experiment. Analysis of variance is usually
+abbreviated as ANOVA.
+
+We will demonstrate the one-way ANOVA tool using a simple example.
+
+Example: An environmental scientist monitors the amount of contaminants present in the output of smokestacks
+from three steel mills. The amount of contaminant is measured at ten randomly selected times at each factory. The
+measurements for each factory were made in the order provided in the data file. You will use analysis of variance to
+determine whether the factories produce significantly different mean levels of contaminants. You will also
+determine which means are different from which other means.
+
+This dataset is available in the Data link located in the Lab 2 tab display in the Labs section on eClass. Download
+the data to your workstation or home computer.
+
+The following is a description of the variables in the data file:
+
+Column            Variable                     Description of Variable
+
+1                 AMOUNT                       Amount of air contaminants,
+2                 FACTORY                      Factory number (1, 2, or 3),
+3                 FACTORYTEXT                  Factory number (in “text” or “String” format)
+
+1. Checking the Assumptions
+
+The ANOVA inferences are valid under the assumption that the populations of interest are normal, observations are
+independent within and between groups, and the populations have equal standard deviations.
+
+Of the all assumptions, independence is the most crucial. If this assumption is violated, the inferences based on
+ANOVA are invalid. The independence assumption means that there is no association between the observations in
+the different groups and between the observations in the same group. In order to test independence, it is
+recommended to obtain a plot of the response variable versus the order in which the observations were obtained. If a
+pattern emerges, it is likely that the requirement is violated.
+
+The normality assumption in ANOVA can be checked by obtaining histograms or normal probability plots for each
+of the groups. The analysis of variance is not heavily dependent on the normality assumption; ANOVA is robust to
+minor departures from normality. There is no reason for concern as long as the data are not extremely skewed. It is
+worth mentioning that the ANOVA F-test is especially resistant to departures from normality when the sample sizes
+are equal, which holds for our data. In general, extremely skewed distributions with different sample sizes may
+make the outcome of the F-test invalid. In general, with small sample sizes of 10 or fewer observations, it is quite
+difficult to check distributional assumptions like normality.
+
+The assumption of equal standard deviations is crucial but not critical. If the number of observations in each group
+is the same (which is the case for our data), inferences about means assuming a common variance are not seriously
+affected by unequal population variances. The assumption of equal standard deviations (variances) can be checked
+by examining the spread of the observations in the boxplots.
+
+The assumption of equal standard deviations can also be verified with one of several available tests specifically
+designed for this purpose. However, they all are based on the assumption of normality and share lack of robustness
+against non-normality. Levene's Test, already discussed in the Lab 1 Instructions, is least affected by non-normality.
+The null hypothesis for Levene’s Test is that the variances are homogeneous (identical). A high p-value for
+Levene’s Test indicates that the data supports the assumption of equal variances.
+As ANOVA procedures are not extremely sensitive to unequal standard deviations, it is not necessary to carry out a
+formal test of equality of standard deviations as a preliminary to the ANOVA procedrues. Instead, the spread of
+observations in the boxplots can be examined and the following rule of thumb may be used: If the ratio of the
+largest sample standard deviation to the smallest sample standard deviation is less than 2, the assumption of equal
+standard deviations is plausible.
+
+As a preliminary step in checking the assumptions of normality and equal standard deviations, we may obtain side-
+by-side boxplots. In case the boxplot shows that the distributions are extremely skewed with very unequal spread,
+further analysis with Q-Q plots may not be necessary.
+
+The Explore procedure in SPSS allows you to obtain the summary statistics (to check the ratio of the largest and
+smallest standard deviations), side-by-side boxplots for the data (to check the assumption of equal standard
+deviations and to check for any substantial departures from the normality assumption), and normality plots for the
+three groups. The procedure also allows you to carry out Levene’s Test.
+
+Click on Analyze in the main menu, Descriptive Statistics in the pull-down menu, and on Explore. Move the
+Amount variable in the variables list in the left panel to the Dependent List and the Factory variable to the Factor
+List. Click on the Statistics… button and check the first two options (M-estimators will provide Levene’s Test
+output). Click on the Plots… button and fill out its dialog box (on the right) as follows.
+
+
+
+
+Click on Continue (on the middle and right dialog boxes) and, finally, OK (on the left dialog box). The Explore
+output is obtained. One of the items in the SPSS output is the side-by-side boxplot shown below.
+
+
+
+
+The boxplots shown above do not indicate that any of the three distributions might be extremely skewed. In order to
+get a better insight into the normality assumption for the three distributions, we will obtain Q-Q normality plots for
+the three factories.
+In each of the above three Q-Q plots, most of the points lie close to a straight line, indicating that the normality
+assumption is not violated. Note that one or two points slightly separated from the linear pattern of the remaining
+observations do not provide evidence against normality. It is worthy to emphasize that small sample sizes do not
+allow us to make strong claims about normality for the data.
+
+Summarizing, given lack of evidence for non-normality observed in the above three Q-Q plots, we do expect that
+the conclusions about equal standard deviations obtained with the Levene’s Test should be valid.
+The output for the Leven’s test obtained with the Explore procedure is displayed below.
+
+
+
+
+For this data, Levene’s Test shows a high p-value as the test statistic (2.132) gives a p-value (Sig. = 0.138) that
+indicates the null hypothesis cannot be rejected; that is, the data does not reject the assumption of equal variances.
+
+Notice also from the summaries provided in the output generated by Explore that the ratio of the largest and the
+smallest standard deviations is 12.120/6.093 < 2, which also supports the assumption of equal standard deviations
+(variances).
+
+2. One-Way ANOVA
+
+Suppose we wish to determine whether the three factories produce considerably different mean levels of
+contaminants. As there is no evidence that the assumptions of normality or equal standard deviations are violated
+for our data, we may apply One-way ANOVA procedure in SPSS to check for the differences.
+
+Testing the null hypothesis in ANOVA is formulated as a problem of comparing two models, the full model and the
+reduced model. The full model assumes potentially different means for each group: μ1, μ2, and μ3. The reduced
+model assumes that the null hypothesis of equal means is true (μ1 = μ2 = μ3 = μ). To determine which of the two
+models is more plausible given the data, we compare the sum of squares of residuals for the full and reduced
+models. Large differences in the size of residuals from the two models supply evidence against the reduced model
+of equal means and in favour of the full model with different means. The value of the F-statistic is obtained by
+comparing the change in the residual sum of squares for the full and reduced models (divided by the corresponding
+change in degrees of freedom) and the estimate of the variance based on the full model. The larger the F-statistic,
+the stronger the evidence against the null hypothesis of equal population means.
+
+To access one-way ANOVA in SPSS, click on Analyze in the main menu bar, and then on the Compare Means
+option from the pull-down menu, and on One-Way ANOVA. Fill out the dialog box as follows. Select the variable
+whose mean you want to test (Amount) and move it into the Dependent List box. You can move more than one
+variable into the Dependent List to test them all across the same set of groups. Now select the variable whose values
+define the groups (Factory) and move it into the Factor box. At this point, please do not click on either Contrasts…
+or Post Hoc… tabs (the options will be discussed later). Click the Options… button. Check the Homogeneity of
+variance test to confirm the Levene’s Test output from earlier.
+
+
+
+
+The output follows below.
+
+
+
+
+Note the Levene’s Test output is the same as earlier. From the ANOVA table, the sum of squared residuals from the
+reduced model is 3691.467 (in the bottom row) while the sum of squared residuals from the full model is 2796.200
+(in the middle row). The pooled estimate of the variance (or estimate of the common variance) is 103.563.
+
+The ANOVA table also shows that the test statistic follows an F-distribution with 2 and 27 degrees of freedom. The
+value of the test statistic is 4.322 and the p-value of the test is reported as 0.024. Using α = 0.05, reject H0 and
+conclude that there is sufficient evidence of a difference among the group means. Thus, there is a difference in the
+mean amount of contaminants among the three factories.
+3. Contrasts in SPSS
+
+Suppose that before conducting the experiment, the researchers decided to compare factories 1 and 2 with factory 3.
+This comparison may be justified by differences in the contaminants produced by factories 1 and 2 and those
+produced by factory 3. The comparison can be done using the Contrasts feature in SPSS.
+
+The contrast of interest is
+3 = (1 + 2 ) / 2           →      ( 12 )1 + ( 12 )2 + (−1)3 = 0
+
+In general, in order to avoid converting fractions to decimals, it is recommended to express contrasts containing
+fractions into equivalent contrasts with integer coefficients. For example, the above contrast can be expressed in the
+equivalent form as
+(1)1 + (1)2 + (−2)3 = 0
+
+The operation also multiplies the value of the contrast and its standard deviation by 2, but does not affect the value
+of the test statistic and the p-value. Replacing contrasts with fraction coefficients by equivalent contrasts with
+integer coefficients is especially justified when the fractions are periodic (1/3, 1/6, …).
+In the above contrast, the values 1, 1, and –2 are the respective coefficients for μ1, μ2, and μ3. To carry out contrasts
+in SPSS, it is necessary to click on the Contrasts… button in the One-Way ANOVA dialog box, which provides the
+following dialog box. Enter the contrast coefficients in the listed order above (1, 1, –2), one at a time. Click the Add
+button after each entry. Each new value is added to the bottom of the coefficient list and the Coefficient Total keeps
+track of their total sum. To specify other contrasts, click the Next button and repeat the process. Then, click Continue
+to return to the One-Way ANOVA dialog box.
+
+
+
+
+                                          Enter coefficients here before hitting Add
+
+
+
+                                          Keeps track of total sum; usually should be zero
+                                          after all coefficients are entered
+
+The contrast output is displayed below.
+
+
+
+
+The p-value of the contrast (two-sided alternative) is 0.061 (equal variances assumed). Since p-value > α = 0.05, do
+not reject H0 and conclude that there is insufficient evidence to claim that factories 1 and 2 differ from factory 3 in
+their mean amounts of contaminants.
+4. Range Tests and Multiple-Comparison Procedures in SPSS
+
+ANOVA uses the F-test to determine whether there exists differences among population means. In this sense, it is a
+preliminary test that informs us if we should continue the investigation of the data.
+
+If the ANOVA null hypothesis is not rejected, there is an implication that no association exists between the factor
+levels and the response. Thus, there is not much we can learn from the data, and we are finished with the analysis.
+
+On the other hand, rejecting the null hypothesis indicates that there are differences in the means, but it does not tell
+you which means are different from others (for example, group 1’s mean might be different than group 2’s mean but
+not different from group 3’s mean). Post hoc range tests and pairwise multiple comparisons can determine which
+means differ.
+
+Range tests identify homogeneous subsets of means that are not different from each other. Pairwise multiple
+comparisons test the difference between each pair of means and produce a matrix where asterisks at each pair
+indicate significantly different group means at α = 0.05.
+
+To carry out post hoc analysis in SPSS, it is necessary to click on the Post Hoc… button in the One-Way ANOVA
+dialog box, which provides the following dialog box.
+
+
+
+
+The Tukey's honestly significant difference (Tukey HSD; or Tukey, in brief) and Scheffé methods are two of several
+multiple comparison tests and range tests to choose in the dialog box. Tukey HSD is used for testing the significance
+of unplanned pairwise comparisons. The test assumes equal sample sizes in all groups.
+
+The Scheffe’s method applies to the set of estimates of all possible contrasts among the factor level means, not just
+the pairwise differences considered by the Tukey method. Scheffé's method is typically quite conservative, and the
+experimental error rate will generally be much smaller than α. In particular, the Scheffe’s test is more conservative
+than Tukey’s; whenever Scheffe’s procedure detects a significant difference, the Tukey’s procedure confirms the
+difference.
+
+Select the Scheffe and Tukey check boxes as in the dialog box above. Then, click Continue to return to the One-
+Way ANOVA dialog box. The post hoc tests results are given below.
+The first table in the above output provides the pairwise confidence intervals for mean differences between two
+groups. It also provides the p-value of the corresponding test. If the two-sided p-value (denoted by “Sig.”) is less
+than or equal to α = 0.05 (or equivalently, the corresponding 95% confidence interval does not contain zero), there is
+sufficient evidence to reject the null hypothesis of equal group means. In our case, both Tukey HSD and Scheffé
+methods provide sufficient evidence of a difference in the mean amount of contaminants between factories 2 and 3.
+
+Based on the table above, we conclude that factory 1 and 2 are indistinguishable from each other (in terms of the
+mean amount of contaminants as determined by the Tukey and Scheffé methods). There is insufficient evidence that
+their averages are any different. In addition, factories 1 and 3 are indistinguishable.
+
+5. Range Tests and Multiple-Comparison Procedures in SPSS
+
+The F-test in ANOVA has the underlying assumptions of normality and equal variances. In case one of the
+assumptions or both of them are violated, the natural logarithm or other data transformations may be tried to correct
+this problem. However, if none of the available transformations turn out to be successful (for example, when data
+contain seriously outlying observations), the Kruskal-Wallis test can be applied to the data.
+
+The Kruskal-Wallis test is a non-parametric test for finding if three or more independent samples come from
+populations having the same distribution. It is identical to a one-way ANOVA with the data replaced by their ranks.
+Unlike the parametric one-way ANOVA, this non-parametric test makes no assumptions about the distribution of
+the data. Since this test does not make distributional assumptions, it is not as powerful as the ANOVA.
+
+The Kruskal-Wallis test can be obtained by clicking Analyze, Nonparametric Tests, and Independent Samples…
+In the following dialog box, make sure the Automatically compare distributions across groups button is checked.
+
+
+
+
+Click the Fields tab, select the Amount variable and move it into the Test Fields box. Then select the variable whose
+values define the groups (FactoryText) and move it into the Groups box (Factory is not a permitted variable for this
+box). Finally, click the Settings tab, and check the Customize tests radio button. Make sure that the Kruskal-Wallis
+1-Way ANOVA (k samples) box is checked.
+
+
+
+
+The p-value of the test is 0.022 indicating sufficient evidence against the assumption that the three samples come
+from populations having the same distribution. This is consistent with the results obtained with the ANOVA test.
+
