@@ -1,0 +1,142 @@
+Practice Problem Topic 6: Two-Way ANOVA
+
+1. (Eight parts; 38 marks in total) Gross Domestic Product (GDP) is the total value of everything
+   produced in an economy, including goods and services, and is a common measure of economic
+   growth. In a certain country, an economist wanted to compare the economic growth between two
+   sides of the country (east and west) and between three latitudes (north, central, and south). Thus,
+   within each of 6 areas of the country (NW, CW, SW, NE, CE, and SE), she collected data from a
+   random sample of 5 urban settlements (making an overall sample size of 30 settlements) and rated
+   the percent annual increase in GPD in each settlement.
+
+a) (6 marks) Initially, the economist analyzed the results of the study with two-factor ANOVA (without
+   including interaction), obtaining computer output as shown in Table 1 below (though some values
+   are missing). At the 5% significance level, perform the most appropriate test to determine whether
+   the overall model (without interaction) is significant. Show ALL steps.
+
+Table 1: Output for two-way ANOVA without interaction (Additive Model).
+                         Tests of Between-Subjects Effects
+Dependent Variable: GDP
+                     Type III Sum of
+Source                  Squares            df      Mean Square       F         Sig.
+Corrected Model
+Intercept                   393.132
+Side                           3.745
+Latitude                       1.118
+Error                       116.585
+Total                       514.580
+Corrected Total             121.448
+a. R Squared = .040 (Adjusted R Squared = -.071)
+
+
+
+
+                                                                                                         1
+b) (6 marks) The economist was not convinced of the results because she had observed different
+   economic trends throughout the country. Without redoing the study, she reanalyzed the same data,
+   while including an interaction term. The computer output in Table 2 below shows two-factor ANOVA
+   with interaction (though some values are missing). Below Table 2 is a line plot showing the mean
+   GDP of the 6 areas of the country. At the 5% significance level, perform the most appropriate test to
+   determine whether this overall model with interaction is significant. Show ALL steps.
+
+Table 2: Output for two-way ANOVA with interaction (Non-additive Model).
+
+                             Tests of Between-Subjects Effects
+Dependent Variable: GDP
+                       Type III Sum
+Source                 of Squares        df       Mean Square         F            Sig.
+Corrected Model
+Intercept                   393.132
+Side                          3.745
+Latitude                      1.118
+Side * Latitude              93.265
+Error                        23.320
+Total                       514.580
+Corrected Total             121.448
+a. R Squared = .808 (Adjusted R Squared = .768)
+
+
+
+              Line plot showing mean GDP for each of the 6 areas
+ 7
+
+ 6
+
+ 5
+
+ 4
+
+ 3
+
+ 2
+
+ 1
+
+ 0
+               North                    Central                    South
+
+                                      West        East
+
+
+
+
+                                                                                                      2
+c) (2 marks) Based in the line plot shown above, do you think there is an interaction effect, that is, do
+   the two factors (side of the country and latitude) seem to interact in the way they affect GDP?
+   Explain your answer.
+d) (5 marks) Refer to the computer output for two-way ANOVA with interaction (Table 2). At the 5%
+   significance level, perform the most appropriate test to determine whether there is a main effect of
+   the side of the country (west versus east) on mean GDP. Show ALL steps.
+e) (5 marks) Refer to the computer output for two-way ANOVA with interaction (Table 2). At the 5%
+   significance level, perform the most appropriate test to determine whether there is a main effect of
+   latitude (North, Central or South) on mean GDP. Show ALL steps.
+f) (5 marks) Refer to the computer output for two-way ANOVA with interaction (Table 2). At the 5%
+   significance level, perform the most appropriate test to determine whether there is an interaction
+   effect between the side of the country and latitude. (In other words, test whether the effect of the
+   side of the country on mean GDP depends on latitude.) Show ALL steps.
+g) (6 marks) For this part of the question, compare the additive model (without interaction) in Table 1
+   and the non-additive model (with interaction) in Table 2. At the 5% significance level, perform the
+   most appropriate test to determine whether there is an interaction effect between the side of the
+   country and latitude in the way that they affect mean GDP, after accounting for the side of the
+   country and latitude. Show ALL steps.
+h) (3 marks) Compare your answers in part (f) and part (g). Explain why you either get the same answer
+   or different answers. Also, state whether either of your answers in parts (f) and (g) (or both parts)
+   support the answer you wrote in part (c).
+
+
+2. (Two parts; 10 marks in total) Coral reefs are very important keystone ecosystems for many marine
+   organisms in the tropics and subtropics. Besides being threatened by global climate change, coral
+   reefs are under threat from outbreaks of the Crown-of-Thorns Starfish (COTs). A coral reef ecologist
+   wanted to determine whether there was a significant difference in COTs density between three
+   reefs (Mbudya, Pangavini, and Bongoyo). He chose a randomized block design where blocks were
+   different depths on the reef. He recorded COTs density at 5 different depths (1, 2, 4, 8 and 12
+   meters) on each of the three reefs. Use of the SPSS output below (with some numbers missing) to
+   answer the questions in parts (a) and (b).
+
+                       Tests of Between-Subjects Effects
+Dependent Variable: COTs_Density
+Source             Type III Sum      df      Mean Square          F         Sig.
+                    of Squares
+Corrected Model          64.667a
+Intercept                256.267
+Reef                        4.933
+Depth                     59.733
+Error                       3.067
+Total                    324.000
+Corrected Total           67.733
+a. R Squared = .955 (Adjusted R Squared = .921)
+
+
+
+
+                                                                                                       3
+(a) (5 marks) At the 5% significance level, test whether there is a difference in mean COTs density
+    between the three reefs.
+
+(b) (5 marks) At the 5% significance level, test whether there is a difference in mean COTs density
+    between blocks (depths on the reef).
+
+
+
+
+                                                                                                      4
+
