@@ -1,0 +1,119 @@
+                                     Stat 252 – Homework # 3 Questions – Fall 2026
+
+STAT 252 Homework 3 (45 marks) – Due Wednesday, October 28 at 9:59 pm
+
+For questions that state, “SHOW ALL STEPS”, write all the steps of a hypothesis test or confidence interval
+as indicated below. For other questions that say do “NOT” show all steps, read the question carefully and
+follow the exact instructions regarding what is required.
+
+Whenever you are asked to “carry out the most appropriate test” and “SHOW ALL STEPS”:
+i)    Select the most appropriate hypothesis test and define the parameter(s) of interest, unless they are
+      already defined in the question.
+ii)   State clearly the null and alternative hypothesis in terms of the parameter(s).
+iii)  Calculate the test statistic being sure to state its components.
+iv)   Calculate df. Determine the P-value for the test AND state the strength of the evidence against H0.
+      State whether P is less than or greater than alpha and, based on this comparison, decide whether to
+      reject or not reject H0.
+v)    Based on the research problem and referring to the significance level given, write a conclusion in
+      words.
+
+Whenever you are asked to calculate a “confidence interval” and “SHOW ALL STEPS”:
+i)    State the critical value of the test statistic.
+ii)   Calculate the confidence interval, stating its components (estimate and standard error).
+iii)  Interpret the interval.
+
+Other: If you need to use the t-table and the t-distribution you need is NOT on the table, round your
+degrees of freedom DOWN to the nearest one.
+
+
+1. (Ten parts; 33 marks in total) Consider a SLR model to explore the association between selling price of a
+   house (in thousands of dollars) and the square footage of the house. Use the SPSS output given below
+   based on a random sample of 108 houses. Assume that all the assumptions are met for the required
+   analysis.
+
+    Use the following model for parts (a) – (j):
+         µ(price | sqft) = 0 +  1(sqft)
+
+
+
+
+                                               ANOVAa
+Model                      Sum of Squares        df      Mean Square       F         Sig.
+1         Regression              854698.400                                           .000a
+          Residual
+          Total                1170535.000
+a. Dependent Variable: Price
+b. Predictors: (Constant), sqft
+
+
+                                                                                                               1
+                               Stat 252 – Homework # 3 Questions – Fall 2026
+
+
+
+
+   a) (2 mark) According to the linear regression model, what is the predicted price of a house that is 2,000
+      square feet?
+
+   b) (2 marks) What is the linear correlation coefficient for the relationship between price and square feet?
+
+  c) (2 marks) What is the standard error of the model (standard deviation of the residuals)?
+
+  d) (6 marks) Is there a linear relationship between average price and square footage? Carry out the most
+     appropriate test using the t-distribution to answer this question. Use a significance level of 0.01.
+
+   e) (4 marks) Calculate a 98% confidence interval for the slope of the regression line describing the
+      relationship between square footage and mean selling price of a house.
+
+   f) (5 marks) Calculate a 96% confidence interval for the average price of houses that are 1500 square
+      feet.
+
+  g) (3 marks) Calculate a 96% prediction interval for the selling price of a house that is 1500 square feet.
+
+   h) (1 marks) How do your intervals in (f) and (g) compare? Which is wider?
+
+   i) (6 marks) Is there a linear relationship between average price and square footage? Carry out the most
+      appropriate test using the F-distribution to answer this question. Use a significance level of 0.01.
+
+   j) (2 marks) Compare the test statistic and p-value from part (d) to the test statistic and p-value
+      obtained in part (i). How are the test statistics related? How are the p-values related?
+
+
+
+2. (Three parts; 6 marks in total) Suppose that, in a certain city, the relationship between accident rate
+   (number of accidents per 10,000 people) and time (in years) is described by the model,
+     (ln(accident rate) | time) = 0 + 1time . Based on observed data recorded over a 20-year period, the
+   following regression line was obtained: ˆ (ln(accident rate) | time) = 2.364 + 0.0754time . Assume all
+   the required assumptions for this model are satisfied on the logged scale.
+
+   a) (2 marks) A 95% confidence interval for the slope of this regression line, calculated on the logged data,
+      is (0.0642, 0.1321). Back transform this confidence interval to the original scale and write an
+      interpretation on the original scale.
+
+
+
+
+                                                                                                                2
+                                Stat 252 – Homework # 3 Questions – Fall 2026
+
+
+   b) (2 marks) Based on the confidence interval you obtained in part (a) after back transforming to the
+      original scale, would you conclude that there is a relationship between accident rate and time? Explain
+      your answer.
+
+   c) (2 marks) A 95% prediction interval for the natural log of accident rate at 8 years after the start of the
+      study is (3.29, 4.85). Back transform this prediction interval to the original scale and write an
+      interpretation on the original scale.
+
+
+
+3. (6 marks) The pooled two-sample t-test, the paired-sample t-test, single-factor ANOVA, and simple linear
+   regression analysis all have assumptions about normality. However, the specific requirements are
+   different. Therefore, explain what the specific requirements for normality are for these four types of
+   analyses. [Note: You do not need to mention any of the other assumptions, just normality.]
+
+
+
+
+                                                                                                                   3
+
