@@ -1,0 +1,249 @@
+                                SOLUTIONS TO ASSIGNMENT 1
+Question 1
+
+The study is an example of a randomized experiment. A random sample of guinea pigs is obtained and the
+experimental units are randomly assigned to two groups: the treatment group subjected to an injection of
+tubercle bacilli and the control group. The experiment design allows us to draw inferences to the
+populations and also causal inferences can be drawn from the data.
+
+
+Question 2
+
+In order to obtain the summary statistics, side-by-side boxplots, and normality plots for each group, it is
+necessary to click on Descriptive Statistics in Analyze menu. Selecting Explore invokes a dialog box with
+the Both option (both Statistics and Plots) as the default. In order to obtain the normality plots for each
+group, make sure that this option is selected in Plots.
+
+(a)      The summary statistics for the two brands are displayed below:
+
+
+
+
+The mean survival time of guinea pigs injected with tubercle bacilli is 129.972 days, considerably smaller
+than the survival time of guinea pigs in the control group of 242.655 days. There is also a large difference
+in the standard deviations, 72.691 for the treatment group and 117.935 for the control group.
+
+                                                      1
+(b)   The side-by-side boxplot of survival time is displayed below:
+
+
+
+
+      Both distributions are clearly skewed to the right.
+
+      The median of 103.0 days for the treatment group (received bacilli) is significantly lower than the
+      median of 215.0 days for the control group. There is also a clear difference in the spread of the
+      two distributions. The spread of the treatment group (IQR is 71.5) is significantly smaller than the
+      spread of the control group (IQR is 153.5). The survival distribution for the treatment group has
+      several outliers. There are two outliers in the control group.
+
+
+
+
+                                                   2
+(c)   The normal quantile plot for the treatment group is displayed below:
+
+
+
+
+      The Q-Q plot shows that the distribution of survival time for the treatment group is quite skewed.
+      This is an indication of a violation in the assumption of normality.
+
+
+
+
+      The Q-Q plot shows that the distribution of survival time for the control group is moderately
+      skewed. This is an indication of a violation in the assumption of normality.
+
+
+
+
+                                                  3
+Question 3
+
+(a)    The SPSS output with summary descriptive statistics is shown below:
+
+
+
+
+       Note that there is a very small difference in the magnitude of the standard deviations in the two
+       groups (0.492 vs. 0.471).
+
+
+
+
+                                                    4
+(b)   The side-by-side boxplot of the transformed data is given below:
+
+
+
+
+      Both distributions appear to be reasonably symmetric on the logged scale. The spreads appear to
+      be similar. And there are no outliers.
+
+
+
+
+                                                 5
+(c)   The Q-Q plot for the log transformed data for the treatment group is shown below:
+
+
+
+
+      Based on the Q-Q plots above, there is no obvious indication of any skewness. It does not appear
+      the assumption of Normality is violated for either group on the log transformed scale.
+
+
+(d)   The log-transformation was successful in removing the observed skewness and outliers in the two
+      distributions on the original scale. Moreover, the transformation also made the spreads of the two
+      groups approximately equal.
+
+
+
+
+                                                  6
+Question 4
+
+(a)    According to the SPSS output in part (a) of Question 3, the difference in averages for the log
+       transformed data is
+
+       Average(Treatment Group) - Average (Control Group) = 4.7404 - 5.3826 = -0.6422.
+
+       As the log-transformed data have approximately symmetric distributions, the difference estimates
+                      response _ Treatment _ Group 
+                 log                               .
+                      response _ Control _ Group 
+(b)    The antilogarithm of the difference exp(-0.6422) = 0.526 estimates the ratio
+
+                 Median(response _ Treatment _ Group)
+                                                      .
+                  Median(response _ Control _ Group)
+
+       This means that it is estimated the median survival time for those in the tubercle bacilli injection
+       group is approximately 47.4% lower than the median survival time in the control group. Or
+       equivalently, the median survival time for those in the tubercle bacilli injection group is
+       approximately 52.6% of the median survival time in the control group
+
+(c)    The related SPSS output is displayed below:
+
+
+
+
+       The null and alternative hypotheses should be defined as follows:
+
+       H0 : There is no effect of the treatment (injection with tubercle bacilli) on the mean logged survival
+       time (or, there is no difference in mean logged survival times between the two groups).
+
+       Ha : There is an effect of the treatment on mean logged survival time (or, there is a difference in
+       mean logged survival times between the two groups).
+
+       According to the output above and the exploratory analysis in Q3, the test can be carried out under
+       the assumption of equal variability.
+
+       Under the null hypothesis, the test statistic follows a T-distribution with 128 degrees of freedom.
+
+       According to the output, the value of the test statistic is -7.537.
+
+       The p-value is reported to be less than 0.001.
+
+       At a significance level of 0.01 (p-value < 0.01), we can conclude that there is sufficient evidence
+       that the mean logged survival time is different between the two groups. Or, that there is sufficient
+       evidence that the injection had an effect on mean logged survival time.
+
+
+                                                      7
+(d)    The p-value for Levene’s test is 0.960. Which suggest virtually no evidence against the null
+       hypothesis, which states the population variance are equal. In question 3 part (b), we saw the box
+       plots has similar spreads. So the conclusions are consistent.
+
+(e)    According to the above SPSS output, a 95% confidence interval for the additive effect (the mean
+       difference between logged survival times between the two groups) of tubercle bacilli injection on
+       log survival is (-0.81074, -0.47358).
+
+(f)    A 95% confidence interval for the multiplicative effect of injection on median survival time is
+       (0.44453, 0.62277). It is estimated with 95% confidence that the multiplicative effect of injecting
+       guinea pigs with tubercle bacilli is between 0.445 and 0.623. In other words, the median survival
+       time of injected guinea pigs is between 44.5% to 62.3% of the median survival time of the guinea
+       pigs in the control group. Or, the median survival time for those injected is between 37.7% to
+       55.5% lower than the median survival time for those not injected.
+
+Question 5
+
+       Define the null and alternative hypotheses as follows:
+
+       H0 : no effect of the treatment (injection with tubercle bacilli) on survival time,
+       Ha : there is effect of the treatment on survival time.
+
+       The output of the Mann-Whitney test is displayed below:
+
+
+
+
+       The value of the test statistic Z=6.405 and the corresponding p-value is reported as less than 0.001.
+       We conclude there is sufficient evidence of effect of the treatment on survival time at a
+       significance level of 0.01. This is consistent with the test result in Q4.
+
+
+
+
+                                                     8
+        LAB 1 ASSIGNMENT: MARKING SCHEMA
+Question 1
+
+(a)    The study design: 3 points
+(b)    Scope of inferences: 2 points
+
+Question 2
+
+(a)    Descriptive Statistics for each group: 2 points each (4 total)
+       Comparison of means and standard deviations: 2 points
+(b)    Side-by-side boxplots: 4 points
+       Shape: 2 points
+       Comparing the medians and IQR: 2 points
+       Outliers: 1 point
+(c)    Normality plots: 2 points each (4 total)
+       Comments about normality: 2 points
+
+Question 3
+
+(a)    Descriptive Statistics for each group: 2 points each (4 total)
+       Comparison of standard deviations: 2 points
+(b)    Side-by-side boxplots: 4 points
+       Shape: 2 points
+       Comparing the spread: 2 points
+       Outliers: 1 point
+(c)    Normality plots: 2 points each (4 total)
+       Comments about normality: 2 points
+(d)    Comparison of the distributions: 3 points
+       Effect of log transformation: 2 points
+
+Question 4
+
+(a)    Difference in averages: 2 points
+       Meaning of the difference: 2 points
+(b)    Antilogarithm of the estimate: 2 points
+       Meaning of the antilogarithm: 2 points
+(c)    Null and alternative hypotheses: 2 points
+       Null distribution of the test-statistic: 2 points
+       The value of the test statistic: 2 points
+       P-value: 2 points
+       Conclusion at a significance level of 0.01: 2 points
+(d)    Comment on Levene’s test: 2 points
+       Comparison to conclusion in question 3 (b): 2 points
+(e)    The 95% confidence interval on logged scale: 2 points
+(f)    The 95% confidence interval on original scale: 2 points
+       Interpretation: 2 points
+
+Question 5
+
+       Null and alternative hypotheses: 2 points
+       The test statistic: 2 points
+       P-value: 2 points
+       Conclusion: 2 points
+       Consistency with the test in Q4: 1 point
+
+TOTAL = 5 + 21 + 26 + 28 + 9 = 89
+
+
+                                           9
+
