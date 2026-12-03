@@ -1,0 +1,400 @@
+Practice Problem Topic 3: Inferences for Several Population Means – Solutions
+
+Comparing Several Population Means Using an Independent Sample Design
+In a certain country, a study was conducted to compare energy consumption (in BTUs) in six different
+regions (Northwest, Midwest, Southwest, Northeast, Mideast, and Southeast). Assume that all
+assumptions are met for the required analyses. Use the SPSS output in Tables 1–3 below to answer
+parts (a) to (g).
+
+Parameters are defined as follows:
+        NW = Northwest region
+           MW = Midwest region
+           SW = Southwest region
+           NE = Northeast region
+           ME = Mideast region
+           SE = Southeast region
+
+Table 1: Summary statistics for energy consumption in the six regions.
+
+                                             Descriptives
+Energy consumption
+
+                                              Std.             Std.     95% Confidence Interval for Mean
+                          N      Mean       Deviation          Error      Lower Bound        Upper Bound
+Northwest                  7     12.929           1.5392        .5818             11.505             14.352
+Midwest                    7     12.071           1.4268        .5393             10.752             13.391
+Southwest                  7     11.000           1.6330        .6172              9.490             12.510
+Northeast                  7     14.286           1.8676        .7059             12.558             16.013
+Mideast                    7        9.143         1.3452        .5084              7.899             10.387
+Southeast                  7        9.143         1.5736        .5948              7.688             10.598
+Total                     42     11.429           2.4158        .3728             10.676             12.181
+
+
+
+
+Table 2: The overall ANOVA table for comparison of energy consumption between the six regions.
+
+                                            ANOVA
+Energy consumption
+                     Sum of Squares          df        Mean Square            F            Sig.
+Between Groups                 150.214             5             30.043      12.142           .000
+Within Groups                   89.071            36              2.474
+Total                          239.286            41
+
+
+
+
+                                                           1
+Table 3: The results of Tukey multiple comparisons for pairwise difference in mean energy consumption
+between regions.
+
+                                           Multiple Comparisons
+Dependent Variable: Energy
+Tukey HSD
+                            Mean Difference                                     90% Confidence Interval
+(I) Index1    (J) Index1           (I-J)           Std. Error       Sig.      Lower Bound    Upper Bound
+NW            MW                           .8571        .8408          .908         -1.413           3.127
+              SW                       1.9286           .8408          .223          -.342           4.199
+              NE                      -1.3571           .8408          .595         -3.627                .913
+              ME                      3.7857*           .8408          .001          1.515           6.056
+              SE                      3.7857*           .8408          .001          1.515           6.056
+MW            NW                       -.8571           .8408          .908         -3.127           1.413
+              SW                       1.0714           .8408          .797         -1.199           3.342
+              NE                      -2.2143           .8408          .115         -4.485                .056
+              ME                      2.9286*           .8408          .015           .658           5.199
+              SE                      2.9286*           .8408          .015           .658           5.199
+SW            NW                      -1.9286           .8408          .223         -4.199                .342
+              MW                      -1.0714           .8408          .797         -3.342           1.199
+              NE                     -3.2857*           .8408          .005         -5.556           -1.015
+              ME                       1.8571           .8408          .259          -.413           4.127
+              SE                       1.8571           .8408          .259          -.413           4.127
+NE            NW                       1.3571           .8408          .595          -.913           3.627
+              MW                       2.2143           .8408          .115          -.056           4.485
+              SW                      3.2857*           .8408          .005          1.015           5.556
+              ME                      5.1429*           .8408          .000          2.873           7.413
+              SE                      5.1429*           .8408          .000          2.873           7.413
+ME            NW                     -3.7857*           .8408          .001         -6.056           -1.515
+              MW                     -2.9286*           .8408          .015         -5.199            -.658
+              SW                      -1.8571           .8408          .259         -4.127                .413
+              NE                     -5.1429*           .8408          .000         -7.413           -2.873
+              SE                           .0000        .8408        1.000          -2.270           2.270
+SE            NW                     -3.7857*           .8408          .001         -6.056           -1.515
+              MW                     -2.9286*           .8408          .015         -5.199            -.658
+              SW                      -1.8571           .8408          .259         -4.127                .413
+              NE                     -5.1429*           .8408          .000         -7.413           -2.873
+              ME                           .0000        .8408        1.000          -2.270           2.270
+*. The mean difference is significant at the 0.10 level.
+
+
+
+                                                                2
+(a) At the 1% significance level, carry out the most appropriate test to determine if there are any
+    significant difference in mean energy consumption among the six regions. SHOW ALL STEPS.
+
+Solution:
+Parameters:  NW ,  MW ,  SW ,  NE ,  ME ,  SE (stated in the question), k = 6, n = 42
+H 0 :  NW = MW = SW =  NE =  ME =  SE (One-mean model)
+   There is no difference in the mean energy consumption among the six regions.
+H a :  NW , MW , SW ,  NE , ME , SE (Six-mean model)
+     Not all the means for energy consumption are equal for the six regions. (Or there is a difference in
+    the mean energy consumption between at least two regions.)
+
+        MSBetween    SSTreatments / (k − 1) MSTreaments 150.214 / (6 − 1) 30.0428
+F0* =             or                       =           =                 =        = 12.142
+        MS Error      SS Error / (n − k )    MS Error    89.071/ (42 − 6) 2.47419
+
+                                  k −1
+df = (k – 1, n – k) = (5, 36) or Fn−k = F36
+                                             5
+
+
+P-value: P < 0.001
+OR P-value: P( F36  12.142)  P( F35  12.142)  (0,0.001).
+                   3                     3
+
+
+There is extremely strong evidence against H0. Since P < α (0.01), reject H0.
+Conclusion:
+At the 1% significance level, the data provide sufficient evidence to conclude that there is a difference in
+mean energy consumption among the six regions (at least two means are different).
+
+
+
+
+(b) What is the best estimate for the common or pooled standard deviation of the 6 populations?
+
+         The best estimate of the common OR pooled standard deviation of the 6 populations is:
+                                                      SS Error   89.071
+            ˆ = s p = MSWithin or MS Error =                  =        = 2.474194 = 1.57296
+                                                       n−k       42 − 6
+
+(c) Based on the SPSS output for Tukey’s multiple comparisons performed at the 90% confidence level
+    (Table 3), firstly, construct a means comparisons diagram and, secondly, summarize the results in
+    words.
+
+        Means Comparisons Diagram
+          SE       ME          SW                  MW             NW            NE
+         9.143    9.143      11.000               12.071         12.929       14.286
+
+
+
+    Conclusion in words: It is estimated with 90% confidence that there is insufficient evidence of a
+    difference in mean energy consumption between SE, ME, and SW regions, between SW, MW, and
+    NW regions, and between MW, NW, and NE regions. All other pairs of means can be declared
+    different.
+
+
+
+
+                                                         3
+(d) At the 97% confidence level, perform the Bonferroni method of multiple comparisons to determine which
+    pairs of regions have different mean energy consumption. SHOW ALL STEPS, including compilation
+    of the results in a matrix and giving the conclusion both in a means comparisons diagram and in words.
+    Note: You only have to calculate the margin of error once since sample sizes are equal for all groups.
+
+                                                       k (k − 1) 6(6 − 1)
+        Number of multiple comparisons (m) is: m =               =         = 15
+                                                           2          2
+                                                               0.03
+        Individual comparison-wise error rate is:  I = F =          = 0.002
+                                                          m      15
+        Critical value of t at df = n – k = 42 – 6 = 36 for  I /2 = 0.001 is:
+                 tn−k , /2 OR tn*− I , /2 = t36,0.001
+                                               *
+                                                         t30,0.001 = 3.385
+
+        Since n1 = n2 = n3 = n4 = n5 = 7 , the margin of error for all comparisons is:
+
+                                  1 1
+        MEij = tn−k , I /2  MSE   +
+                                 ni n j
+        MSE = SSE / (n − k ) = 89.07143 / (42 − 6) = 2.47421
+                                        1 1
+        ME = 3.385  2.47421             + = 3.385 1.57296  0.53452 = 2.846
+                                        7 7
+
+        i −  j  0 , if yi − y j  MEij              Matrix
+                NW                  MW                    SW                  NE           ME        SE
+ NW
+ MW      0.858 < 2.846
+ SW      1.929 < 2.846        1.071 < 2.846
+ NE      1.357 < 2.846        2.215 < 2.846        3.286 > 2.846*
+ ME      3.786 > 2.846*       2.928 > 2.846*       1.857 < 2.846        5.143 > 2.846*
+ SE      3.786 > 2.846*       2.928 > 2.846*       1.857 < 2.846        5.143 > 2.846*   0 < 2.846
+
+      Means Comparisons Diagram
+
+         SE            ME             SW             MW              NW           NE
+        9.143         9.143         11.000          12.071          12.929      14.286
+
+
+
+
+    Conclusion in words: It is estimated with 97% confidence that there is insufficient evidence of a
+    difference in mean energy consumption between SE, ME, and SW regions, between SW, MW, and
+    NW regions, and between MW, NW, and NE regions. All other pairs of means can be declared
+    different.
+
+
+
+
+                                                           4
+(e) Compare the means comparisons diagrams you constructed in parts (c) and (d). Do they show the
+    same results? If they show different results, explain the reasons for the difference. If they show the
+    same results, state whether they must show the same results, or whether they could have shown
+    different results, explaining the reasons for potential differences.
+
+The means comparisons diagrams in parts (c) and (d) show the same results. However, potentially they
+could have show different results for two reasons. One reason is that the Tukey method in part (c) was
+done at the 90% confidence level, but the Bonferroni method was applied at the 97% confidence interval.
+The second reason is that the Bonferroni method calculates an individual comparison-wise error rate by
+dividing the overall error rate by the number of comparisons. This results in wider confidence intervals
+than the Tukey method. Since the Tukey method does not calculate individual error rate, it gives shorter
+confidence intervals. Thus, the Bonferroni method is more conservative, while the Tukey method is more
+precise. This can sometimes lead to the Bonferroni method not showing a difference between some
+means, while the Tukey method might show a difference.
+
+
+(f) Develop a linear combination (contrast) to test the hypothesis that there is a difference in energy
+    consumption between the Northwest and Midwest regions (combined) in comparison with the Northeast
+    and Mideast regions (combined). Then, test this contrast at the 1% significance level. SHOW ALL
+    STEPS of the hypothesis test.
+
+            (  NW +  MW ) (  NE +  ME )
+         =                −
+                   2               2
+                        1        1          1 1
+        Parameter:  =  NW +  MW −  NE −  ME
+                        2        2          2 2
+             H0 :  = 0       Ha :   0
+    1      1        1   1     1          1          1          1
+ˆ = y NW + yMW − y NE − yME = (12.929) + (12.071) − (14.286) − (9.143) = 0.7855
+    2      2        2   2     2          2          2          2
+
+                         C12 C22        C2
+        SE (ˆ ) = s p      +    + ... + k
+                         n1 n2          nk
+                            (1/ 2) 2 (1/ 2) 2 (−1/ 2) 2 ( −1/ 2) 2
+             = 1.57296              +        +         +           = (1.57296)(0.37796) = 0.59452
+                               7        7        7          7
+
+                                  ˆ − 0 0.7855 − 0
+        The t-statistic is: t =            =         = 1.321
+                                  SE (ˆ )   0.59452
+                 df = n − k = 42 − 6 = 36  30
+        (The df is rounded down to the nearest one to give a more conservative P-value.)
+        P-value: (0.05 < P < 0.10) x 2 = 0.10 < P < 0.20
+        OR P-value: 2 P(t36  1.321)  2 P(t30  1.321)  2(0.05, 0.10) = (0.10, 0.20).
+        There is weak evidence against H0. Since P > α (0.01), do not reject H0.
+
+    At the 1% significance level, the data do not provide sufficient evidence to conclude that there is a
+    difference in energy consumption between the Northwest and Midwest regions (combined) in
+    comparison with the Northeast and Mideast regions (combined).
+
+
+
+
+                                                     5
+(g) Develop a linear combination (contrast) to test the hypothesis that there is a difference in energy
+    consumption between the Northwest region and the combined Eastern regions (i.e., Northeast,
+    Mideast, and Southeast combined). Then, test this contrast at the 1% significance level. SHOW ALL
+    STEPS of the hypothesis test.
+
+                           (  NE +  ME +  SE )
+                  =  NW −
+                                     3
+                           1         1        1
+                  =  NW −  NE −  ME −  SE
+                           3         3        3
+
+                  H0 :  = 0           Ha :   0
+                             1      1      1
+                 ˆ = y NW − y NE − yME − ySE
+                             3      3      3
+                                   1           1        1
+                         = 12.929 − (14.286) − (9.143) − (9.143) = 2.07167
+                                   3           3        3
+
+                         C12 C22        C2
+        SE (ˆ ) = s p      +    + ... + k
+                         n1 n2          nk
+                             (1)2 (−1/ 3) 2 (−1/ 3) 2 (−1/ 3) 2
+              = 1.57296          +         +         +          = (1.57296)(0.43644) = 0.68650
+                               7     7         7         7
+
+
+                                 ˆ − 0 2.07167 − 0
+       The t-statistic is: t =            =         = 3.018
+                                 SE (ˆ )   0.68650
+
+        df = n − k = 42 − 6 = 36  30
+       (The df is rounded down to the nearest one to give a more conservative P-value.)
+       P-value: (0.0025 < P < 0.005) x 2 = 0.005 < P < 0.01
+       OR P-value: 2 P(t36  3.018)  2 P(t30  3.018)  2(0.0025, 0.005) = (0.005, 0.01).
+       There is very strong evidence against H0.
+       Since P < α (0.01), reject H0.
+
+   At the 1% significance level, the data provide sufficient evidence to conclude that there is a difference
+   in energy consumption between the Northwest region and the combined Eastern regions (i.e.,
+   Northeast, Mideast, and Southeast combined).
+
+
+
+
+                                                     6
+(h) At the 5% significance level, perform the most appropriate test, SHOWING ALL STEPS, to determine
+    whether there is a difference in energy consumption between the Western regions (NW, MW, and SW)
+    and the Eastern regions (NE, ME, and SE), after accounting for the effect of latitude (i.e., Northern,
+    Middle, and Southern). For this test, make use of the parameters defined at the start of Question 1.
+    You may consider using any of the SPSS output shown in Tables 2, 4, or 5 below. [Table 2, from page
+    2, is repeated here below for your convenience.]
+
+
+Table 2: The overall ANOVA table for comparison of energy consumption between the six regions.
+
+                                      ANOVA
+Energy consumption
+                    Sum of Squares       df        Mean Square      F          Sig.
+Between Groups              150.214            5         30.043     12.142        .000
+Within Groups                89.071           36          2.474
+Total                       239.286           41
+
+
+Table 4: ANOVA table for comparison of energy consumption between Western regions and Eastern
+regions (ignoring latitude, i.e., Northern, Middle, and Southern).
+
+                                      ANOVA
+Hours
+                    Sum of Squares       df        Mean Square      F          Sig.
+Between Groups               13.714            1      13.71429 2.431919         .1268
+Within Groups              225.571            40      5.639286
+Total                      239.286            41
+
+
+Table 5: ANOVA table for comparison of energy consumption between different latitudes (Northern,
+Middle, and Southern) (ignoring longitude, i.e., Western versus Eastern).
+
+                                      ANOVA
+Hours
+                    Sum of Squares       df        Mean Square      F          Sig.
+Between Groups             101.679             2      50.83929 14.40864         0.000
+Within Groups              137.607            39      3.528388
+Total                      239.286            41
+
+
+
+
+                                                     7
+Solution:
+If there is no difference in difference in energy consumption between West and East in the Northern
+          regions, then:  NW =  NE
+If there is no difference in difference in energy consumption between West and East in the Middle
+          regions, then:  MW =  ME
+If there is no difference in difference in energy consumption between West and East in the Southern
+          regions, then:  SW =  SE
+H 0 :  NW =  NE and MW = ME and SW = SE
+         [Reduced model: Three-mean model]
+H a :  NW ,  NE ,  MW ,  ME ,  SW ,  SE
+         [Full model: Six-mean model]
+
+Using the ANOVA table for comparison of all six means (full model) (Table 2)
+And the ANOVA table for comparison of year of study (reduced model) (Table 5), we get:
+         df E ( full ) = n − k = 42 − 6 = 36
+         df E (reduced ) = n − k = 42 − 3 = 39
+
+            [ SSE (reduced ) − SS E ( full )] [df E (reduced ) − df E ( full )]
+      F=
+                               SSE ( full ) / df E ( full )
+            [137.607 − 89.071] [39 − 36] 48.536 / 3 16.17867
+         =                                    =               =             = 6.539
+                     89.071/ 36                   2.47419        2.47419
+F-distribution, with df = [ Extra df , df E ( Full )] = [df E (reduced ) − df E ( full ), n − k ]
+                     df = [(n − 3) − (n − 6), n − 6] = [(42 − 3) − (42 − 6), 42 − 6] = [3,36]  [3,35]
+Thus, 0.001 < P < 0.005
+OR P-value: P( F36  6.539)  P( F35  6.539)  (0.001,0.005).
+                 3                 3
+
+There is very strong evidence against the null hypothesis.
+Since P < α (0.05), reject H0.
+
+Conclusion: At the 5% significance level, the data provide sufficient evidence to conclude that there is a
+difference in energy consumption between the Western and Eastern regions, after accounting for the
+effect of latitude.
+
+
+(i) (2 marks) Suppose a pooled t-test was performed to test for the difference in mean energy consumption
+    between the Western regions (NW, MW, and SW) and the Eastern regions (NE, ME, and SE). What
+    would be the df, the t-statistic and the exact P-value? You may use any of the information in the previous
+    parts of this question to determine your answer.
+
+This t-test would be testing the same thing as the F-test shown in the SPSS output in Table 4 (under part
+(h)), which also tests for the difference in mean energy consumption Western regions and Eastern
+regions. Therefore, the required values can be obtained from that table. The df of the t-test would be the
+same as the denominator df of that F-test, that is, df = n − k = 42 − 2 = 40 . The t-statistic would be
+t = F = 2.431919 = 1.559 , with an exact P-value of P = 0.1268 .
+
+
+
+
+                                                       8
+
