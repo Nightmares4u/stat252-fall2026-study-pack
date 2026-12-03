@@ -1,0 +1,484 @@
+Practice Questions
+
+
+
+
+                     1 / 29
+1. Study Units
+
+The study units are the individual entities on which measurements are taken
+or treatments are applied.
+
+Ask:
+
+       Who or what receives the treatment or produces the observation?
+
+If each student is assigned to one of two teaching methods and each student
+receives an exam score, then the student is the study unit.
+
+2. Population of Interest
+
+The population of interest is the complete group about which the
+researchers want to make conclusions.
+
+This is different from the sample, which is the group actually observed.
+
+For example:
+
+    Sample: students selected from one particular high school
+    Possible population of interest: all Grade 12 mathematics students in a
+    province
+
+
+                                                                              2 / 29
+A study can have a broad population of interest even if the actual sample
+comes from a narrower group. Whether generalization is justified depends on
+how the sample was selected.
+
+
+
+
+                                                                              3 / 29
+3. Explanatory and Response Variables
+
+Explanatory variable
+
+
+The explanatory variable is the variable that may explain or influence
+changes in the response variable.
+
+It is also called a predictor, independent variable, factor, or treatment
+variable.
+
+In an experiment comparing two teaching methods, the teaching method is
+the explanatory variable.
+
+Response variable
+
+
+The response variable is the outcome measured on each study unit.
+
+It is also called the outcome or dependent variable.
+
+If students take a standardized exam after receiving instruction, the exam
+score is the response variable.
+
+
+
+
+                                                                             4 / 29
+4. Categorical and Quantitative Variables
+
+A categorical variable places individuals into groups or categories.
+
+Examples include:
+
+    teaching style,
+    treatment group,
+    school type,
+    smoking status.
+
+A quantitative variable takes numerical values for which arithmetic
+operations are meaningful.
+
+Examples include:
+
+    exam score,
+    height,
+    blood pressure,
+    reaction time.
+
+
+
+
+                                                                       5 / 29
+5. Experiments and Observational Studies
+In an observational study, researchers observe existing conditions but do not
+assign treatments.
+
+In an experiment, researchers deliberately assign treatments to study units.
+
+Experiments are generally stronger for establishing causal relationships
+because researchers control treatment assignment.
+
+
+
+
+                                                                                6 / 29
+6. Random Assignment
+Random assignment means that subjects are assigned to treatment groups
+using a random mechanism.
+
+Its purpose is to create treatment groups that are comparable, on average,
+before treatment begins.
+
+Random assignment helps distribute both known and unknown confounding
+variables across treatment groups.
+
+Random assignment is primarily connected to causal inference.
+
+
+
+
+                                                                             7 / 29
+7. Random Sampling
+Random sampling refers to selecting subjects from a population using a
+random mechanism.
+
+Its main purpose is to obtain a sample that is representative of the population.
+
+Random sampling is primarily connected to population inference or
+generalizability.
+
+
+
+
+                                                                                   8 / 29
+8. Random Sampling vs Random Assignment
+
+                                                      Main Type of
+  Design Feature             Main Purpose
+                                                       Inference
+Random sampling Obtain a representative sample    Population inference
+Random              Create comparable treatment
+                                                  Causal inference
+assignment          groups
+
+A study may have one, both, or neither.
+
+
+
+
+                                                                         9 / 29
+9. Population Inference
+Population inference means generalizing results from the sample to a larger
+population.
+
+Population inference is strongest when individuals are randomly sampled
+from the target population.
+
+If the sample comes from only one conveniently chosen school, then the
+sample may not represent all students in the province.
+
+This is mainly an issue of external validity.
+
+
+
+
+                                                                              10 / 29
+10. Causal Inference
+A causal inference is a conclusion that a change in the explanatory variable
+caused a change in the response variable.
+
+Causal inference is supported when treatments are randomly assigned and
+other important design conditions are satisfied.
+
+If the only systematic difference between groups is the assigned treatment,
+differences in outcomes can more plausibly be attributed to that treatment.
+
+
+
+
+                                                                               11 / 29
+11. Internal and External Validity
+Internal validity asks:
+
+      Is the observed treatment effect believable within the study itself?
+
+It is strengthened by random assignment, control of extraneous variables, and
+consistent measurement.
+
+External validity asks:
+
+      Can the study results be generalized beyond the observed sample?
+
+It is strengthened by representative sampling and studying multiple settings.
+
+A study can have strong internal validity but weak external validity.
+
+
+
+
+                                                                                12 / 29
+12. Extraneous Variables
+An extraneous variable is a variable other than the explanatory variable that
+may affect the response.
+
+Examples in an educational study include:
+
+    teacher,
+    class duration,
+    time of day,
+    prior mathematics achievement,
+    school resources,
+    classroom environment.
+
+Researchers try to hold such factors constant whenever possible.
+
+
+
+
+                                                                            13 / 29
+13. Controlling Extraneous Variables
+Common strategies include using:
+
+    the same teacher,
+    the same course duration,
+    the same standardized exam,
+    the same instructional time,
+    the same course materials.
+
+Holding conditions constant reduces the chance that group differences are
+caused by factors other than the treatment.
+
+
+
+
+                                                                            14 / 29
+14. Confounding
+A confounding variable is a variable whose effect cannot be separated from
+the effect of the explanatory variable.
+
+For example, if Teaching Style A is taught by Teacher 1 and Teaching Style B is
+taught by Teacher 2, then teacher and teaching style are confounded.
+
+Using the same teacher for both groups helps prevent this particular form of
+confounding.
+
+
+
+
+                                                                                  15 / 29
+15. Appropriate Test for Two Independent Groups
+If there are two separate groups, each student belongs to only one group, the
+explanatory variable is categorical, and the response variable is quantitative,
+this is a two independent samples setting.
+
+Two common procedures are:
+
+ 1. Two-sample t-test
+ 2. Wilcoxon rank-sum test
+
+
+
+
+                                                                                  16 / 29
+16. Parametric Test: Two-Sample t-Test
+The two-sample t-test compares the means of two independent populations.
+
+A typical hypothesis is
+
+                              H 0 : μ1 − μ2 = 0
+
+
+versus
+
+                             HA : μ1 − μ2 ≠ 0.
+
+
+A one-sided alternative may be used if the research question specifies a
+direction in advance.
+
+
+
+
+                                                                           17 / 29
+17. Conditions for the Two-Sample t-Test
+Important considerations include:
+
+    independence between groups,
+    independence within groups,
+    approximately Normal responses for small samples,
+    absence of severe outliers.
+
+For larger samples, the t procedure is usually more robust to moderate non-
+Normality.
+
+
+
+
+                                                                              18 / 29
+18. Pooled vs Welch Two-Sample t-Test
+Pooled t-test
+
+The pooled t-test assumes equal population variances:
+                                         2            2
+                                     σ       = σ .
+                                         1            2
+
+
+
+The pooled variance is
+                                              2                        2
+                                (n1 − 1)s         + (n2 − 1)s
+                         2                    1                        2
+                         sp =                                              .
+                                     n1 + n2 − 2
+
+
+The standard error is
+
+                                                  1           1
+                                SE = sp √                 +        .
+                                                  n1          n2
+
+
+
+
+                                                                               19 / 29
+Welch two-sample t-test
+
+Welch's test does not require equal population variances.
+
+Its standard error is
+
+                                           2           2
+                                       s           s
+                                           1           2
+                            SE = √             +           .
+                                      n1           n2
+
+
+
+
+                                                               20 / 29
+19. Nonparametric Alternative: Wilcoxon Rank-Sum Test
+The Wilcoxon rank-sum test, also called the Mann--Whitney test, is a
+common nonparametric procedure for comparing two independent groups.
+
+It may be considered when the response is quantitative or ordinal,
+observations are independent, Normality is doubtful, or strong outliers make
+a t-test less attractive.
+
+It should not automatically be described as a test of medians in every setting.
+More generally, it compares the locations of the two distributions.
+
+
+
+
+                                                                                  21 / 29
+20. Independent vs Paired Samples
+Independent samples
+
+Different individuals appear in the two groups.
+
+Appropriate procedures include:
+
+    independent two-sample t-test,
+    Wilcoxon rank-sum test.
+
+Paired samples
+
+The same individuals are measured twice, or individuals are explicitly
+matched in pairs.
+
+Appropriate procedures include:
+
+    paired t-test,
+    Wilcoxon signed-rank test.
+
+
+
+
+                                                                         22 / 29
+21. Weaknesses in Experimental Design
+Possible weaknesses include:
+
+    nonrepresentative sampling,
+    use of only one school,
+    use of only one teacher,
+    lack of blinding,
+    treatment contamination,
+    attrition,
+    small sample size,
+    lack of replication across settings.
+
+
+
+
+                                           23 / 29
+22. One School as a Limitation
+If all participants come from one high school, the study may not adequately
+represent Grade 12 students throughout an entire province.
+
+A stronger province-wide design could include students from several schools
+and geographic regions.
+
+
+
+
+                                                                              24 / 29
+23. One Teacher: Strength and Limitation
+Using one teacher has an advantage because it controls teacher-to-teacher
+variation.
+
+However, it can also limit generalizability because a teaching method may
+work differently for different teachers.
+
+A stronger study could include multiple teachers while ensuring teaching
+method is not confounded with teacher.
+
+
+
+
+                                                                            25 / 29
+24. Blinding
+Blinding can reduce bias, although complete blinding is often difficult in
+educational experiments.
+
+For example, exam grading could be performed without the grader knowing
+which teaching group each student belonged to.
+
+
+
+
+                                                                             26 / 29
+25. Standardized Outcome Measurement
+Using the same standardized exam for all treatment groups improves
+comparability and reduces measurement-related confounding.
+
+
+
+
+                                                                     27 / 29
+26. A Practical Framework
+When answering this type of question, ask:
+
+ 1. Who was studied?
+ 2. What population do the researchers want to learn about?
+ 3. What treatment or predictor was manipulated?
+ 4. What outcome was measured?
+ 5. Was the sample randomly selected?
+ 6. Were treatments randomly assigned?
+ 7. What factors were held constant?
+ 8. Are the groups independent or paired?
+ 9. Which parametric test fits?
+10. Which nonparametric test fits?
+11. What limits population inference?
+12. What limits causal inference?
+
+
+
+
+                                                              28 / 29
+27. Quick Decision Table
+
+               Feature                        Interpretation
+Random sampling                    Supports population inference
+No random sampling                 Generalizability may be limited
+Random assignment                  Supports causal inference
+No random assignment               Causal inference is weaker
+Two separate groups                Independent-samples analysis
+Same subjects twice                Paired analysis
+Quantitative response              Compare means/distributions
+Two independent groups, parametric Two-sample t-test
+Two independent groups,
+                                   Wilcoxon rank-sum test
+nonparametric
+Same teacher                       Controls teacher-to-teacher variation
+Only one school                    Limits population generalizability
+                                   May limit generalizability across
+Only one teacher
+                                   teachers
+                                                                           29 / 29
+
