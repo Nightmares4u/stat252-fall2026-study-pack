@@ -1,0 +1,334 @@
+Practice Problem Topic 6: Two-Way ANOVA
+
+1. (Eight parts; 38 marks in total) Gross Domestic Product (GDP) is the total value of everything
+   produced in an economy, including goods and services, and is a common measure of economic
+   growth. In a certain country, an economist wanted to compare the economic growth between two
+   sides of the country (east and west) and between three latitudes (north, central, and south). Thus,
+   within each of 6 areas of the country (NW, CW, SW, NE, CE, and SE), she collected data from a
+   random sample of 5 urban settlements (making an overall sample size of 30 settlements) and rated
+   the percent annual increase in GPD in each settlement.
+
+a) (6 marks) Initially, the economist analyzed the results of the study with two-factor ANOVA (without
+   including interaction), obtaining computer output as shown in Table 1 below (though some values
+   are missing). At the 5% significance level, perform the most appropriate test to determine whether
+   the overall model (without interaction) is significant. Show ALL steps.
+
+Table 1: Output for two-way ANOVA without interaction (Additive Model).
+                              Tests of Between-Subjects Effects
+Dependent Variable: GDP
+                         Type III Sum of
+Source                       Squares                 df         Mean Square      F       Sig.
+Corrected Model                    4.863a                  3           1.621      .362      .781
+Intercept                         393.132                  1         393.132    87.674    <.001
+Side                                3.745                  1           3.745      .835      .369
+Latitude                            1.118                  2             .559     .125      .883
+Error                             116.585                 26           4.484
+Total                             514.580                 30
+Corrected Total                   121.448                 29
+a. R Squared = .040 (Adjusted R Squared = -.071)
+
+H0: The overall model (without interaction) is not significant.
+Ha: The overall (without interaction) model is significant.                                        (1 mark)
+
+Overall SS (Corrected SS) = SSA + SSB = 3.745 + 1.118 = 4.863
+                                                   Corrected SS / Corrected df
+F (Overall model) = F (Corrected model) =
+                                                         SSE / Error df
+             Corrected SS / (a − 1) + (b − 1)           Corrected MS
+         =                                           =
+             SSE /  (n − 1) − (a − 1) − (b − 1)             MSE
+                    4.863 /  (2 − 1) + (3 − 1)                 4.863 / 3    1.621
+         =                                                 =               =         = 0.362       (2.5 marks)
+             116.585 /  (30 − 1) − (2 − 1) − (3 − 1)         116.585 / 26 4.484038
+
+        df = (3, 26)     P > 0.25 There is weak evidence against Ho.
+        Since P > α (0.05), do NOT reject Ho.                                              (1.5 marks)
+Conclusion: At the 5% significance level, the data do not provide sufficient evidence to conclude that the
+overall model without interaction is significant.                                          (1 mark)
+
+
+
+                                                                                                                 1
+b) (6 marks) The economist was not convinced of the results because she had observed different
+   economic trends throughout the country. Without redoing the study, she reanalyzed the same data,
+   while including an interaction term. The computer output in Table 2 below shows two-factor ANOVA
+   with interaction (though some values are missing). Below Table 2 is a line plot showing the mean
+   GDP of the 6 areas of the country. At the 5% significance level, perform the most appropriate test to
+   determine whether this overall model with interaction is significant. Show ALL steps.
+
+Table 2: Output for two-way ANOVA with interaction (Non-additive Model).
+
+                             Tests of Between-Subjects Effects
+Dependent Variable: GDP
+                       Type III Sum
+Source                 of Squares        df           Mean Square        F           Sig.
+Corrected Model             98.128a               5           19.626    20.198          <.001
+Intercept                   393.132               1          393.132   404.596          <.001
+Side                          3.745               1            3.745      3.855             .061
+Latitude                      1.118               2             .559         .575           .570
+Side * Latitude              93.265               2           46.632    47.992      4.1025E-9
+Error                        23.320           24                .972
+Total                       514.580           30
+Corrected Total             121.448           29
+a. R Squared = .808 (Adjusted R Squared = .768)
+
+
+
+              Line plot showing mean GDP for each of the 6 areas
+ 7
+
+ 6
+
+ 5
+
+ 4
+
+ 3
+
+ 2
+
+ 1
+
+ 0
+               North                    Central                        South
+
+                                      West            East
+
+
+
+
+                                                                                                      2
+    H0: The overall interaction model is not significant.
+    Ha: The overall interaction model is significant.                                        (1 mark)
+
+    Overall SS (Corrected SS) = SSA + SSB + SSAB = 3.745 + 1.118 + 93.265 = 98.128
+
+    F (Overall model) = F (Corrected model)
+                      Corrected SS / (ab − 1) Corrected MS
+                  =                          =
+                       Error SS / (n − ab)        MSE
+                       98.128 / ( 2 )( 3) − 1         98.128 / 5   19.6256
+                  =                                  =               =         = 20.198      (2.5 marks)
+                      23.320 / 30 − ( 2 )( 3)        23.320 / 24 0.971667
+        df = (5, 24) OR            F245                                                      (0.5 marks)
+        P-value: P < 0.001 There is extremely strong evidence against H0.
+        Since P < α (0.05), reject H0.                                                       (1 mark)
+
+    Conclusion: At the 5% significance level, the data provide sufficient evidence that the overall model
+    is significant (either the side of the country, latitude and/or the interaction term has an effect on
+    mean GDP.                                                                                (1 mark)
+
+c) (2 marks) Based in the line plot shown above, do you think there is an interaction effect, that is, do
+   the two factors (side of the country and latitude) seem to interact in the way they affect GDP?
+   Explain your answer.
+
+Yes, there seems to be an interaction effect. This is indicated by the fact that the lines (or the line
+segments) are not parallel.
+
+d) (5 marks) Refer to the computer output for two-way ANOVA with interaction (Table 2). At the 5%
+   significance level, perform the most appropriate test to determine whether there is a main effect of
+   the side of the country (west versus east) on mean GDP. Show ALL steps.
+
+    H0: There is no main effect of the side of the country (west versus east) on mean GDP.
+        OR:  (GDP | Latitude, Interaction) = 0 + Latitude + ( Side  Latitude)
+    Ha: There is a main effect of the side of the country (west versus east) on mean GDP.
+       OR:  (GDP | Side, Latitude, Interaction) = 0 + Side + Latitude + ( Side  Latitude)
+                                                                                         (1 mark)
+        F (Main effect of side of country)
+                 SSA / (a − 1)     MSA          3.745 / (2 − 1)           3.745
+         FA =                   =        =                           =          = 3.854      (2 marks)
+                SSE / (n − ab) MSE 23.320 / (30 − (2)(3)) 0.971667
+                  df = [(a − 1), (n − ab)] = [(2 − 1), (30 − (2)(3))] = (1, 24)
+        OR        Fna−−ab1 = F302−−1(2)(3) = F241                                            (0.5 marks)
+        P-value: 0.05 < P < 0.10 There is moderate evidence against H0.
+        Since P > α (0.05), do not reject H0.                                              (1 mark)
+    Conclusion: At the 5% significance level, the data do not provide sufficient evidence to conclude that
+    there is a main effect of the side of the country (west versus east) on mean GDP.      (0.5 marks)
+
+
+
+
+                                                                                                            3
+e) (5 marks) Refer to the computer output for two-way ANOVA with interaction (Table 2). At the 5%
+   significance level, perform the most appropriate test to determine whether there is a main effect of
+   latitude (North, Central or South) on mean GDP. Show ALL steps.
+
+    H0: There is no main effect of latitude on mean GDP.
+        OR:  (GDP | Side, Interaction) =  0 + Side + ( Side  Latitude)
+    Ha: There is a main effect of latitude on mean GDP.
+       OR:  (GDP | Side, Latitude, Interaction) = 0 + Side + Latitude + ( Side  Latitude)
+                                                                                        (1 mark)
+        F (Main effect of latitude)
+                SSB / (b − 1)     MSB          1.118 / (3 − 1)           0.559
+        FB =                   =        =                           =          = 0.575    (2 marks)
+               SSE / (n − ab) MSE 23.320 / (30 − (2)(3)) 0.971667
+                 df = [(b − 1), (n − ab)] = [(3 − 1), (30 − (2)(3))] = (2, 24)
+        OR       Fnb−−ab1 = F303−−1(2)(3) = F242                                          (0.5 marks)
+        P-value: P > 0.25 There is weak evidence against H0.
+        Since P > α (0.05), do not reject H0.                                             (1 mark)
+
+    Conclusion: At the 5% significance level, the data do not provide sufficient evidence to conclude that
+    there is a main effect of latitude on mean GDP.
+                                                                                           (0.5 marks)
+
+f) (5 marks) Refer to the computer output for two-way ANOVA with interaction (Table 2). At the 5%
+   significance level, perform the most appropriate test to determine whether there is an interaction
+   effect between the side of the country and latitude. (In other words, test whether the effect of the
+   side of the country on mean GDP depends on latitude.) Show ALL steps.
+
+     H0: There is no interaction effect between the side of the country and latitude.
+         OR:  (GDP | Side, Latitude, Interaction) = 0 + Side + Latitude
+     Ha: There is an interaction effect between the side of the country and latitude.
+        OR:  (GDP | Side, Latitude, Interaction) = 0 + Side + Latitude + ( Side  Latitude)
+                                                                                      (1 mark)
+       F (Interaction effect of side*latitude)
+                SSAB / (a − 1)(b − 1) MSAB 93.265 / (2 − 1)(3 − 1)   46.6325
+        FAB =                        =     =                       =         = 47.992
+                  SSE / (n − ab)       MSE   23.320 / (30 − (2)(3)) 0.971667
+                                                                                          (2 marks)
+        df = [(a − 1)(b − 1), (n − ab)] = [(2 − 1)(3 − 1), (30 − (2)(3))] = (2, 24)
+                      −1)( b −1)
+        OR       Fn(−aab         = F30(2−−(2)(3)
+                                          1)(3−1)
+                                                  = F242                                  (0.5 marks)
+        P-value: P < 0.001 There is extremely strong evidence against H0.
+        Since P < α (0.05), reject H0.                                                    (1 mark)
+
+   Conclusion: At the 5% significance level, the data provide sufficient evidence to conclude that there is
+   an interaction effect between the side of the country and latitude.
+                                                                                          (0.5 marks)
+
+
+
+
+                                                                                                          4
+g) (6 marks) For this part of the question, compare the additive model (without interaction) in Table 1
+   and the non-additive model (with interaction) in Table 2. At the 5% significance level, perform the
+   most appropriate test to determine whether there is an interaction effect between the side of the
+   country and latitude in the way that they affect mean GDP, after accounting for the side of the
+   country and latitude. Show ALL steps.
+
+     H0: There is no interaction effect between the side of the country and latitude.
+         OR:  (GDP | Side, Latitude, Interaction) = 0 + Side + Latitude
+             [Additive model (No interaction) >>> Reduced model]
+     Ha: There is an interaction effect between the side of the country and latitude.
+        OR:  (GDP | Side, Latitude, Interaction) = 0 + Side + Latitude + ( Side  Latitude)
+                                                                                      (1 mark)
+           [Non-additive model (With Interaction) >>> Full model]
+    df E (Re duced ) = (n − 1) − (a − 1) − (b − 1) = (30 − 1) − (2 − 1) − (3 − 1) = 26
+    df E ( Full ) = n − ab = 30 − (2)(3) = 24                                              (0.5 marks)
+              [ SSE (reduced ) − SS E ( full )] [df E (reduced ) − df E ( full )]
+          F=
+                                  SSE ( full ) / df E ( full )
+              [116.585 − 23.320] [26 − 24] 93.265 / 2 46.6325
+          F=                                     =             =                = 47.992   (2 marks)
+                         23.320 / 24                 0.971667 0.971667
+
+
+        df = [ Extra df , df E ( Full )] = (26 − 24), 24 = (2, 24)                       (0.5 marks)
+        P-value: P < 0.001. There is extremely strong evidence against H0.
+        Since P < α (0.05), reject H0.                                                     (1 mark)
+
+   Conclusion: At the 5% significance level, the data provide sufficient evidence that there is an
+   interaction effect between the side of the country and latitude in the way that they affect mean GDP,
+   after accounting for the side of the country and latitude.
+                                                                                           (1 mark)
+
+h) (3 marks) Compare your answers in part (f) and part (g). Explain why you either get the same answer
+   or different answers. Also, state whether either of your answers in parts (f) and (g) (or both parts)
+   support the answer you wrote in part (c).
+
+   When we tested for the interaction effect using the full (non-additive) model in part (f), we directly
+   calculated the effect of the interaction term by using the Sum-of-squares of the interaction term
+   given in the output table, divided by its df. Then in part (g), where we tested for interaction by
+   comparing the additive and non-additive models, we used the Extra SS F-test and subtracted SSE
+   (reduced model) - SSE (full model). Since the additive model does not include interaction but the
+   non-additive model does, when we compare these two models, it was the same thing as testing for
+   interaction using the full model. For both methods, we obtained the same answer: F = 47.992, df =
+   (2, 24), and P < 0.001 and, in addition, the conclusions are the same. The answers to both parts (f)
+   and (g) gave support to the answer in part (c) that the non-parallel lines in the line plot indicates
+   likely interaction.
+
+
+
+
+                                                                                                            5
+2. (Two parts; 10 marks in total) Coral reefs are very important keystone ecosystems for many marine
+   organisms in the tropics and subtropics. Besides being threatened by global climate change, coral
+   reefs are under threat from outbreaks of the Crown-of-Thorns Starfish (COTs). A coral reef ecologist
+   wanted to determine whether there was a significant difference in COTs density between three
+   reefs (Mbudya, Pangavini, and Bongoyo). He chose a randomized block design where blocks were
+   different depths on the reef. He recorded COTs density at 5 different depths (1, 2, 4, 8 and 12
+   meters) on each of the three reefs. Use of the SPSS output below (with some numbers missing) to
+   answer the questions in parts (a) and (b).
+
+                       Tests of Between-Subjects Effects
+Dependent Variable: COTs_Density
+Source             Type III Sum      df      Mean Square          F         Sig.
+                    of Squares
+Corrected Model          64.667a         6        10.778        28.116        .000
+Intercept                256.267         1       256.267       668.522        .000
+Reef                        4.933        2         2.467         6.435        .022
+Depth                     59.733         4        14.933        38.957        .000
+Error                       3.067        8           .383
+Total                    324.000        15
+Corrected Total           67.733        14
+a. R Squared = .955 (Adjusted R Squared = .921)
+
+
+
+
+                                                                                                      6
+(a) (5 marks) At the 5% significance level, test whether there is a difference in mean COTs density
+    between the three reefs.
+
+H0: There is no difference in mean COTs density between the three reefs.
+Ha: There is a difference in mean COTs density between reefs (means of at least two reefs are different).
+                                                                                        (1 mark)
+                         SSTR / (k − 1)      MSTR   4.933 / (3 − 1)     2.4665
+        FTreatment =                       =      =                   =        = 6.434
+                       SSE / (k − 1)(b − 1) MSE 3.067 / (3 − 1)(5 − 1) 0.3834
+                                                                                           (2 marks)
+                 df = [(k − 1), (k − 1)(b − 1)] = [(3 − 1), (3 − 1)(5 − 1)] = (2,8)
+                         ( k −1)     ((3−1)
+                OR F( k −1)(b−1) = F(3−1)(5−1) = F8
+                                                  2
+
+
+                0.01 < P < 0.025          There is strong evidence against H0.
+                Since P < α (0.05), reject H0.                                             (1.5 marks)
+
+Conclusion: At the 5% significance level, the data provide sufficient evidence to conclude that there is a
+       difference in mean COTs density between reefs (the means of at least two reefs are different).
+                                                                                          (0.5 marks)
+
+
+(b) (5 marks) At the 5% significance level, test whether there is a difference in mean COTs density
+    between blocks (depths on the reef).
+
+H0: There is no effect of the block factor (depth on reef) on mean COTs density.
+Ha: There is an effect of the block factor.
+                                                                                           (1 mark)
+                     SSBL / (b − 1)      MSBL   59.733 / (5 − 1)    14.933
+         FBlocks =                     =      =                   =        = 38.957
+                   SSE / (k − 1)(b − 1) MSE 3.067 / (3 − 1)(5 − 1) 0.3834
+                                                                                           (2 marks)
+                 df = [(b − 1), (k − 1)(b − 1)] = [(5 − 1), (3 − 1)(5 − 1)] = (4,8)
+                         ( b −1)     ((5−1)
+                OR F( k −1)(b−1) = F(3−1)(5−1) = F8
+                                                  4
+
+
+                P < 0.001        There is extremely strong evidence against H0.
+                Since P < α (0.05), reject H0.
+                                                                                          (1.5 marks)
+Conclusion: At the 5% significance level, the data provide sufficient evidence to conclude that there is a
+       difference in mean COTs density between blocks (depths on the reef) or there is an effect of
+       blocks (depth on the reef) on mean COTs density.
+                                                                                          (0.5 marks)
+
+
+
+
+                                                                                                             7
+
