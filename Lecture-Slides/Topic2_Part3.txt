@@ -1,0 +1,917 @@
+Inferences for One and Two
+    Populations (Part 3)
+
+
+
+                             1 / 39
+Topic 2: General T-tools
+ 1. Introduction: Background material and definitions.
+ 2. T-tools confidence interval, illustrated using μ.
+ 3. T-tools hypothesis test, illustrated using μ.
+ 4. T-tools for μ1 − μ2 .
+ 5. More on assumptions and transformations.
+
+
+
+
+                                                         2 / 39
+T-tools Hypothesis Test
+The goal of a hypothesis test is to compare two competing claims
+(hypotheses) about unknown parameter(s).
+
+These are the:
+
+    Null hypothesis, H0 ("H naught")
+    Alternative hypothesis, Ha ("H a")
+
+Null Hypothesis
+
+The null hypothesis is often a statement that the parameter is equal to a
+particular value indicating:
+
+    no effect,
+    no difference,
+    no change,
+    no consequence.
+
+
+
+
+                                                                            3 / 39
+Alternative Hypothesis
+
+The alternative hypothesis is often a statement that the parameter is in a
+range indicating:
+
+    some effect,
+    some difference,
+    some change,
+    some consequence.
+
+
+
+
+                                                                             4 / 39
+T-tools Test Set-up
+The general null hypothesis is
+
+                    H0 : Parameter = Hypothesized Value.
+
+
+The alternative hypothesis can take one of three forms.
+
+Right-tailed test
+
+                    Ha : Parameter > Hypothesized Value.
+
+
+
+Left-tailed test
+
+                    Ha : Parameter < Hypothesized Value.
+
+
+
+Two-tailed test
+
+                    Ha : Parameter ≠ Hypothesized Value.
+
+
+
+
+                                                           5 / 39
+Example 1: Brewery Alcohol Content
+A brewery wants to estimate the mean alcohol content, μ, of one of its new
+beers.
+
+Sixteen batches were measured, each from a different day, and their alcohol
+content was measured in percent. They observed
+
+                 n = 16,      ȳ = 5.097,      sy = 0.3076.
+
+
+Assume all batches are brewed under the same conditions and that alcohol
+content varies approximately according to a Normal distribution.
+
+
+
+
+                                                                              6 / 39
+Question (d)
+New regulations indicate that the alcohol content in beer cannot exceed 5%. A
+consumer group claims the brewery is producing beer with over 5% alcohol.
+
+Carry out a test to explore their claim.
+
+The research claim is represented by
+
+                                  Ha : μY > 5.
+
+
+The hypotheses are therefore
+
+                                  H 0 : μY = 5
+
+
+versus
+
+                                  Ha : μY > 5.
+
+
+
+
+                                                                                7 / 39
+The question is whether a sample of n = 16 with
+
+                        ȳ = 5.097   and       sy = 0.3076
+
+
+actually implies that
+
+                                     μY > 5.
+
+
+
+
+                                                             8 / 39
+Question (e)
+Suppose instead that the regulation is that beer cannot exceed 4.8%.
+
+The hypotheses become
+
+                               H0 : μY = 4.8
+
+
+versus
+
+                               Ha : μY > 4.8.
+
+
+
+
+                                                                       9 / 39
+Logic of a Test
+The general logic of a hypothesis test is:
+
+ 1. Assume that the null hypothesis H0 is true. The value in the null
+    hypothesis is called the hypothesized value.
+ 2. Collect evidence (data).
+ 3. Based on the data, measure the strength of the evidence against H0 in
+    favour of Ha .
+
+
+
+
+                                                                            10 / 39
+P-value
+The p-value is the measure used for the strength of the evidence against H0 in
+favour of Ha .
+
+Definition
+
+The slides define the p-value conceptually as
+
+
+P (if H0 is true, another sample would produce just as much or more evidence ag
+
+
+
+
+Important Property
+The smaller the p-value, the stronger the evidence against H0 in favour of Ha .
+
+
+
+
+                                                                                  11 / 39
+t Test Statistic
+Recall the general T-ratio:
+
+                                 Estimate − Parameter
+                   T -ratio =                              ∼ tdf .
+                                       S.E.(Estimate)
+
+
+The t test statistic is defined as the observed T-ratio under H0 :
+
+                                     Estimate − H0 Value
+                             ∗
+                         t       =
+                             0
+                                       S.E.(Estimate)
+
+
+
+
+                                                                     12 / 39
+Computing the P-value
+Suppose
+
+                  H0 : Parameter = Hypothesized Value.
+
+
+
+
+Right-tailed Test
+If
+
+                  Ha : Parameter > Hypothesized Value,
+
+
+then
+
+                                                   ∗
+                            p-value = P (tdf > t )
+                                                   0
+
+
+
+
+The observed test statistic is typically positive when the data point in the
+direction of this alternative.
+
+
+
+
+                                                                               13 / 39
+Left-tailed Test
+
+If
+
+                   Ha : Parameter < Hypothesized Value,
+
+
+then
+                                                   ∗
+                            p-value = P (tdf < t )
+                                                   0
+
+
+
+
+The observed test statistic is typically negative when the data point in the
+direction of this alternative.
+
+Two-tailed Test
+
+If
+
+                   Ha : Parameter ≠ Hypothesized Value,
+
+
+then
+                                                    ∗
+                           p-value = 2P (tdf > |t |)
+                                                    0
+
+
+
+
+The two-tailed p-value includes probability in both tails of the t distribution.
+                                                                                   14 / 39
+Test Set-up
+                 H0 : Parameter = Hypothesized Value
+
+
+versus one of
+
+                 Ha : Parameter > Hypothesized Value,
+
+
+                 Ha : Parameter < Hypothesized Value,
+
+
+or
+
+                 Ha : Parameter ≠ Hypothesized Value.
+
+
+
+Test Statistic
+
+                                  Estimate − H0 Value
+                          ∗
+                      t       =
+                          0
+                                    S.E.(Estimate)
+
+
+
+
+                                                        15 / 39
+P-value
+Right-tailed:
+                                    ∗
+                          P (tdf > t ).
+                                    0
+
+
+
+Left-tailed:
+                                    ∗
+                          P (tdf < t ).
+                                    0
+
+
+
+Two-tailed:
+                                     ∗
+                         2P (tdf > |t |).
+                                     0
+
+
+
+
+Conclusion
+Interpret the p-value.
+
+
+
+
+                                            16 / 39
+T-tools Test Application 1: Parameter = μ       Y
+
+
+
+This is the one-sample T-tools test for a population mean.
+
+The degrees of freedom are
+
+                               df = n − 1.
+
+
+
+Test Set-up
+
+                               H 0 : μY = μ0
+
+
+versus one of
+
+                              H a : μY > μ0 ,
+
+
+                              H a : μY < μ0 ,
+
+
+or
+
+                              H a : μY ≠ μ0 .
+
+
+
+
+                                                             17 / 39
+Test Statistic
+Since
+                                   ¯
+                        Estimate = Y
+
+
+and
+
+                                         SY
+                             ¯
+                        S.E.(Y ) =             ,
+                                         √n
+
+
+the test statistic is
+
+                                     ¯
+                                     Y − μ0
+                             ∗
+                         t       =
+                             0
+                                     SY /√ n
+
+
+
+
+                                                   18 / 39
+P-value
+For a right-tailed test,
+                                                  ∗
+                            p-value = P (tn−1 > t ).
+                                                  0
+
+
+
+For a left-tailed test,
+                                                  ∗
+                            p-value = P (tn−1 < t ).
+                                                  0
+
+
+
+For a two-tailed test,
+                                                  ∗
+                           p-value = 2P (tn−1 > |t |).
+                                                  0
+
+
+
+
+                                                         19 / 39
+Example 1(d): Testing Whether Mean Alcohol Content Exceeds 5%
+From the sample,
+
+                n = 16,         ȳ = 5.097,        sy = 0.3076.
+
+
+Therefore,
+
+                                 sy       0.3076
+                        ¯
+                     SE(Y ) =         =            = 0.0769.
+                                √n         √16
+
+
+The hypotheses are
+
+                                 H 0 : μY = 5
+
+
+versus
+
+                                 Ha : μY > 5.
+
+
+
+
+                                                                  20 / 39
+The observed test statistic is
+
+                                          5.097 − 5
+                                  ∗
+                              t       =               = 1.261.
+                                  0
+                                            0.0769
+
+
+Since
+
+                                      df = n − 1 = 15,
+
+
+the right-tailed p-value is
+
+                                          P (t15 > 1.261).
+
+
+Using the t-table, the slides give
+
+                                  p-value ∈ (0.10, 0.15)
+
+
+
+with an annotated actual value of approximately
+
+                                      p-value ≈ 0.113.
+
+
+
+
+                                                                 21 / 39
+Example 1(e): Testing Whether Mean Alcohol Content Exceeds 4.8%
+The hypotheses are
+
+                                      H0 : μY = 4.8
+
+
+versus
+
+                                      Ha : μY > 4.8.
+
+
+The observed test statistic is
+
+                                      5.097 − 4.8
+                              ∗
+                          t       =                 = 3.862.
+                              0
+                                        0.0769
+
+
+The right-tailed p-value is
+
+                                      P (t15 > 3.862).
+
+
+
+
+                                                                  22 / 39
+The slides give
+
+                         p-value ∈ (0.0005, 0.001)
+
+
+
+with an annotated actual value of approximately
+
+                            p-value ≈ 0.00077.
+
+
+
+
+Interpreting the P-value
+The p-value measures the strength of the evidence against H0 in favour of Ha .
+
+The smaller the p-value, the stronger the evidence against H0 in favour of
+Ha .
+
+
+
+
+                                                                                 23 / 39
+Guidelines for Strength of Evidence
+The slides provide the following guidelines.
+
+     P-value                             Interpretation
+p < 0.01           Convincing to strong evidence against H0
+0.01 < p < 0.05    Strong to moderate evidence against H0
+                   Moderate to suggestive, but inconclusive evidence against
+0.05 < p < 0.10
+                   H0
+
+
+p > 0.10           Weak evidence against H0
+
+
+
+
+                                                                               24 / 39
+Applying the Guidelines to Example 1(d)
+Since
+
+                        p-value ∈ (0.10, 0.15),
+
+
+                                μY > 5.
+
+
+
+Applying the Guidelines to Example 1(e)
+
+Since
+
+                      p-value ∈ (0.0005, 0.001),
+
+
+                               μY > 4.8.
+
+
+
+
+                                                   25 / 39
+Statistical Significance
+The significance level is defined as
+
+             α = P (rejecting H0 ∣ H0 is true) = P (Type I Error)
+
+
+
+Common choices are
+
+                           α = 0.01,    0.05,    0.10.
+
+
+
+Decision Rule
+
+Calculate the p-value and compare it with α.
+
+If p-value ≤ α
+
+There is statistically significant evidence against H0 in favour of Ha at level α
+.
+
+Therefore,
+
+                          Reject H0 in favour of Ha .
+
+
+
+                                                                                    26 / 39
+       Rejecting H0 does not imply that H0 is false.
+
+If p-value > α
+
+There is statistically insignificant evidence against H0 at level α.
+
+Therefore,
+
+                               Fail to reject H0 .
+
+
+
+    This does not imply that H0 is true.
+    Never say "accept H0 ."
+
+
+
+
+                                                                       27 / 39
+Example 1 Conclusions at α = 0.05
+Suppose
+
+                                    α = 0.05.
+
+
+
+Part (d)
+
+For testing
+
+                  H 0 : μY = 5       versus       Ha : μY > 5,
+
+
+the p-value satisfies
+
+                        p-value ∈ (0.10, 0.15) > 0.05.
+
+
+Therefore, there is statistically insignificant evidence to suggest that
+
+                                     μY > 5
+
+
+at the 5% significance level.
+
+Thus,
+
+                        Fail to reject H0 at α = 0.05.
+                                                                           28 / 39
+Part (e)
+For testing
+
+                H0 : μY = 4.8        versus       Ha : μY > 4.8,
+
+
+the p-value satisfies
+
+                        p-value ∈ (0.0005, 0.001) < 0.05.
+
+
+Therefore, there is statistically significant evidence to suggest that
+
+                                    μY > 4.8
+
+
+at the 5% significance level.
+
+Thus,
+
+                   Reject H0 in favour of Ha at α = 0.05.
+
+
+
+
+                                                                         29 / 39
+Notes and Cautions
+1. Never "Accept" H0
+
+The p-value is not a measure of the evidence for H0 .
+
+A large p-value only indicates that there is weak evidence against H0 ; it does
+not show that H0 is true.
+
+For large p-values, one may conclude that the data are consistent with H0 ,
+but not that H0 is true.
+
+2. Always State the Significance Level
+
+If significance is being judged, the chosen significance level must be clear.
+
+There is no default value of α.
+
+For example, the following statement is incomplete:
+
+       With a p-value of 0.048, we have significant evidence against H0 in
+       favour of Ha .
+
+The conclusion depends on the chosen α.
+                                                                                  30 / 39
+For example, with
+
+                       p = 0.048       and       α = 0.01,
+
+
+there is statistically insignificant evidence against H0 at the 1% significance
+level, so we fail to reject H0 .
+
+3. Always Report the P-value
+
+Without the actual p-value, there is little indication of the actual strength of
+the evidence against the null hypothesis.
+
+For example, suppose
+
+                                    α = 0.05.
+
+
+Consider p-values
+
+                         0.048       and      0.000001.
+
+
+Both results are statistically significant at α = 0.05, but the strength of the
+evidence is dramatically different.
+
+
+
+
+                                                                                   31 / 39
+Now consider
+
+                           0.048       and       0.051.
+
+
+One is classified as significant and the other as insignificant at α = 0.05, even
+though the results are very similar.
+
+4. "Significant" Does Not Imply "Strong"
+
+For example, consider
+
+                        p = 0.09       and      α = 0.10.
+
+
+The result is statistically significant at the 10% level, but the evidence against
+H0 is not necessarily strong.
+
+
+
+5. "Insignificant" Does Not Imply "Weak"
+
+For example, consider
+
+                        p = 0.02       and      α = 0.01.
+
+
+The result is statistically insignificant at the 1% level, but that does not mean
+the evidence against H0 is weak.
+
+
+                                                                                     32 / 39
+Connecting Hypothesis Tests and Confidence Intervals
+
+A key note is that the confidence intervals used are two-sided. Therefore, to
+make a direct comparison between a confidence interval and a test, the
+corresponding two-sided p-value should be considered.
+
+
+
+
+                                                                                33 / 39
+General Connection
+For a two-sided hypothesis test
+
+                  H 0 : μ = μ0    versus    H a : μ ≠ μ0 ,
+
+
+at significance level α:
+
+    If the corresponding (1 − α)100% confidence interval contains μ0 , we
+    fail to reject H0 .
+    If the corresponding (1 − α)100% confidence interval does not contain
+    μ0 , we reject H0 .
+
+
+
+
+                                                                            34 / 39
+Connection for the Brewery Example
+The earlier 90% confidence interval for the mean alcohol content was
+approximately
+
+                                (4.96, 5.23).
+
+
+Since a 90% confidence interval corresponds to
+
+                                  α = 0.10,
+
+
+it can be compared with a two-sided hypothesis test at the 10% significance
+level.
+
+
+
+
+                                                                              35 / 39
+Testing the Hypothesized Value 5
+The value
+
+                                        5
+
+
+is contained in the 90% confidence interval
+
+                                 (4.96, 5.23).
+
+
+Therefore, the corresponding two-sided test would fail to reject
+
+                                  H0 : μ = 5
+
+
+at
+
+                                   α = 0.10.
+
+
+Because the sample mean satisfies
+
+                                     ȳ > 5,
+
+
+the right-tailed p-value is half of the corresponding two-tailed p-value.
+
+
+
+                                                                            36 / 39
+Testing the Hypothesized Value 4.8
+The value
+
+                                      4.8
+
+
+is not contained in the 90% confidence interval
+
+                                 (4.96, 5.23).
+
+
+Therefore, the corresponding two-sided test rejects
+
+                                 H0 : μ = 4.8
+
+
+at
+
+                                  α = 0.10.
+
+
+Since
+
+                                   ȳ > 4.8,
+
+
+the right-tailed p-value is smaller than the corresponding two-tailed p-value.
+
+
+
+                                                                                 37 / 39
+Summary
+For a one-sample T-tools hypothesis test for a population mean,
+
+                               H 0 : μY = μ0 ,
+
+
+with alternatives
+
+         H a : μY > μ0 ,    H a : μY < μ0 ,          or   H a : μY ≠ μ0 ,
+
+
+the test statistic is
+
+                                           ¯
+                                           Y − μ0
+                                   ∗
+                               t       =
+                                   0
+                                           SY /√ n
+
+
+
+with
+
+                                df = n − 1.
+
+
+
+
+                                                                            38 / 39
+The p-value measures the strength of evidence against H0 in favour of Ha .
+
+Key principles:
+
+    Smaller p-value ⇒ stronger evidence against H0 .
+    p ≤ α ⇒ reject H0 .
+
+    p > α ⇒ fail to reject H0 .
+
+    Never "accept" H0 .
+    Always report the p-value.
+    Always specify α when discussing statistical significance.
+    Statistical significance and strength of evidence are related but are not the
+    same concept.
+    A two-sided (1 − α)100% confidence interval and a two-sided test at
+    level α lead to corresponding conclusions about whether the
+    hypothesized value is plausible.
+
+
+
+
+                                                                                39 / 39
+
