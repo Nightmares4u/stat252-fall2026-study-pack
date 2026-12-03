@@ -1,0 +1,1112 @@
+                          UNIVERSITY OF ALBERTA
+
+
+
+
+                           INTRODUCTION TO
+                          APPLIED STATISTICS II
+
+                                         STAT 252
+
+
+
+                                LECTURE NOTES
+
+                              Dr. Greg M. Wagner
+
+
+
+
+               "Learning is not attained by chance, it must be sought for
+                     with ardor and attended to with diligence".
+
+                                         - Abigail Adams
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                           Topic 1 – Page 1
+STAT 252 – TOPIC ONE: INTRODUCTION & RESEARCH DESIGN
+
+
+Table of Contents for Topic 1
+
+1.1 Objectives of the Course
+
+1.2 Best Approach to Learning Statistics
+
+1.3 What is Statistics?
+
+1.4 Populations and Samples
+
+1.5 Components of Research Design
+    1.5.1 Study Units (Within the Context of the Target Population and Study Area/Sites)
+    1.5.2 Variables
+         1.5.2.1 Types of Variables: Data Scales and Recording Levels
+         1.5.2.2 Types of Variables: Their Roles in Research
+    1.5.3 Spatial Aspects of Design
+    1.5.4 Temporal Aspects of Design
+    1.5.5 Techniques and Methods of Data Collection
+    1.5.6 Sampling Strategies and Randomness: More about Where and When
+    1.5.7 Overall Type of Design: Observational Research versus Experimental Research
+         1.5.7.1 Observational studies or surveys & Inferences that Can Be Made
+         1.5.7.2 Experimental Studies & Inferences that Can Be Made
+     1.5.8 Specific Types of Research Designs with Respect to Variables and Hypotheses Being Tested
+     1.5.9 Practice Problem on Research Design
+
+1.6 Descriptive Statistics
+
+1.7 The Normal Distribution
+
+1.8 The Sampling Distribution of the Sample Mean
+
+1.9 Inferential Statistics: The Concept and Processes of Hypothesis testing and Determining Confidence
+    Intervals
+    1.9.1 Research Objectives and Formulation of Hypotheses
+    1.9.2 Test Statistic, Critical Values, Rejection Region and Nonrejection Region
+    1.9.3 Type I and Type II Errors and the Power of the Test
+    1.9.4 Steps in Testing Hypotheses Statistically
+    1.9.5 Selection of the Most Appropriate Statistical Procedures
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                          Topic 1 – Page 2
+TOPIC ONE: INTRODUCTION & RESEARCH DESIGN
+
+
+1.1 Objectives of the course
+• Learning statistical methods and their application in research (practical approach).
+• Review the concepts of summarizing and describing data with graphs and numbers.
+• Performing statistical inference
+    o Provides meaningful interpretation of data.
+    o Enables us to draw sound scientific research conclusions, based on data collected during a study
+    o Also tells us the probability that we are wrong when drawing each conclusion, that is, determines
+       the chance of error.
+• Learning to do statistical analysis with a computer.
+
+1.2 Best Approach to Learning Statistics
+• STATS is a systematic approach to presenting research findings and drawing conclusions.
+• Therefore, BE systematic and organized in solving problems.
+• Understand the PROCESSES involved in statistical analysis.
+• See the logic (little memorization required).
+• Learn by doing – Practice makes perfect; nowhere is that truer than in statistics.
+• Participate – ask questions, answer questions, give ideas.
+• Active learning.
+• Revise throughout the course; do not wait until the last minute.
+• You cannot “cram” for a statistics exam, because then you will not understand the processes.
+• There is no need to be afraid of statistics—it is enjoyable.
+• Fear is a block to learning—consciously put it out of your mind.
+
+•   Attendance in ALL lectures IS ESSENTIAL in order to perform well in this course. If a student’s
+    attendance is poor, even just passing may be unlikely. Also, during lectures you must be fully
+    attentive, interactive and write detailed notes.
+
+•   My lecture notes posted on blackboard contain basic theory, definitions, graphs, and explanations
+    that are tedious to write in class.
+    o It is important that you print these and bring them to class so that you can annotate them while I
+        am explaining them.
+    o My notes also contain blank spaces (demarcated with green and red arrows), especially later in
+        the course, in which you will be required to write additional notes by hand in class.
+    o These notes to write in class will mainly include step-by-step examples and illustrations, which we
+        will work through together as a way of promoting active learning.
+
+
+1.3 What is Statistics?
+
+Statistics = the science of collecting, classifying, analyzing, describing, and presenting data as well as
+drawing scientific conclusions about the phenomena being studied.
+
+Statistics is the science of learning from data.
+
+Statistics is a way of reasoning in order to help us understand the world around us (both society and
+nature).
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 1 – Page 3
+Statistics involves 3 main aspects:
+
+    1.   Research Design = planning and designing appropriate ways of collecting data for the
+         investigation of a particular scientific problem.
+             • In this course, that also means understanding the research design of a presented
+                 problem in order to select the most appropriate method of analysis.
+
+    2.   Descriptive Statistics = description, summarization and presentation of data using both
+         numerical and graphical methods (sometimes called exploratory data analysis).
+
+    3.   Inferential Statistics = drawing scientific conclusions and making predictions about a population
+         (as well as measuring the reliability of those conclusions), based on data obtained from a sample
+         from that population. It involves:
+             • Hypothesis tests
+             • Confidence intervals
+             • Making an estimate about a population, based on a sample.
+
+Statistic(s) = a calculated or estimated statistical quantity, such as mean, t statistic, correlation coefficient
+         (r), F-statistic, etc.
+
+Purpose of Statistics is to have an objective, unbiased approach to learning from data:
+           • To see the bigger picture (so you can see the forest instead of the trees).
+           • To compare treatments or groups in order to see which one is better, bigger, more
+              effective, etc.
+           • To look for causation (cause-and-effect relationships) or association between variables.
+
+ Application of Statistics
+• In all branches of natural and social sciences, particularly where variation occurs, e.g.:
+            Biological sciences                   Sociology
+            Agricultural sciences                 Economics
+            Medical sciences                      Commerce
+            Earth sciences                        Education
+            Engineering                           Psychology
+• Less application in exact sciences such as some branches of physics, where there is no variation in
+   phenomena because they follow precise laws of physics.
+            o E.g., if you throw a ball of a certain weight, in a certain direction with a certain velocity,
+                you know exactly what its path will be and where it will fall, with no variation.
+
+•   Statistical analysis forms the basis for scientific papers, government publications, education
+    surveys, etc.
+
+•   Therefore, Statistics is extremely important and indispensable.
+
+•   For you as undergraduates, this course will:
+        o Empower you to properly conduct undergraduate research projects in several of your other
+            courses.
+        o Prepare you for later employment in research jobs.
+        o Help you to understand reports or any literature that presents research results, even if you
+            yourself are not required to conduct research.
+        o Thus, enhance your performance in many types of jobs.
+        o Provide you with the fundamentals you require to do a Master’s degree or Ph.D.
+        o Facilitate planning, making the best decisions and taking the most appropriate actions, even
+            in our everyday lives.
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                 Topic 1 – Page 4
+1.4 Populations and Samples
+
+Population (Target Population or Population of Interest)
+       = the entire collection of all individuals or items under consideration in a statistical study.
+   • The target population should be clearly defined since there are populations within populations.
+Population size (N) = total number of individuals or items in the population under study.
+Census = collecting data from the entire population.
+   • Often too expensive or even impossible to undertake; therefore, a sample is taken.
+
+Sample = a subset of individuals from the population. Data are only recorded on these individuals.
+      • A sample is a relatively small number of observations from the population being investigated.
+      • Use of the word “sample”:
+           ▪ In some types of research, the term “sample” is used to mean one observation.
+           ▪ In statistics, the term “sample” means a collection of measurements from a population.
+Sample size (n) = number of individuals or observations in a single sample.
+
+Inferential statistics - uses information from a sample to make decisions, conclusions, and predictions
+        about the entire population.
+
+
+
+
+Parameter versus Statistic
+      Parameter = a descriptive measure of a population (symbolized by Greek letters), e.g.,
+                population mean  , population standard deviation  , and slope of the population
+                  regression line 1 .
+        Statistic = a descriptive measure of a sample used to estimate a parameter, e.g., sample mean
+        y , sample standard deviation s , and slope of the sample regression line ̂1 .
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 1 – Page 5
+1.5 Components of Research Design
+
+•   Research design is advance planning, which helps to avoid mistakes or oversights in the research.
+•   Improves the reliability of the results.
+•   Appropriate research design ensures getting the most reliable and conclusive results.
+•   Understanding research design helps you to select the most appropriate analysis of data.
+
+Components of Research Design are list in this textbox and explained in detail below
+
+    Components of a research design that must be planned in advance of conducting a
+    research project and understanding these components helps to select the most
+    appropriate analysis:
+
+       •   Study units (within the context of the target population and study area/sites)
+       •   Variables
+       •   Spatial Aspects of Design
+       •   Temporal Aspect of Design
+       •   Techniques and Methods of Data Collection
+       •   Sampling strategy & Randomness: More about Where and When
+       •   Overall Type of Research Design: Observational versus Experimental
+
+
+•   These are sometimes referred to as the “W’s” of research: “Who, What, Where, When, Why, and How”,
+    though this classification is often somewhat simplistic.
+•   The “Why” is the importance, significance, and relevance of the study.
+
+
+1.5.1 Study Units (Within the Context of the Target Population and Study Area/Sites)
+
+Study Units
+• Study units are the individuals, or subjects (people, animals, objects, or things) about which information
+   is required and on which measurements are recorded.
+• These are sometimes referred to as the units of analysis or cases.
+• In an experimental study, these can be referred to as experimental units and in an observation study,
+   they may be referred to as units of observation.
+• In agricultural research, these are the pre-determined plots where different treatments are applied.
+• Study units are sometimes considered as the “Who” component of research, though this term only
+   applies to social sciences.
+
+1.5.2 Variables
+
+Variable
+• A variable is a characteristic that varies from one study unit (individual, subject, person, or thing) to
+    another.
+• There is natural variation in everything, so when you take measurements on several individuals or
+    subjects, you will get various values, thus the term “variable”.
+• The characteristic being measured on the study units depends upon the particular research.
+• Often several variables are measured on each study unit.
+• Sometimes regarded as the “What” component of research design (what is measured or recorded).
+• If possible, include a plan of the scales and units to be used for recording variables.
+• In social sciences, these may be opinions, behavior, attitudes, perception, etc.
+• In physics – weight, force, energy, light, etc.
+• In biology – growth rate, chlorophyll content, height, density, color, etc.
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                               Topic 1 – Page 6
+Distribution of a variable = all the values that a variable takes on.
+Data = the values of a variable, i.e., actual measurements/observations recorded for each variable.
+Datum = individual piece of data (an observation) or a single measurement.
+
+
+1.5.2.1 Types of Variables: Data Scales and Recording Levels
+• The type of variables recorded affects the statistical tests to be applied in the analysis.
+• The terms below apply to types of variables and types of data.
+
+Categorical Variables (also called Qualitative Variables) Recorded on a Nominal Scale
+• A categorical variable is a nonnumerically valued variable and does not follow an ordered sequence.
+• Values of the variable are classified by some quality or attribute, i.e., the values are put into
+   categories.
+• A categorical variable cannot be measured, but rather, the frequencies of individuals in the categories
+   are counted to obtain numbers to analyze the data.
+• Examples: color, regions of a country (north, south, east, west); marital status; like or dislike a certain
+   hobby or activity; yes, no, or indifferent to something; types of animals; types of items to purchase;
+   languages.
+• Data are recorded on a nominal scale (nominal refers to “names”).
+
+Ordinal Scale Variables/Data
+• Data or observations which can be put in order from lowest to highest, but which do not have a constant
+   interval between successive units, i.e., the data can be ranked.
+• Relative magnitudes are known, so many types of statistical analysis can be applied.
+• For example, when assessing the quality of a product, an ordinal scale of 1 – 5 can be used, where 1
+   = very poor, 2 = poor, 3 = moderate, 4 = good, 5 =very good.
+
+Quantitative Variables
+• A quantitative variable is a numerically valued variable.
+• Constant interval size between successive units.
+• Discrete versus continuous quantitative variables
+   o Discrete or discontinuous quantitative variable – a quantitative variable that can only take on
+       specific values, usually whole numbers.
+       ▪ a countable variable.
+       ▪ e.g., number of people, animals, stars must be whole numbers.
+   o Continuous quantitative variable = a quantitative variable that can have an infinite number of
+       values between any observed range.
+       ▪ a measurable variable.
+       ▪ e.g., the weight of a person may be 71 kg or 72 kg or an infinite number of values in between,
+           such as 71.42 kg or 71.42893 kg, depending upon the accuracy of the scale or balance.
+       ▪ time, distance, and height (regardless of units) are always continuous variables.
+
+Indicator Variables (Dummy Variables)
+• Categorical variables that are coded in order to obtain quantitative variables that can be analyzed using
+    hypotheses tests like ANOVA and regression.
+• Responses to a question, Yes or No, can be coded as 1 = Yes, 0 = No.
+• Three categories are coded as combinations of 0 and 1.
+    (E.g., z1 = z2 = 0 for downtown; z1 = 1 , z2 = 0 for inner suburbs; z1 = 0 , z2 = 1 for outer suburbs).
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 1 – Page 7
+Derived Variables and Indices (or Indexes)
+• This is when a combination of categorical, ordinal, and/or quantitative variables are recorded and the
+   values are multiplied, divided, added, or otherwise combined to obtain one derived quantitative variable
+   with units (e.g., basal area of mangroves calculated as cm2/25-m2 plot).
+• Or they can be combined to obtain an index (without units).
+   Example 1: If numbers of individuals of each species in an area are recorded as individuals per square
+   hectare, a species diversity index can be calculated, such as:
+                                                        k
+                                                              fi   fi
+        Shannon-Weaver index of diversity: H ' = −      n log n
+                                                       i =1
+•   Example 2: Fish biomass index = number of fish per size category x size category index (where 1 = 0
+    – 10 cm, 2 = 10 – 20 cm, 3 = 20 – 30 cm, 4 = > 30 cm).
+
+
+1.5.2.2 Types of Variables: Their Roles in Research
+
+Explanatory and Response Variables
+• Explanatory or Predictor variables (sometimes referred to as independent variables) = variables
+   of interest that are hypothesized to explain or affect other variables in the study, but which are not likely
+   to be affected by those other variables.
+• Response variable (sometimes referred to as a dependent variable) = variable that is hypothesized
+   to be affected by the explanatory or independent variables.
+• E.g., age and height of a growing child – height does not affect age, but age affects height.
+• The hypotheses being tested are based on the explanatory and response variables in the study.
+• Generally, the application of explanatory variables must either precede or occur during the same time
+   period as the expected reaction of the response variable.
+
+Extraneous variables
+• These are possible explanatory variables that are NOT of interest or are NOT related to the purpose of
+    the study, though they could be of interest in a different study.
+• May potentially affect the response variable, interfere with the study and lead to “experimental error”.
+• These are sometimes variables that are not measured or cannot be measured (confounding, hidden or
+    lurking variables).
+
+Factors (Categorical predictor variables)
+• When explanatory variables, which are categorical, are applied as treatments in an experiment or
+   considered as levels in an observational study, they are usually referred to as factors.
+• The researcher tries to determine the effects of the different factor levels on the response variable.
+
+1.5.3 Spatial Aspects of Design
+• The “Where” component of research design.
+• Linked to the study units – where are they sampled and measured?
+• Involves the way the observations or replicates are arranged in space (distance, area, or volume).
+• Study sites and geographical location of target populations.
+
+1.5.4 Temporal Aspects of Design
+• The “When” component of research design – the way observations or replicates are arranged in time.
+• Time period (year, month, time of day) and frequency of observations.
+• Start, end, frequency of recording the variables.
+
+1.5.5 Techniques and Methods of Data Collection
+• The “How” component of research design.
+• Specific methods and techniques used to take measurements of the variables or to record data.
+• The specific techniques to be applied will differ from one field of natural or social science to the other.
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                Topic 1 – Page 8
+1.5.6 Sampling Strategies and Randomness: More about Where and When
+• Study units or individuals on which data are recorded must be randomly sampling from the target
+    population so that they truly represent the population.
+• Random sampling = the selection of individuals or study units from a population without bias, such
+    that:
+    1. All individuals have an equal chance of selection (or each possible sample of a given size is equally
+       likely to be the one obtained).
+    2. The selection of individuals is independent, i.e., the selection of one does not affect the selection of
+       others.
+• Random sampling ensures that the sample is as representative as possible of the entire population.
+• Sampling strategy an given study must specify the way observations are recorded in space and time.
+• Sampling must eliminate bias as much as possible because bias over-emphasizes or under-
+    emphasizes some characteristics of the population.
+
+•   Types of random sampling include simple random sampling (SRS), systematic random sampling,
+    stratified random sampling, and cluster random sampling.
+
+
+1.5.7 Overall Type of Design: Observational Research versus Experimental Research
+
+1.5.7.1 Observational studies or surveys & Inferences that Can Be Made
+• Observational studies may be conducted in almost all fields, but when conducted in order to get
+    opinions from people it is often called a sample survey or social survey.
+• Aims at estimating population parameters.
+• Researcher collects data about a particular phenomenon as it occurs in nature or in society.
+• Randomness
+    • Random sampling (or random selection) of study units (individuals) from the target population.
+• Variables of interest are measured or recorded for the study units.
+• No imposing of treatments on the subjects or individuals.
+• No manipulation or control of any variables or conditions.
+• Extraneous variables cannot be controlled.
+• Population inferences – can be made if there is random selection from the target population.
+• Causal interferences – can NOT be made, that is, causation or cause-and-effect relationships among
+    variables can NOT be established because there are so many unmeasured factors (or extraneous
+    variables) that may affect the variable being measured.
+• May suggest possible cause-and-effect relationships or correlations among variables and this can later
+    lead to setting up an experiment to test for causation.
+
+1.5.7.2 Experimental Studies & Inferences that Can Be Made
+• Researcher “sets up” an experiment (an active process).
+• Randomness = Randomization
+    o First, study units (experimental units) are randomly selected from the target population.
+    o Secondly, the experimental units are randomly assigned to treatment and control groups.
+• Manipulation of predictor or explanatory variables (factors) – the researcher changes them
+    deliberately.
+    o Treatment groups – exposed to new conditions, that is, one or more levels of the predictor variable
+        or factor being manipulated; the treatments are imposed upon these groups.
+    o Control groups – exposed to the usual level of the manipulated variable or not exposed to it at all
+    o E.g., In an experiment where one is testing the effects of fertilizers on plant growth.
+        ▪ Control group is subjected to the usual conditions of soil, water, light, etc., but no fertilizer.
+        ▪ Experimental groups are subjected to the same conditions + different types of fertilizers or
+             different amounts of the same fertilizer.
+    o In the case of human subjects, the control group receives a placebo, so the subjects don’t know
+        whether they are receiving a treatment or not (e.g., in medical research it is an inert substance).
+    o In some studies, it is difficult to have a control, but it is best to have a control when possible.
+
+STAT 252: Applied Statistics II – Greg Wagner                                                Topic 1 – Page 9
+•   Extraneous variables (or lurking variables) are controlled or made constant for all treatment and
+    control groups.
+    o E.g., if you are testing the effect of fertilizer on plant growth, then light, soil type, water, etc. are
+        extraneous variables and must be kept constant for all treatments.
+•   Response variable is measured or recorded for all experimental units in the treatment and control
+    groups to see if these variables are affected by the predictor variables.
+•   Can establish causation (cause-and-effect relationships) between variables.
+•   Population inferences – can be made if there is random selection from the target population.
+•   Causal interferences – can be made if there is random assignment to treatment and control groups.
+•   Although experimental studies lead to more definite conclusions than observational studies, it may be
+    impossible or unethical to set up an experiment for some types of studies.
+
+Replication
+• Replication of each treatment and control is important.
+• Replication is required to:
+   o Check or confirm the results,
+   o Apply statistical analysis – analysis is based on replicates, and
+   o Increase the power of the test.
+• No. of replicates = no. of observations in a sample or sample size (n).
+
+Dichotomous Tree on Types of Inferences Possible for Observation and Experiment
+
+         Random selection                 Random assignment                    Inferences Possible
+     from the target population              to treatments
+
+                                                                       Both population inferences and
+                                                    Yes
+                    Yes                                                causal inferences can be made
+
+                                                                       Population inferences can be
+                                                    No
+                                                                       made, but causal inferences cannot
+
+                                                                       Causal inferences can be made,
+                   No                               Yes
+                                                                       but population inferences cannot
+
+                                                                       Neither type of inference can be
+                                                    No
+                                                                       made
+
+A Proper Observational Study
+   • Involves random selection (sampling) from the target population.
+A Proper Experiment
+   • Involves random selection from the target population, followed by random assignment to the
+       treatments, though occasionally the random selection from the population may not be possible.
+
+
+1.5.8 Specific Types of Research Designs with Respect to Variables and Hypotheses Being Tested
+
+•   The following specific types of research design will be discussed in detail in this course:
+       o Completely randomized single-factor design (independent sample design)
+       o Paired design
+       o Randomized block design
+       o Completely randomized two-factor design
+       o Simple linear regression
+       o Multiple linear regression
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 1 – Page 10
+1.5.9 Practice Problem on Research Design
+
+In 2016, a researcher in a health product company in Toronto wanted to test whether a new health drink
+he had developed is effective in improving the general health of their customers. He sent emails to all
+their customers asking for volunteers to participate in the study. It took one month to organize the study.
+A total of 100 customers wanted to participate. From this group, he asked for volunteers who wanted to
+join the treatment group and consume the new health drink daily, with 65 customers responding that they
+wanted to try the drink. The remaining 35 customers formed the control group and were not given the
+health drink. After six months, the researcher measured heartbeat rates (in beats per minute), cholesterol
+levels (in milligrams per deciliter), and fitness level (on a scale of 1-15, based on performance in several
+exercise tests) of all participants.
+>>>>>>>>>>
+
+(a) Identify the study units.
+
+
+
+
+(b) What is the population of interest?
+
+
+
+
+(c) What is/are the explanatory variable(s)? State the type of data scale used (e.g., categorical, ordinal,
+    etc.) for recording the explanatory variable(s).
+
+
+
+
+(d) What is/are the response variable(s)? State the type of data scale used (e.g., categorical, ordinal, etc.)
+    for recording the response variable(s).
+
+
+
+
+(e) Give details of where the study was conducted.
+
+
+
+
+(f) Give details of regarding temporal aspects of the study.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 1 – Page 11
+(g) Is this an observational or experimental study? Very briefly explain your answer.
+
+
+
+
+(h) Based on this study, will it be possible to make either population inferences or causal inferences or
+    both? Briefly explain your answer.
+
+
+
+
+(i) Based on the description of the study given above, what are the possible weaknesses of this study.
+     There are at least six weaknesses.
+
+
+
+
+>>>>>>>>>>
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 1 – Page 12
+1.6 Descriptive Statistics
+
+Categorical Data (NOT covered in this course)
+   • Data are summarized as frequencies of observations for each category of each variable.
+   • Graphs used: pie charts, simple bar graphs, multiple bar graphs, and stacked bar graphs.
+
+Quantitative Data
+• Describing the distribution of a quantitative variable involves 3 aspects:
+   1. Shape – symmetric, left skewed, or right skewed.
+   2. Center – the middle of the distribution.
+   3. Spread – variation or dispersion of the distribution.
+• These 3 aspects can be determined approximately by looking at graphs and more exactly by
+   numerical calculations, e.g., mean, median, standard deviation, variance.
+
+   Numerical Summaries
+                                                        n
+
+                        y + y2 +              + yn     y     i
+       Sample mean: y = 1                            = i =1
+                               n                          n
+       Sample median: middle observation in the data set
+
+       Mode = one or more points in a frequency distribution that have the greatest frequency
+
+       Sample variance = sum of squared deviations from the mean
+                                 Sample size – 1
+                                                                        2
+                             n                  n
+                                                         1 n 
+                         ( y − y )
+                                  i
+                                        2
+                                              
+                                              i =1
+                                                   yi
+                                                     2
+                                                       −      yi
+                                                         n  i =1 
+                    s = i =1
+                     2
+                                            =
+                                 n −1                   n −1
+                     y
+
+                                                                                n
+
+                                                                               ( y − y )
+                                                                                             2
+                                                                                       i
+       Sample standard deviation: s y =             sample variance = s y2 =   i =1
+                                                                                      n −1
+       Quartiles: divide a data set or distribution into 4 equal parts
+
+
+Comparison of Mean, Median and Mode
+   • Mean is the center of gravity of the distribution (e.g., histogram).
+   • Median divides the area under the curve into two equal halves.
+   • Median is a resistant measure because it is more robust to extreme values or skewness than
+      the mean and therefore is a better measure of center for a very skewed distribution.
+   • Mean is not a resistant measure of center, because it is seriously influenced by skewness
+      (pulled in the direction of a few extreme observations).
+   • Mode is the only measure of center that can also be used for qualitative data. Distributions may
+      be unimodal, bimodal, or multimodal.
+
+Choice of Measures of Center and Spread
+   • For symmetric distributions, the best measure of center is the mean, and the best measure of
+       spread is standard deviation or variance.
+   • For skewed distributions, the best measure of center is the median and the best measure of
+       spread is the Interquartile Range (IQR = Q3 – Q1).
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                Topic 1 – Page 13
+                                                 median
+                     mode
+                                                 mean
+
+
+
+
+                               Symmetric distribution
+
+                                        (mode)
+                                        median
+                                        mean
+
+
+
+
+        Right-skewed                                                   Left-skewed
+
+Five-Number Summary
+       Five-Number Summary = Min, Q1, Q2, Q3, Max
+
+Outliers = observations that lie outside the overall pattern of the data.
+   • May be due to recording error, may belong to a different population, or may just be unusually
+        extreme observations.
+
+Graphs used for quantitative data
+   1. Histograms
+   2. Dotplots
+   3. Stemplots
+   4. Boxplots
+   5. Normal probability plots
+   6. Scatter diagrams (xy graphs)
+
+
+1.7 The Normal Distribution
+
+Characteristics of the normal curve (normal distribution):
+   • Bell shaped (a special type of symmetrical shape).
+   • Centered at the mean (μ).
+   • Is completely defined by its mean and standard deviation.
+   • Notation: N(μ, σ) defines a given normal distribution.
+   • The measures of center (mean, median and mode) are all equal.
+   • The normal curve extends indefinitely in both directions, approaching, but never touching, the
+       horizontal axis.
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                        Topic 1 – Page 14
+   The Empirical Rule for the Normal Model (Also known as the 68.26 – 95.44 – 99.74 Rule)
+
+   Any normally distributed variable follows these properties:
+      • 68.26% of all observations lie within one standard deviation on either side of the mean.
+      • 95.44% of all observations lie within two standard deviations on either side of the mean.
+      • 99.74% of all observations lie within three standard deviations on either side of the mean.
+   Note: This rule, in fact, gives any normal curve its characteristic bell-shape.
+
+
+Application of the Z-Score Formula to a Normal Distribution
+   • z-score tells us how far a particular measurement is from the mean in terms of SDs.
+
+   The Standardized Version of a Normally Distributed Variable y
+   For a normally distributed variable y, defined by N(μ, σ), a particular value of y can be converted
+   to a corresponding z value by:
+                                                      y−
+                                                 z=
+                                                      
+   A standardized normal variable always has:
+                  • Shape: bell-shaped
+                  • Center: Mean = 0
+                  • Spread: Standard deviation = 1
+
+
+
+
+1.8 The Sampling Distribution of the Sample Mean
+
+Sampling distribution of the sample mean = distribution of the values of the variable y , for a variable y
+and a given sample size n. In statistics, this term is equivalent to the terms:
+            o Distribution of the variable y , and
+            o Distribution of all possible sample means of a given sample size.
+
+Sampling Distribution for a Normally Distributed Variable
+
+   Sampling Distribution of the Sample Mean for a Normally Distributed Variable
+
+   If a variable y of a population is normally distributed with mean μ and standard deviation  , then,
+   for samples of size n (even if n is small):
+        1. Shape: The sampling distribution of all possible sample means (known as variable y ) is
+           also normally distributed, regardless of sample size.
+
+        2. Center: The mean of the sampling distribution (mean of the sample means) is:  y =  y
+        3. Spread: The standard deviation of the sampling distribution (SD of the sample means) is:
+                   y
+            y =
+                     n
+            (This is also referred to as the Standard Error (SE) of the sample mean.)
+
+                                                                     y 
+            Thus: If y    N (  ,  ) , then y   N   y =  y , y =    
+                                                                      n
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 1 – Page 15
+The Standardized Version of the variable y (the sample mean)
+
+   Standardized version of the variable y (the sample mean):
+                                         y −
+                                   z=
+                                        y / n
+
+
+
+
+The Sampling Distribution for ANY Type of Distribution
+
+The Central Limit Theorem (CLT)
+   • One of the most important theorems in Statistics
+
+   The Central Limit Theorem (CLT)
+
+   Regardless of the distribution of the variable under study, for a relatively large sample size (n ≥ 30),
+   the variable y is approximately normally distributed. The approximation becomes better with
+   increasing sample size.
+
+
+Sampling Distribution for ANY Variable that is NOT Normally Distributed
+
+   Sampling Distribution of the Sample Mean for a Variable that is NOT Normally Distributed
+
+       1. Shape: Regardless of the distribution of variable y, if the sample size is large (n ≥ 30), the
+          sampling distribution of all possible sample means (i.e., the distribution of the variable y )
+          is approximately normally.
+
+       2. Center: The mean of the sampling distribution (mean of the sample means) is:  y =  y
+       3. Spread: The standard deviation of the sampling distribution (SD of the sample means) is:
+                   y
+            y =
+                    n
+           (This is also referred to as the Standard Error (SE) of the sample mean.)
+
+                                                                                       y 
+           Thus: CLT: If y      ?(  ,  ) , then for n  30, y  N   y =  y ,  y =    
+                                                                                        n
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 1 – Page 16
+1.9 Inferential Statistics: The Concept and Processes of Hypothesis testing and Determining
+        Confidence Intervals
+
+•    Statistical analysis is an essential and integral part of research and the scientific process.
+
+
+Flow Chart of the Scientific Process
+    Planning and Preparation
+        • Raising research questions
+        • Defining the research problem and setting research
+           objectives
+        • Reviewing literature/available information
+        • Formulating hypotheses
+        • Establishing the research design/sampling strategy)
+        • Mobilizing resources
+        • Work plan and timeframe
+        • Proposal writing
+                                                                               Preliminary
+                                                                              data analysis
+                                                                              may require
+                                                                             re-formulation
+    Data Collection                                                          of hypotheses
+       • Pilot testing research/sampling design
+       • Lab and field procedures
+       • Applying techniques used in particular disciplines
+
+
+
+
+    Analyzing, Interpreting and Presenting Data                                             Research report
+       • Descriptive and inferential statistics                                                provides
+       • Selection of the most appropriate statistical test                                recommendations
+       • Hypothesis testing                                                                     defining
+       • Drawing conclusions and presenting data                                             new research
+                                                                                             problems and
+                                                                                              hypotheses
+
+
+
+    Scientific Writing and Presentation of Research
+    Findings
+        • Merging data presentation with scientific writing
+        • Types of Publications and Presentations
+        • Format and Style in Scientific Writing and
+            Presentation
+        • Citing literature and writing references
+        • First draft to printing the manuscript
+
+
+     •   Statistics is required every step of the way (all components highlighted in yellow).
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                 Topic 1 – Page 17
+•   Inferential Statistics involves drawing conclusions about an entire population based on analysis of
+    data obtained from a sample. It includes two main aspects:
+        o Hypothesis Testing
+        o Confidence Intervals
+•   For any given research problem, there is an appropriate hypothesis test and a corresponding
+    confidence interval that can be applied to solve the problem.
+•   The appropriate hypothesis test and the corresponding confidence interval give the same conclusion.
+
+
+1.9.1 Research Objectives and Formulation of Hypotheses
+    • Discussion of this topic will help to connect the study of statistics with its important application in
+        research.
+
+Research objectives
+   • Scientists raise research questions which lead to objectives
+   • Research objectives are the focal point of any research project
+   • Generally, each objective has two possible outcomes
+       o These form two possible hypotheses:
+          ▪ The null hypothesis and
+          ▪ The alternative hypothesis
+   • Example:
+       o Research Question: Which of two varieties of rice give better yield?
+       o Research objective: To determine whether there is a difference in the yield of two varieties
+           of rice.
+       o Each objective has two possible outcomes or hypotheses
+          ▪ Null hypothesis: There is no difference in yield between the two varieties of rice.
+          ▪ Alternative hypothesis: There is a difference in yield between the two varieties of rice.
+
+    Null and Alternative Hypotheses
+
+    Null hypothesis (symbolized as H0): A statement that says that there is no difference (among
+    groups, etc.) or no relationship (among variables).
+        • Null refers to “nothing”.
+        • This is actually the hypothesis that is being tested in an inferential statistical test.
+
+    Alternative hypothesis (symbolized as Ha): A statement which gives the alternative to the null
+    hypothesis, i.e., it states that there is a difference or there is a relationship.
+
+
+Research Hypothesis versus Statistical Hypotheses
+
+    Research hypothesis
+     • The researcher makes a prediction about the one outcome that he/she expects will be verified by
+        the study, based on knowledge of the field of study and review of the relevant literature on the
+        topic.
+     • This predicted outcome is the research hypothesis.
+     • Usually it is the alternative hypothesis, but occasionally it may be the null hypothesis.
+     • After completing the study, the researcher applies inferential statistical analysis to data from a
+        sample in order to test his/her hypothesis to determine whether it is true.
+            o Then the researcher draws a conclusion or makes inferences about the entire
+                population under study.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 1 – Page 18
+Statistical hypotheses
+    • These are the null and alternative hypotheses.
+    • When performing statistical analysis on the data, it is actually the null hypothesis that is tested.
+
+
+Two types of objectives/hypotheses encountered in research
+
+    1. Differences between two or more groups/treatments of one variable
+           • Analyzed with such inferential statistical tests such as the two-sample t test and ANOVA.
+
+        Example:
+        Null hypothesis: There is no difference in the effectiveness of four types of drugs in the
+        treatment of malaria.
+
+        Alternative hypothesis: There is a difference in the effectiveness of four types of drugs in the
+        treatment of malaria.
+
+    2. Relationships between two or more variables, which could be positive or negative (inverse)
+       relationships
+            • Analyzed with inferential statistical procedures such as correlation and regression
+                analysis.
+
+        Example:
+        Null hypothesis: There is no relationship between time (in years) and the coverage of Arctic Sea
+        ice (in millions of square kilometers).
+
+        Alternative hypothesis: There is a relationship between time (in years) and the coverage of
+        Arctic Sea ice (in millions of square kilometers).
+
+
+
+1.9.2 Test Statistic, Critical Values, Rejection Region and Nonrejection Region
+
+Test statistic = the statistic used as a basis for deciding whether the null hypothesis should be rejected,
+        e.g., t statistic, z statistic or correlation coefficient, r.
+   • Calculated value (observed value) of the test statistic
+             o calculated from the data collected.
+   • Critical value of the test statistic
+             o obtained from a table showing its theoretical distribution.
+             o forms a borderline separating the rejection and nonrejection regions.
+
+Rejection region = the set of values for the test statistic that leads to rejection of the null hypothesis.
+
+Nonrejection region = the set of values of the test statistic that leads to nonrejection of the null
+       hypothesis.
+
+Alpha (α) = Type I error or significance level, i.e., area under the curve in the rejection zone.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                               Topic 1 – Page 19
+      Reject H0                Do not reject H0                Reject H0
+
+
+
+
+         α/2                                                      α/2
+
+
+
+
+Rejection region             Nonrejection region                 Rejection region
+
+        Rejection/Nonrejection regions for two-tailed tests
+
+
+1.9.3 Type I and Type II Errors and the Power of the Test
+
+                                                           Null Hypothesis (H0)
+                                                               (in reality) is:
+                                                     True                         False
+ Decision        Do not reject H0               Correct decision               Type II error
+                                                   (no error)
+                 Reject H0                        Type I error              Correct decision
+                                                                                (no error)
+
+
+Type I error = rejecting H0 when it should not be rejected because it is in fact true. [You concluded there
+is a difference when actually there isn’t.]
+     • P (Type I error) =  (significance level),
+          i.e., the probability of committing a Type I error is  (alpha).
+     • The Type I error can be determined by examining the theoretical distribution of the test statistic.
+     • The risk factor.
+Type II error = not rejecting H0 when it should be rejected because it is in fact false. [You concluded
+there is no difference when actually there is.]
+     • p (Type II error) =  (Beta)
+     • The Type II error is generally not determined in a hypothesis test.
+Power of a statistical test = 1- = a correct decision
+     = probability of rejecting a H0 when it should be rejected because it is in fact false
+     • The power of a test can be increased [or the p (Type II error) can be decreased] by:
+                o Increasing sample size (n).
+                o Selecting the most powerful statistical test for the situation.
+Relationship between Type I and Type II Error Probabilities
+     • For a fixed sample size, the smaller we specify the significance level, α, the larger will be the
+          probability, β, of not rejecting a false hypothesis.
+     • Balancing Type I and Type II Error probabilities is important
+                o Assess the risks involved in each.
+                o Increasing sample size decreases the Type I Error.
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                            Topic 1 – Page 20
+1.9.4 Steps in Testing Hypotheses Statistically
+
+  Steps in Hypothesis Testing
+
+  Step 1: Choose appropriate statistical test based on purpose and assumptions
+         [e.g., t test, analysis of variance, correlation, etc.]
+     • Consider: Type of hypothesis you are testing (difference between groups of one variable
+          or relationship between variables).
+     • Consider: types of variables, number of populations, etc.
+     • Consider: what is given and what is asked for (purpose).
+          [See “Diagram for Selection of Hypothesis Tests”]
+
+  Step 2: State Hypotheses
+           [Null hypothesis (H0) and Alternative hypothesis (Ha)]
+     Also, identify the significance level ().
+     • Generally, should be set by the researcher in advance.
+     • In this course, it will usually be specified in the question.
+     • If a question does not specify alpha (α), a common alpha to assume is  = 0.05 or 5%,
+          (which means that there should be less than a 5% chance of making a mistake).
+
+  Step 3: Calculate the test statistic.
+     • Gives the calculated value (or observed value) of the test statistic.
+
+  Step 4: Decide to reject H0 or not reject H0 and state the strength of the evidence against H0
+     • Find the P-value (probability of a Type I error) by examining the table of the theoretical
+          distribution showing the critical values of the test statistic (e.g., t-table, F-table, etc.) at the
+          appropriate n or df
+     • Apply rules for rejecting H0 or not rejecting H0 (P-value approach)
+
+          1.     If the P-value ≤ , we reject H0.
+                 [and conclude that the alternative hypothesis is true]
+
+          2.     If the P-value > , we do not reject H0.
+                 [We conclude that the data do not provide sufficient evidence to reject the null
+                 hypothesis (or support the alternative hypothesis)]
+
+  Step 5: Interpretation (conclusion) in words in terms of the research problem being
+          investigated.
+
+
+Guidelines for Using P-values as Criteria for Rejection of H0 and Statistical Significance
+
+        P-value           Evidence for Rejection of H0
+     (Risk factor)
+       P > 0.10           Weak
+   0.05 < P ≤ 0.10        Moderate
+   0.01 < P ≤ 0.05        Strong
+   0.001 < P ≤ 0.01       Very strong
+       P ≤ 0.001          Extremely strong
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                  Topic 1 – Page 21
+Difference between alpha (α) and P-value
+    • Alpha (α) (significance level) = the maximum probability of the Type I error that you will allow
+        when rejecting Ho (used as a cutoff or criterion for making the decision).
+    • P-value = the observed probability of the Type I error that you find based on the data obtained,
+        calculation of the observed test statistic and examination of the appropriate statistical table.
+
+Hypothesis Testing is Conservative (Scientists Don’t Jump to Conclusions)
+   • You might wonder why we don’t reject H0 if P < 0.50 because then we have more than a 50%
+      chance that we will be correct in rejecting H0.
+   • But in science we never want to jump to conclusions, so we want to be at least 90% certain (P ≤
+      0.10) or 95% certain (P ≤ 0.05) before we draw our conclusion.
+
+
+1.9.5 Selection of the Most Appropriate Statistical Procedures
+
+Criteria to be considered when selecting of the most appropriate analysis are as follows:
+    • Type of data recorded (categorical, quantitative, etc.)
+    • Research/Sampling design
+    • Type of hypothesis being tested:
+             o Difference between groups/populations/treatments
+             o Relationships between variables
+    • Nature of the data obtained (check the assumptions)
+             o Do they fit the assumptions of a parametric test?
+             o After transformation, do they fit the assumptions of a parametric test?
+             o If not, do they fit the assumptions of a nonparametric test?
+
+
+Overall Approach to Choosing Parametric Tests, Data Transformations, or Nonparametric Tests
+
+
+                           Test assumptions of the parametric test
+                          that is appropriate for the research design
+
+
+            Data Fit                                                      Data not fit
+           Assumptions                                                    Assumptions
+
+
+
+     Perform parametric test                               Transform the data and test whether
+                                                               the transformed data fit the
+                                                                       assumptions
+
+                                Transformed data                                  Transformed data do
+                                Fit assumptions                                   Not fit assumptions
+
+
+
+
+                            Perform parametric test                      Perform nonparametric
+                             on transformed data                                  test
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                           Topic 1 – Page 22
+
