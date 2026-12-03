@@ -1,0 +1,286 @@
+                                     Stat 252 – Homework # 3 Solutions – Fall 2026
+
+STAT 252 Homework 3 (45 marks) – Due Wednesday, October 28 at 9:59 pm
+
+For questions that state, “SHOW ALL STEPS”, write all the steps of a hypothesis test or confidence interval
+as indicated below. For other questions that say do “NOT” show all steps, read the question carefully and
+follow the exact instructions regarding what is required.
+
+Whenever you are asked to “carry out the most appropriate test” and “SHOW ALL STEPS”:
+i)    Select the most appropriate hypothesis test and define the parameter(s) of interest, unless they are
+      already defined in the question.
+ii)   State clearly the null and alternative hypothesis in terms of the parameter(s).
+iii)  Calculate the test statistic being sure to state its components.
+iv)   Calculate df. Determine the P-value for the test AND state the strength of the evidence against H0.
+      State whether P is less than or greater than alpha and, based on this comparison, decide whether to
+      reject or not reject H0.
+v)    Based on the research problem and referring to the significance level given, write a conclusion in
+      words.
+
+Whenever you are asked to calculate a “confidence interval” and “SHOW ALL STEPS”:
+i)    State the critical value of the test statistic.
+ii)   Calculate the confidence interval, stating its components (estimate and standard error).
+iii)  Interpret the interval.
+
+Other: If you need to use the t-table and the t-distribution you need is NOT on the table, round your
+degrees of freedom DOWN to the nearest one.
+
+
+1. (Ten parts; 33 marks in total) Consider a SLR model to explore the association between selling price of a
+   house (in thousands of dollars) and the square footage of the house. Use the SPSS output given below
+   based on a random sample of 108 houses. Assume that all the assumptions are met for the required
+   analysis.
+
+    Use the following model for parts (a) – (j):
+         µ(price | sqft) = 0 +  1(sqft)
+
+
+
+
+                                               ANOVAa
+Model                      Sum of Squares        df      Mean Square       F         Sig.
+1         Regression              854698.400                                           .000a
+          Residual
+          Total                1170535.000
+a. Dependent Variable: Price
+b. Predictors: (Constant), sqft
+
+
+                                                                                                               1
+                            Stat 252 – Homework # 3 Solutions – Fall 2026
+
+
+
+
+a) (2 mark) According to the linear regression model, what is the predicted price of a house that is 2,000
+   square feet?
+   From the output, ˆ ( price | sqft ) = 18.056 + 0.2154644 sqft
+   For a house that is 2,000 square feet, ˆ ( price | sqft ) = 18.056 + (0.2154644)(2, 000) = 448.9848
+   Therefore a 2,000 square foot house is predicted to have a price of 448.9848 (in thousands of dollars),
+   that is, $448,984.80.
+
+b) (2 marks) What is the linear correlation coefficient for the relationship between price and square feet?
+
+          SSREGR   854,698.400
+   R2 =          =              = 0.7302
+          SSTOTAL 1,170,535.000
+   Since the slope is positive, r = + R = + 0.730 = +0.8545 .
+                                        2
+
+
+   Thus, the linear correlation between price and square feet is approximately 0.8545.
+
+c) (2 marks) What is the standard error of the model (standard deviation of the residuals)?
+
+   SS Error = SSTOTAL − SS REGR = 1,170,535.000 − 854,698.400 = 315,836.600
+                      SS Error   315,836.600
+   ˆ = MS Error =             =             = 2979.590566 = 54.585626
+                      n−2          108 − 2
+
+d) (6 marks) Is there a linear relationship between average price and square footage? Carry out the most
+   appropriate test using the t-distribution to answer this question. Use a significance level of 0.01.
+
+              H 0 : 1 = 0
+   (1 mark ) 
+              H a : 1  0
+                
+                             ˆ
+                 Estimate = 1 = 0.2154644.
+                
+   (2.5 marks)  S .E.( Estimate) = S .E.( ˆ1 ) = 0.0127218.
+                                                                        ˆ
+                Test − Statistic = t * = Estimate − H 0 value = 1 = 0.2154644 − 0 = 16.937.
+                                    0
+                                                S .E.( Estimate)      SE ( ˆ1 ) 0.0127218
+                
+   (1.5 marks) p − value = 2 P(tn − 2 | t0* |) = 2 P(t106  16.937)  2(0.0005)  0.001.
+               Or P < 0.001. There is extremely strong evidence against Ho.
+                  P < α (0.01), therefore reject H0.
+
+    (1 mark) At the 1% significance level, there is sufficient evidence to conclude that there is a linear
+    relationship between square footage and mean selling price of a house.
+                                                                                                             2
+                                  Stat 252 – Homework # 3 Solutions – Fall 2026
+
+e) (4 marks) Calculate a 98% confidence interval for the slope of the regression line describing the
+   relationship between square footage and mean selling price of a house.
+
+    For 98% confidence,
+     C.V . = t* /2,n − 2 = t0.02/2,108
+                             *                 *           *
+                                        − 2 = t0.01,106  t0.01,100 = 2.364                (1 mark)
+
+     Estimate : ˆ1 = 0.2154644              S.E.( Estimate) = SE( ˆ1 ) = 0.0127218
+    The 98% confidence interval for slope is then:
+           Estimate  {CV  SE ( Estimate)}
+               0.2154644  (2.364)(0.0127218)
+               0.2154644  0.0300743
+               ( 0.185,0.246)                                                              (2 marks)
+
+    Conclusion: It is estimated with 98% confidence that slope of the regression line describing the
+    relationship between square footage and mean selling price of a house is between $185 and $246.
+    (Note the data for selling price of a house is in thousands of dollars, so multiply the endpoints of the
+    confidence interval by 1000.)
+                                                                                         (1 mark)
+
+
+f) (5 marks) Calculate a 96% confidence interval for the average price of houses that are 1500 square
+   feet.
+
+    Solution:
+    Estimate: ˆ (Y | x = 1500) = ˆ0 + ˆ1 (1500) = 18.056 + (0.2154644)(1500) = 341.2526
+                                                                                    (1 mark)
+                         . . = t /2,n−2 = t0.04/2,108−2 = t0.02,106  t0.02,100 = 2.081
+    For 96% confidence, CV
+                                         *          *              *          *
+                                                                                           (1 mark)
+                                                        2
+                                     1 (xp − x )
+               yˆ p  t /2,n−2  ˆ   +
+                                     n    S xx
+                              where S xx = (n − 1)sx2 = (108 − 1)(414.80024)2 = 18410338.58
+                                          1 (1500 − 1760.0648)2
+               341.2526  2.081 54.5856     +
+                                         108   18410338.58
+               341.2526  2.081 6.2076
+               341.2526 12.9180
+               (328.335, 354.171)                                                          (2 marks)
+
+    Conclusion: It is estimated with 96% confidence that the mean selling price of houses that are 1500
+    square feet is between $328,335 and $354,171. (Note the data for selling price of a house is in
+    thousands of dollars, so multiply the endpoints of the confidence interval by 1000.)
+                                                                                     (1 mark)
+
+
+
+
+                                                                                                               3
+                                Stat 252 – Homework # 3 Solutions – Fall 2026
+
+g) (3 marks) Calculate a 96% prediction interval for the selling price of a house that is 1500 square feet.
+
+   Solution:
+     Estimate: ˆ (Y | x = 1500) = ˆ0 + ˆ1 (1500) = 18.056 + (0.2154644)(1500) = 341.2526
+                                                                                     (From part (j))
+                          . . = t /2,n−2 = t0.04/2,108−2 = t0.02,106  t0.02,100 = 2.081
+     For 96% confidence, CV
+                                       *         *             *         *
+                                                                                            (From part (j))
+
+                                                    2
+                                        1 (xp − x )
+               ˆy p  t /2,n−2  ˆ 1 + +
+                                        n    S xx
+                            where S xx = (n − 1)sx2 = (108 − 1)(414.80024)2 = 18410338.58 (From part (j))
+                                                      1 (1500 − 1760.0648)2
+               341.2526  2.081 54.5856 1 +             +
+                                                     108   18410338.58
+               341.2526  2.081 54.9374
+               341.2526  114.3247
+               (226.928, 455.577)                                                           (2 marks)
+
+     Conclusion: It is estimate with 96% confidence that the selling price of a house that is 1500 square feet
+     is between $226,928 and $455,577. (Note the data for selling price of a house is in thousands of dollars,
+     so multiply the endpoints of the confidence interval by 1000.)                      (1 mark)
+
+h) (1 marks) How do your intervals in (f) and (g) compare? Which is wider?
+
+   The prediction interval is much wider because it is for an individual observation.
+
+i) (6 marks) Is there a linear relationship between average price and square footage? Carry out the most
+   appropriate test using the F-distribution to answer this question. Use a significance level of 0.01.
+
+    Solution:
+    H0: β1 = 0 (There is no linear relationship between average price and square footage.)
+    HA: β1 ≠ 0 (There is a linear relationship between average price and square footage.)
+                                                                                     (1 mark)
+     SS Error = SSTotal − SSREGR = 1170535 − 854698.4 = 315836.6
+           MSREGR    SSREGR /1          854698.4 /1
+     F=           =                 =                     = 286.851                         (1.5 marks)
+           MSERROR SSError / (n − 2) 315836.6 / (108 − 2)
+
+     df = (1, n − 2) = (1,108 − 2) = (1,106)         OR      Fn1−2 = F1081 − 2 = F1061      (0.5 marks)
+     The P-value: From the F-table: P < 0.001 OR P( F  286.851)  0.001.
+                                                              1
+                                                             106                                    (1 mark)
+             There is extremely strong evidence against H0.
+     Since P-value ≤ α (0.01), reject H0.                                                   (1 mark)
+
+     Conclusion: At the 1% significance level, the data provide sufficient evidence that there is a linear
+     relationship between average price and square footage.
+                                                                                       (1 mark)
+
+                                                                                                               4
+                                Stat 252 – Homework # 3 Solutions – Fall 2026
+
+   j) (2 marks) Compare the test statistic and p-value from part (d) to the test statistic and p-value
+      obtained in part (i). How are the test statistics related? How are the p-values related?
+
+       The square of the t-statistic is equal to the F-statistic. (Any difference is due to rounding.)
+                (t − statistic)2 = (16.937)2 = 286.862  286.851 = F − statistic
+       Both tests give the same P-value: P < 0.001.
+
+
+
+2. (Three parts; 6 marks in total) Suppose that, in a certain city, the relationship between accident rate
+   (number of accidents per 10,000 people) and time (in years) is described by the model,
+     (ln(accident rate) | time) = 0 + 1time . Based on observed data recorded over a 20-year period, the
+   following regression line was obtained: ˆ (ln(accident rate) | time) = 2.364 + 0.0754time . Assume all
+   the required assumptions for this model are satisfied on the logged scale.
+
+   a) (2 marks) A 95% confidence interval for the slope of this regression line, calculated on the logged data,
+      is (0.0642, 0.1321). Back transform this confidence interval to the original scale and write an
+      interpretation on the original scale.
+
+      Taking antilogs of the endpoints, we obtain a 95% confidence interval on the original scale as follows:
+                         (e0.0642 , e0.1321 ) = (1.0663,1.1412)
+      Interpretation:
+      It is estimated, with 95% confidence, that a one-year increase in time is associated with a
+      multiplicative change of from 1.0663 to 1.1412 in the median accident rate (per 10,000 people).
+      OR: It is estimated, with 95% confidence, that the median accident rate (per 10,000 people) at a given
+      year plus one year will be between 1.0663 and 1.1412 times the median accident rate at the given
+      year.
+
+   b) (2 marks) Based on the confidence interval you obtained in part (a) after back transforming to the
+      original scale, would you conclude that there is a relationship between accident rate and time? Explain
+      your answer.
+
+      We can conclude that there is a relationship between accident rate and time. This is because the back
+      transformed confidence interval for the slope on the original scale (1.0663, 1.1412) does not contain 1.
+
+   c) (2 marks) A 95% prediction interval for the natural log of accident rate at 8 years after the start of the
+      study is (3.29, 4.85). Back transform this prediction interval to the original scale and write an
+      interpretation on the original scale.
+
+      By taking antilogs, a 95% prediction interval for accident rate at 8 years after the start of the study on
+      the original scale is as follows: (e3.29 , e4.85 ) = (26.843, 127.740) .
+      Interpretation: It is estimated with 95% confidence that the accident rate at 8 years after the start of
+      the study is between 26.843 and 127.740 accidents per 10,000 people (on the original scale).
+
+
+
+
+                                                                                                                   5
+                                Stat 252 – Homework # 3 Solutions – Fall 2026
+
+
+3. (6 marks) The pooled two-sample t-test, the paired-sample t-test, single-factor ANOVA, and simple linear
+   regression analysis all have assumptions about normality. However, the specific requirements are
+   different. Therefore, explain what the specific requirements for normality are for these four types of
+   analyses. [Note: You do not need to mention any of the other assumptions, just normality.]
+
+   For the pooled two-sample t-test and single-factor ANOVA, it is assumed that all populations being
+   compared are approximately normally distributed or the sample sizes of all groups being compared are at
+   least 30 (CLT).
+
+   For the paired two-sample t-test, it is assumed that the population of paired differences are normally
+   distributed or there are at least 30 paired observations (CLT).
+
+   For simple linear regression analysis, for each value of the explanatory (or predictor) variable, the
+   corresponding values of the response variable must be approximately normally distributed.
+
+
+
+
+                                                                                                              6
+
