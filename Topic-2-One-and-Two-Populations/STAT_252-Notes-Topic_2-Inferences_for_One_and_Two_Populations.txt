@@ -1,0 +1,1771 @@
+TOPIC 2: INFERENCES FOR ONE AND TWO POPULATIONS
+
+
+Table of Contents for Topic 2
+
+
+2.1 Inferences for One Mean (The One-Sample Case) – Parametric Methods
+    2.1.1 Hypothesis Test for One Population Mean
+    2.1.2 Confidence Intervals for One Population Mean
+
+2.2 Inferences for Two Means (Two-Sample Cases)
+
+   2.2.1 Inferences for Two Population Means: Based on Two Independent Samples
+
+        2.2.1.1 The Sampling Distribution of the Difference between Two Sample Means for Independent
+                Samples
+        2.2.1.2 Inferences for Two Population Means Using Independent Samples, Standard Deviations
+                Not Assumed Equal
+                 • Nonpooled two-sample t-test
+
+        2.2.1.3 Inferences for Two Population Means Using Independent Samples, Standard Deviations
+                Assumed Equal
+                 • Pooled two-sample t-test
+                 • Pooled two-sample t-interval
+
+   2.2.2 Inferences for Two Population Means: Using Two Paired Samples
+               • Paired-sample t-test
+               • Paired-sample t-interval
+
+2.3 Parametric Methods, Transformations, and Nonparametric Methods (Including application in
+    Comparing Several Populations, Topic 3)
+
+   2.3.1 Selection of the Most Appropriate Statistical Procedures
+       • Parametric versus Nonparametric methods
+
+   2.3.2 Summary of the Assumptions for Various Parametric Methods (Including ANOVA)
+
+   2.3.3 Assessing/Testing for Violations of the Assumptions & Robustness of the t-Tools and ANOVA
+
+   2.3.4 Transformations & Inference after a (Natural) Log Transformation
+
+   2.3.5 Nonparametric Methods
+       2.3.5.1 Mann-Whitney U test
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                        Topic 2 – Page 1
+2.1 Inferences for One Mean (The One-Sample Case) – Parametric Methods
+     • We can make inferences about one population, based on one sample.
+     • One-population inferences may be of two types:
+            o Inferences about one mean.
+            o Inferences about one proportion (not covered in this course).
+     • Recall the z-score formula for a population and for a sampling distribution.
+                       y−                    y −
+                  z=             and     z=
+                                             / n
+    •    Occasionally, sigma (σ) is known and, thus, the standardized version of the sample mean ( y )
+         can be converted to the formula for the one-sample z-test as follows:
+                               y − 0
+                          z=
+                                / n
+    •    However, usually sigma (σ) is not known, so we estimate the population standard deviation using
+         the sample standard deviation (s), obtaining the Student t version of the sample mean ( y ).
+    •    The Student t version of the sample mean can be converted to the one-sample t-test (below).
+        Student t (studentized) version of the Sample Mean, y
+        Suppose that a variable y of a population is normally distributed with mean  , then for
+        samples of size n, the variable
+                                      y−
+                                 t=        follows the t-distribution with n – 1 degrees of freedom
+                                      s/ n
+
+Introduction to the t-distribution
+• The t-distribution is very important in statistics and is applied, for example, in:
+    o One-sample t-test, two-sample t-test, paired-sample t-test, t-test for the slope of a regression line
+• The t-distribution was developed by William Gosset in 1908. He published it under the name of
+    ‘student’ so it became known as the student t distribution.
+• The t-curve is more spread out at the base than the normal distribution, particularly with small n.
+     Properties of the t-curve (Properties 1 – 3 are the same as the standard normal distribution)
+     Property 1: The total area under a t-curve = 1.
+     Property 2: A t-curve is symmetrical about 0.
+     Property 3: A t-curve extends indefinitely in both directions, approaching, but never touching,
+            the horizontal axis.
+     Property 4: There is a different t-curve for each sample size, identified by its number of
+            degrees of freedom (df), whereby df = n – 1.
+     Property 5: As df increases, the t-curve approaches the normal curve until, at df = ∞, the t-
+            curve coincides with the normal curve.
+
+
+
+
+            t-curve, df = 1                      t-curve, df = 6                    Normal curve
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 2 – Page 2
+Using the t-Table
+   • A t-table can be either one-tailed or two-tailed or both.
+   • However, the table used in this course is one-tailed (right-tailed).
+   • For cases where a required df is not shown, use the next lower df (to be conservative).
+   Examples:
+       1. For a one-tailed test, when α = 0.0005 and df = 12, t0.0005 = 4.318
+       2. For a one-tailed test, when α = 0.025 and df = 75, t0.025 ≈ 2.000
+
+
+2.1.1 Hypothesis Test for One Population Mean
+
+The general formula for a test statistic is:
+
+                                Estimate − H 0value
+              Test statistic:
+                                  SE ( Estimate)
+
+   The One-Mean t-Test (also called the one-sample t-test)
+
+   Step 1: Check the purpose and assumptions (to see if this is the appropriate test for the
+           research problem).
+   Purpose of the test: To test for the difference between a population mean (by taking a sample
+           and calculating a sample mean) and some hypothesized (theoretical) mean or value.
+   Assumptions of the test:
+      1. Random sample.
+      2. The population under study is normally distributed or sample size is large.
+      3.     is unknown.
+
+   Step 2: State the null and alternative hypotheses.
+
+   The null hypothesis is H0: µ = µ0 and the alternative hypothesis may be one of the following:
+                Ha: µ ≠ µ0     or      Ha: µ < µ0      or     H a: µ > µ 0
+                (two-tailed)           (left-tailed)         (right-tailed)
+
+   Step 3: Obtain the Calculated Value (or Observed Value) of the test statistic as follows:
+                                   y − 0       y − 0
+                              t=            =                df = n – 1
+                                   s / n        SE ( y )
+                   where 0 = some hypothesized (theoretical) mean or value.
+
+   Or the formula can be broken down into the following components:
+      Parameter      Estimate      SE(Estimate)        H0 value     Reference Distribution
+                                   of the mean
+                                                s
+                         y                                0                     tn−1
+                                                 n
+   Step 4: Decide to reject H0 or not reject H0 and state the strength of the evidence against H0.
+           Examine the t-table at df = n – 1
+           If the P-value ≤ , we reject H0 (otherwise do not reject H0).
+
+   Step 5: Interpretation (Conclusion in Words).
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 2 – Page 3
+  Rounding Rules
+  1. Do not perform any rounding until all calculations are complete; otherwise, substantial rounding
+     errors can occur.
+  2. When giving the final answer, keep at least one more decimal place than is given in the raw data.
+
+Degrees of Freedom (df) = number of independent observations
+   • For standard deviation, df = n – 1 (found in the denominator of the formula) because the sample
+      mean is used as an estimate of the population mean in calculating it (using defining formula).
+   • You first calculate the mean and include that as part of the formula. When the sample mean is
+      known, only n – 1 observations are independent. One observation is not independent; it is fixed
+      by knowing the other observations.
+   • For the one-sample t-test, also df = n – 1 because one standard deviation is included in the
+      formula.
+
+
+Example of a One-Sample t-test: Comparing Two-tailed and Left-tailed Hypothesis Tests
+(This example also shows the effect of sample size on the Power of the Test)
+
+
+
+
+Acropora formosa (Staghorn Coral) forms large colonies. On mature reefs in Tanzania the average height
+of these colonies is about 75 cm, but they may reach 150 cm. (DSM, pp. 53, 55)
+
+Research problem: A coral reef ecologist measures the height (in cm) of randomly selected Acropora
+formosa colonies along the reef crest of Mbudya Island (Dar es Salaam). Based on his experience in
+coral reef research, he knows that corals in shallow water, such as the reef crest, are generally shorter in
+height than average due to exposure to stronger wave action. Therefore, he formulates the research
+question as follows: At the 5% significance level, test whether the mean height of colonies of Acropora
+formosa colonies found on this reef crest of Mbudya Island is shorter than the mean height of 75 cm for
+such colonies throughout the country. Assume that all the required assumptions are met.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                              Topic 2 – Page 4
+The reef ecologist took a random sample of 18 colonies, obtaining the following data:
+
+  Heights (in cm) of random samples colonies of A. formosa at Mbudya (n = 18)
+  Mbudya          81 48 74 69 79 56 59 61 84 81 51 74 69                               72   57    64   67      68
+
+SPSS Output
+                     One-Sample Statistics
+               N         Mean         Std. Deviation    Std. Error Mean
+Mbudya             18    67.4444             10.57312          2.49211
+
+
+Step 1: The one-sample t-test is selected because we are testing for the difference between one
+        population mean (based on the sample mean) and the hypothesized mean of 75 cm.
+
+Step 2: State the null and alternative hypotheses.
+   H0: µ = 75 (Mean height of A. formosa found on this reef crest is not shorter than the countrywide
+   mean height of 75 cm).
+   Ha: µ < 75 (Mean height of A. formosa found on this reef crest is shorter than the countrywide mean
+   height of 75 cm).
+
+Parameter = µ = mean height of A. formosa colonies on the reef crest of Mbudya Island.
+
+Step 3: Obtain the Calculated or Observed Value of the test statistic
+Estimate of the population mean = y = 67.4444cm
+                                                                          s    10.5731
+Standard error of the estimate of the sample mean = SE ( y ) =               =         = 2.4921
+                                                                           n      18
+                     y − 0       y − 0
+                t=            =
+                     s / n        SE ( y )
+                     67.4444 − 75 −7.5556
+                t=               =         = −3.032
+                       2.49210     2.49210
+
+Step 4: Decide to reject H0 or not reject H0 and state the strength of evidence against H0
+df = n – 1 = 18 – 1 = 17
+Since the t-table is one-tailed and the test is one-tailed, we do not double the P-value.
+P-value: 0.005 > P > 0.0025 or 0.0025 < P < 0.005 (Exact P-value = 0.004)
+OR P-value = P(t17  −3.032) = P(t17  3.032)  (0.0025,0.005).
+
+There is very strong evidence against H0.
+P < α (0.05), therefore reject H0.
+
+Step 5: Interpretation (Conclusion in Words)
+At the 5% significance level, the data provide sufficient evidence to conclude that the mean height of
+colonies of Acropora formosa found on this reef crest of Mbudya Island is shorter than the mean height of
+75 cm for such colonies throughout the country.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                               Topic 2 – Page 5
+Suppose you take a conservative approach and do a two-tailed test
+At the 5% significance level, test whether the mean height of colonies of Acropora formosa colonies found
+on this reef crest at Mbudya Island is different from the mean height of 75 cm for such colonies
+throughout the country.
+
+Step 1: Same as above
+Step 2: H0: µ = 75 (Mean height of A. formosa found on this reef crest is not different from 75 cm).
+        Ha: µ ≠ 75 (Mean height of A. formosa found on this reef crest is different from 75 cm).
+Steps 3: (same as one-tailed test)        t = ─ 3.032
+Step 4: df = n – 1 = 18 – 1 = 17
+        Since the t-table is one-tailed and we are doing a two-tailed test, we double the P-value.
+        P-value: (0.0025  P  0.005)  2 = 0.005  P  0.01 (Exact P-value = 0.008)
+
+        OR P-value = 2 P(t17  −3.032) = 2 P(t17  3.032)  2(0.0025,0.005) = (0.005,0.01).
+        There is very strong evidence against H0. P < α (0.05), therefore reject H0.
+Step 5: Interpretation (Conclusion in Words)
+At the 5% significance level, the data provide sufficient evidence to conclude that the mean height of
+Acropora formosa found on this reef crest at Mbudya is different from the mean height of 75 cm.
+
+ IMPORTANT NOTE: P-value of One-tailed and Two-tailed tests
+ • A two-tailed can sometimes have a P-value > 0.50.
+ • However, for a one-tailed test, if you get a P-value > 0.5, you have tested the wrong tail.
+
+
+2.1.2 Confidence Intervals for One Population Mean
+    • The general formula for a confidence interval is:
+              Confidence Interval: Estimate  Critical Value  SE(Estimate)
+
+    One-Mean t-Interval Procedure (OR one-sample t-interval procedure)
+
+    Step 1: Find the Critical value: For a given confidence level (1 – α), use the t-table showing
+            the critical values of the t-distribution to find tα/2(=tCrit) (=t*) in the row for the appropriate
+            df, where df = n – 1 and n is the sample size.
+    Step 2: Calculate the two-sided confidence interval for µ to obtain the endpoints as follows:
+                                     s
+                       y − t /2             to         y + t /2 
+                                                                        s
+                                      n                                  n
+                                                    s
+                       OR             y  t /2                            y  t /2,n−1  SE ( y )
+                                                     n
+             where n is the sample size;       y and s are computed from the sample data.
+    Or, the formula can be broken down as follows:
+              Parameter        Estimate            Critical value                                  SE(Estimate)
+                                                                                                   of the mean
+                                                                                                        s
+                                         y                     t /2,n−1 (or t*)
+                                                                                                         n
+    Step 3: Interpret the confidence interval in terms of the research problem being investigated.
+                                                                       s
+                       Note: Margin of Error (E) = t /2 
+                                                                        n
+
+STAT 252: Applied Statistics II – Greg Wagner                                                             Topic 2 – Page 6
+Example of One-Mean Confidence Interval: Using the data given for the hypothesis test above
+
+Calculate a 95% confidence interval (using the same sample size n = 18) for the mean height of colonies
+of Acropora formosa found on the reef crest of Mbudya Island.
+
+
+Step 1: Critical value is:
+For a 95% confidence interval, α = 1 – 0.95 = 0.05
+At df = n – 1 = 18 – 1 = 17: t /2 = t0.05/2 = t0.025 = 2.110
+
+Step 2:
+Parameter = µ = mean height of A. formosa colonies on the reef crest of Mbudya Island
+Estimate =   y = 67.4444cm
+                                             s    10.5731
+Standard error of the estimate SE ( y ) =       =         = 2.4921
+                                              n      18
+Calculation of the confidence interval:
+                            s
+                 y  t /2 
+                             n
+                 67.4444  2.110  2.4921
+                67.4444 ± 5.2583
+                (62.19, 72.70) cm
+
+Step 3:
+Conclusion: We can be 95% confident that the mean height of colonies of Acropora formosa on the reef
+crest at Mbudya Island (Dar es Salaam) is between 62.19 cm and 72.70 cm.
+
+
+Meaning of a Confidence interval:
+   • For a certain percentage or level of confidence, that particular percentage of all samples of size
+      n, taken from the same population, will result in confidence intervals that will contain the
+      population parameter.
+   • For a small number of samples: E.g., if you take 20 samples of Acropora formosa (n = 18) from
+      the same population, and calculate 95% confidence intervals for each, approximately 95% (or
+      19 out of 20) would contain the true population mean µ. However, just by chance, perhaps only
+      16 or perhaps all 20 of them would contain the population mean.
+   • For a large number of samples: E.g., if you take 1,000 or 10,000 samples (n = 18) from the
+      same population, the result will get closer and closer to exactly 95% of the confidence intervals
+      would contain the true population mean.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                           Topic 2 – Page 7
+2.2 Inferences for Two Means (Two-Sample Cases)
+
+•     This involves one response variable, which is quantitative and usually continuous.
+•     The explanatory variable is categorical, which has two levels or categories, which can be
+      considered as two populations.
+•     We are testing for the effect of the explanatory variable on the response variable.
+•     We are comparing two populations or groups by taking two samples.
+•     Two sample inferences:
+          o Comparing two population means: Independent samples
+          o Comparing two population means: Paired samples
+          o Comparing two proportions (not means, not covered in this course).
+
+2.2.1 Inferences for Two Population Means: Based on Two Independent Samples
+
+2.2.1.1 The Sampling Distribution of the Difference between Two Sample Means for Independent
+       Samples
+
+Table: Notation for parameters and statistics when comparing two populations.
+ Parameter/Statistic                              Population 1               Population 2
+ Population mean                                            1
+                                                                                       2
+    Population standard deviation                          1                          2
+    Sample mean
+                                                            y1                         y2
+    Sample standard deviation                               s1                         s2
+    Sample size                                             n1                         n2
+
+       Sampling Distribution of the Difference Between Two Independent Sample Means, y1 − y2 :
+       Suppose that y is a normally distributed variable on each of two populations, then, for independent
+       samples of size n1 and n2 from the two populations,
+          • The mean of all possible differences between the two sample means equals the difference
+               between the two population means:  y1 − y2 = 1 − 2 .
+           •   The standard deviation of all possible differences between the two sample means is:
+                                                  y − y = (12 / n1) + ( 22 / n2 )
+                                                   1   2
+
+
+           •      y1 − y2 is assumed to be normally distributed.
+
+2.2.1.2 Inferences for Two Population Means Using Independent Samples, Standard Deviations
+       Not Assumed Equal
+• This is a general case of comparing two population means and can be applied whether standard
+    deviations are equal or not equal.
+• You are NOT responsible for performing this test; you ONLY need to know the assumptions.
+       Nonpooled Two-Mean t-test (or Nonpooled Two-Sample t-test)
+
+       Assumptions:
+          1. Two random samples (also implies also independent sampling within samples).
+          2. Both populations are normally distributed or both samples are large.
+          3. Samples are independent.
+
+STAT 252: Applied Statistics II – Greg Wagner                                               Topic 2 – Page 8
+2.2.1.3 Inferences for Two Population Means Using Independent Samples, Standard Deviations
+       Assumed Equal
+• This is the special case of comparing two populations (independent samples), which can be applied
+    when the standard deviations of the two populations are similar and samples sizes are nearly equal
+• Where the assumptions of the pooled t-test are met, it is slightly more powerful than nonpooled t-test.
+    Pooled t-test (Two-sample t test assuming equal variances; also called two-mean t-test
+    assuming equal variances)
+
+    Step 1: Check the purpose and assumptions (to see if this is the appropriate test):
+    Purpose: To test for the difference between two population means ( 1 and 2 ) based on two
+
+    sample means ( y1 and y 2 ).
+    Assumptions:
+       1. Two random samples.
+       2. Both populations are normally distributed or both samples are large.
+       3. Samples are independent.
+       4. Equal population standard deviations (A rule of thumb: if the ratio of the larger to the
+            smaller sample standard deviation < 2, we can say the assumption has been met)
+            [OR apply Levene’s Test for Equality of Variances – more reliable].
+       5. Sample sizes should be roughly equal.
+    Step 2: State Null and Alternative Hypotheses:
+            Null hypothesis is H0: µ1 = µ2 or H0: µ1 - µ2 = 0
+            Alternative hypothesis may be one of the following:
+               Ha: µ1 ≠ µ2          or          Ha : µ 1 < µ 2  or        Ha: µ1 > µ2
+            Or Ha: µ1 - µ2 ≠ 0                  Ha: µ1 - µ2 < 0           Ha: µ1 - µ2 > 0
+               (two-tailed)                      (left-tailed)             (right-tailed)
+    Step 3: Calculate the test statistic:
+                               ( y1 − y2 ) − 0       ( y1 − y2 ) −  0
+    Test statistic:       t=                      =
+                                     1 1               SE ( y1 − y2 )
+                                sp     +
+                                     n1 n2
+             Where sp (pooled standard deviation) is:                     Degrees of freedom:
+                      (n1 − 1) s1 + (n2 − 1) s2
+                                2                 2
+
+             sp =                                                                df = n1 + n2 − 2
+                             n1 + n2 − 2
+    The formula can be broken down into these components:
+       Parameter      Estimate   SE(Estimate) of the difference                     H0 value     Reference
+                                        between the means                                       Distribution
+          1 − 2                                          1 1
+                          y1 − y2                     sp     +                                      t n + n −2
+         (Assume                                           n1 n2                   0(or0 )           1   2
+         1 =  2 )
+    Note:    0 = some hypothesized difference, which is almost always 0
+    Step 4: Decide to reject H0 or not reject H0 and state the strength of the evidence against H0
+            If you obtain a df that is not shown in the t-table, go to the next lower df.
+            If the P-value ≤ , we reject H0 (otherwise do not reject H0)
+    Step 5: Interpretation (conclusion) in words in terms of the research problem being investigated.
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                       Topic 2 – Page 9
+Confidence Intervals for the Difference Between the Means of Two Populations, Using
+Independent Samples, Standard deviations Assumed Equal
+
+     Two-Mean t-Interval Procedure (=Pooled t-Interval)
+
+     Purpose: To find a confidence interval for the difference between two population means ( 1
+
+     and 2 ) based on two sample means ( y1 and y2 ).
+
+     Assumptions: Same as for the Pooled t-test
+
+     Step 1: Obtain the Critical Value t /2 (=t*) (=tCrit) for a given confidence level (1 – α) at
+
+              df = n1 + n2 − 2 .
+
+     Step 2: Calculate the endpoints of the two-sided confidence interval of 1 − 2 :
+
+
+                                                   1   1
+                        ( y1 − y2 )  t /2  sp     +
+                                                   n1 n2
+                 or    ( y1 − y2 )  t /2,n1 +n2 −2  SE ( y1 − y2 )
+
+                      Where sp = pooled standard deviation
+
+                                       (n1 − 1)s12 + (n2 − 1)s2 2
+                               sp =
+                                              n1 + n2 − 2
+
+     The formula can be broken down into these components:
+             Parameter      Estimate      Critical value                  SE(Estimate) of the difference
+                                                                              between the means
+                                                                                               1 1
+                                                                                          sp     +
+               1 − 2                             Two-sided                                   n1 n2
+               (Assume           y1 − y2           t /2,n1 +n2 −2      Where
+              1 =  2 )                                                sp =
+                                                                                   (n1 − 1)s12 + (n2 − 1)s2 2
+                                                                                          n1 + n2 − 2
+
+     Step 3: Interpret the confidence interval in terms of the research problem.
+
+                                                                               1      1
+                                                          /2  sp n + n
+                      Margin of Error (E) (two-sided) = t
+                                                                    1   2
+
+     Note: Confidence level = 1 – α = 1 – significance level
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                           Topic 2 – Page 10
+Two-sided Confidence Interval and Margin of error can be illustrated as follows:
+
+                                 E                                          E
+                                 s                                         s 
+                         t                                          t     
+                                  n                               
+                                                                              n 
+                           Crit                                        Crit
+
+
+
+
+                 s
+   y − t /2                                       y                                          y + t /2 
+                                                                                                                 s
+                  n                                                                                               n
+Margin of error = half the length of the confidence interval
+   • Increasing sample size:
+            o Decreases the margin of error, and
+            o Increases the precision of the estimate.
+Confidence and Precision
+   • The length of the confidence interval is inversely proportional to precision.
+        o For a given confidence level, a wide confidence interval indicates poor precision of the data.
+   • Thus, for a fixed sample size, decreasing the confidence level decreases the confidence interval,
+       but increases the precision, and vice versa.
+
+Compare the two confidence intervals and determine which has the greatest precision.
+
+                      99% confidence interval
+
+  4.61                                                               8.22
+
+                       95% confidence interval
+
+        5.03                                                  7.79
+Conclusion about comparative precision: For the same sample size, since the 95% confidence
+interval is shorter, it has greater precision than the 99% confidence interval.
+
+
+Example of the Pooled t-test (a Two-Mean t-test for Independent Samples)
+Research problem: The heights of randomly selected Acropora formosa colonies along the reef crests of
+Mbudya Island and Bongoyo (Dar es Salaam) are shown below, along with summary statistics. At the 5%
+significance level, test whether there is a difference in the mean heights of colonies of Acropora formosa
+colonies found on the reef crests of these two islands. Assume that all assumptions are met for the
+required analysis.
+
+  Heights (in cm) of random samples colonies of A. formosa at Mbudya and Bongoyo
+  Mbudya          81 48 74 69 79 56 59 61 84 81 51 74 69 72                                                 57    64   67   68
+  Bongoyo         86 87 70 62 73 71 85 57 82 74 81 60 63 59                                                 63    78
+                                          Descriptive Statistics
+
+                            N        Minimum      Maximum                   Mean             Std. Deviation
+
+                         Statistic   Statistic    Statistic      Statistic      Std. Error      Statistic
+
+Mbudya                          18        48.00         84.00        67.4444       2.49211        10.57312
+Bongoyo                         16        57.00         87.00        71.9375       2.59562        10.38248
+Valid N (listwise)              16
+
+STAT 252: Applied Statistics II – Greg Wagner                                                         Topic 2 – Page 11
+Example of Pooled Two-Sample t-test
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+
+
+STAT 252: Applied Statistics II – Greg Wagner   Topic 2 – Page 12
+Illustration of the Case of Not Rejecting H 0
+(Note: The test is left tailed, but the diagram is right tailed. This is essentially the same thing since the t-
+distribution is symmetric. The t-table provided only positive values.)
+
+                                Do not reject H0                    Reject H0
+
+
+
+                                                           α = 0.05 (double-shaded area under curve)
+
+
+                                                                               P-value (0.064)
+                                                                               (area shaded              )
+
+
+
+
+                 Observed (or calculated) value             Critical value of
+                 of test statistic (t = 1.702)              test statistic ( t *       = 1.860 )
+                                                                              0.05,8
+Note:
+   •    Observed value of the test statistic < Critical value
+        AND
+    •   P-value > α
+
+Example of Calculating a Pooled t-interval
+Using the data and information given for the pooled t-test above, calculate a 95% confidence interval for
+the difference between mean heights of colonies of Acropora formosa found on the reef crests at Mbudya
+Island and Bongoyo Island (Dar es Salaam).
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                      Topic 2 – Page 13
+Relation between Hypothesis Tests and Corresponding Confidence Intervals
+
+    Relation between Hypothesis Tests and Corresponding Confidence Intervals: Inferences
+    for Two Population Means
+
+    For a two-tailed hypothesis test for comparing two population means at the significance level α:
+        • The case of rejecting H0: If the null hypothesis is rejected, the (1-α) confidence interval for
+                the difference between the population means ( 1 − 2 ) will not contain 0, i.e. either both
+                endpoints will be negative OR both endpoints will be positive.
+
+          •     The case of not rejecting H0: If the null hypothesis is not be rejected, the (1-α) confidence
+                interval for the difference between the population means ( 1 − 2 ) will contain 0, i.e. one
+                endpoint will be negative and the other will be positive.
+
+                [If 0 is within the interval, there is 0 difference OR no significant difference.]
+
+    When we refer to Corresponding Confidence intervals
+
+    Two conditions that must be met to ensure that the conclusions will be the same for a
+    hypothesis test and a confidence interval performed on the same data:
+
+          1. The confidence level must be a compliment of the significance level (α) applied in the
+              hypothesis test.
+          2. They must be the same “sided”, that is, both two-sided or both one-sided.
+
+          •      If these two conditions are not met, the hypothesis test and confidence level may still
+                 give the same conclusion, but there is no guarantee.
+
+Example of Relating Hypothesis Test and Confidence Interval for the Difference Between Two
+Means
+       Results from the hypothesis test showed that, at a significance level 5% (α = 0.05), there was no
+difference in the mean heights of Acropora formosa colonies at Mbudya and Bongoyo Islands.
+       Results from calculating the confidence interval showed that the (1 – α)% or 95% confidence
+interval for the difference between the two means (-11.85, 2.86 cm) includes 0. Therefore, we can be
+95% confident that the difference between the two means is 0 (not significantly different from 0).
+
+Therefore, the two types of inferential statistics give the same conclusion.
+
+ Distinction between Significance Level (α) and P-Value (both considered as Type I Error)
+
+      •       When planning a hypothesis test, the significance level (α) = Probability of a Type I
+              error. It is like a cut-off, the maximum error you can accept when rejecting H0.
+      •       P-Value is based on the calculated value of the test statistic = the observed Probability
+              of the Type I error.
+      •       That is why you compare the P-value and the significance level (α).
+      •       If you reject H0, the P-value = the probability of making a mistake by committing a Type
+              I error.
+      •       If you do not reject H0, the P-value = the probability of the mistake you would have
+              made if you had rejected H0. That is why you did not reject H0, because the chance of
+              error would have been too large, i.e., greater than alpha (α).
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                 Topic 2 – Page 14
+SPSS Output & Checking Assumptions for Above Example on Testing for the Difference in Mean
+Height of Acropora formosa on the Reef Crests at Mbudya and Bongoyo Islands
+   • Although the question states the assumption are met, let’s check them out.
+
+SPSS procedure for testing normality:
+Select: Analyze >> Descriptive Statistics >> Explore >> Select Dependent Variable “Acropora Formosa”
+>> Select Factor List “Reef” >> Plots >> Tick Normal Probability Plots with Tests >> Continue >> OK.
+(This will give you the Normal Q-Q Plot and the Tests for Normality below).
+
+
+
+
+                        Mbudya                                                      Bongoyo
+
+                                          Tests of Normalitya
+                                   Kolmogorov-Smirnovb                          Shapiro-Wilk
+               Reef          Statistic        df          Sig.      Statistic        df        Sig.
+A.formosa      Bongoy              .180              16      .173        .922             16      .185
+               Mbudya              .094              18     .200*        .969             18      .775
+*. This is a lower bound of the true significance.
+a. There are no valid cases for A. formosa when Reef = .000. Statistics cannot be computed for this
+level.
+b. Lilliefors Significance Correction
+
+
+ Shapiro Wilk Test for Normality:
+        H0: The distribution is not different from a normal distribution.
+        Ha: The distribution is different from a normal distribution.
+
+ If the P-value for the Shapiro-Wilk Test is greater than 0.05, the distribution is NOT significantly
+          different from a normal distribution.
+ If the P-value for the Shapiro-Wilk Test is less than or equal to 0.05, the distribution is significantly
+          different from a normal distribution.
+ Note: For this test, always use α = 0.05.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                    Topic 2 – Page 15
+SPSS procedure for Two-Mean Hypothesis Test and Confidence Interval (shown on next page):
+Select: Analyze >> Compare Means >> Independent Samples T Test >> Select Test Variable “Acropora
+formosa“ >> Select Grouping Variable “Reef” >> Click Define Groups >> Group 1, type “Mbudya”; Group
+2, type Bongoyo”, Continue >> Click Options, select Confidence level >> OK.
+
+SPSS Output: Hypothesis test and Confidence Interval
+                                                      Independent Samples Test
+                          Levene's Test
+                          for Equality of
+                            Variances                                           t-test for Equality of Means
+                                                                                                                      95% Confidence
+                                                                                                                       Interval of the
+                                                                         Significance                                   Difference
+                                                                     One-        Two-          Mean      Std. Error
+                            F       Sig.          t       df        Sided p     Sided p      Difference Difference    Lower      Upper
+A.formosa Equal             .026    .873        -1.247         32        .111         .221    -4.49306     3.60228 -11.83067     2.84456
+            variances
+            assumed
+            Equal                               -1.249 31.662            .110         .221    -4.49306     3.59831 -11.82565     2.83954
+            variances
+            not
+            assumed
+
+       Levene’s Test for Equality of Variances:
+              H0: 1 =  2 = ... =  k (based on s1 = s2 = ... = sk )
+                      2      2              2                  2     2            2
+
+              Ha: Variances are different between at least 2 populations.
+
+       If the P-value for Levene’s Test is greater than 0.05, there is NOT sufficient evidence of a
+                difference between variances.
+       If the P-value for Levene’s Test is less than or equal to 0.05, there is sufficient evidence of a
+                difference between variances.
+       Note: For this test, always use α = 0.05.
+
+Checking Assumptions in this Example:
+(Although the question states that all the assumptions are met, we will now verify this.)
+
+1. Two independent random samples.
+    The samples are random and there is no indication of any link or pairing between the two samples.
+
+2. Since the P-value for the Shapiro-Wilk Test is greater than 0.05 for both Bongoyo (P = 0.185) and
+    Mbudya (P = 0.775), neither distribution is significantly different from a normal distribution.
+
+3. Equal standard deviations.
+    Levene’s Test (most reliable): P = 0.873 (> 0.05), so no significant difference between variances.
+    An approximate method: The ratio of the standard deviations (10.57/10.38) is < 2.
+
+4. Sample sizes roughly equal (n1 = 18, n2 = 16).
+
+STAT 252: Applied Statistics II – Greg Wagner                                                               Topic 2 – Page 16
+2.2.2 Inferences for Two Population Means: Using Two Paired Samples
+• Applies when two populations or measurements are paired in space or in time or by some
+    relationship or paired on the same subject (study unit)
+• Examples of pairing:
+    o Ecological monitoring (coral reefs, mangroves, etc.) – same plots observed over time.
+    o Taking measurements at the same time in different sites (pairing in time).
+    o Taking measurements on the same patient, such as blood pressure, before and after treatment.
+    o Heights of fathers and their oldest sons.
+   Paired-Sample t-test (or Paired t-test) [Sometimes called Matched Pairs t-test]
+
+   Step 1: Check the purpose and assumptions (to see if this is the appropriate test)
+   Purpose: To test for the difference between two populations means, 1 and 2 (based on the
+         differences between two paired samples).
+   Assumptions:
+      1. Random sample.
+      2. Samples are paired (random paired sample) (not independent).
+      3. Differences between paired observations are normally distributed or sample size is large.
+
+   Step 2: State the null and alternative hypotheses
+            Null hypothesis is   H0 : 1 = 2 or H0 : d = 0 , where d = 1 − 2
+            Alternative hypothesis may be one of the following:
+                Ha : 1  2              or       Ha : 1  2            or            Ha : 1  2
+                H a : d  0                       H a : d  0                          H a : d  0
+               (two-tailed)                 (left-tailed)                (right-tailed)
+   Step 3: Obtain the Calculated Value (or Observed Value) of the test statistic as follows:
+
+          Mean difference = d =
+                                     d      i
+                                                   [Note: d = y1 − y2 for each pair]
+                                         n
+          Standard deviation of the differences = s =
+                                                       d − ( d ) / n
+                                                                     i
+                                                                      2
+                                                                                 i
+                                                                                     2
+
+                                                         d
+                                                                          n −1
+                            d − 0       d − 0
+                       t=            =
+                            sd / n       SE (d )
+                       n = number of paired observations and df = n − 1
+   The formula can be broken down into these components:
+      Parameter      Estimate           SE(Estimate) of the                          H0 value       Reference
+                                         mean difference                                           Distribution
+            d                                                  sd
+                             d                      SE (d ) =                        0(or 0 )          tn−1
+       (or 1 − 2 )                                             n
+            Note:    0 = some hypothesized difference, which is almost always 0
+   Step 4: Decide to reject H0 or not reject H0 and state the strength of the evidence against H0
+           If you obtain a df that is not shown in the t-table, go to the next lower df.
+           If the P-value ≤ , we reject H0 (otherwise do not reject H0)
+   Step 5: Interpretation (conclusion) in words in terms of the research problem being investigated.
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                       Topic 2 – Page 17
+Note on Power of the Paired-sample t-test:
+   • Where there is strong pairing (significant correlation) between paired observations, this paired-
+       sample t-test is more powerful than the pooled or nonpooled t-test for independent samples.
+   • Where correlation between pairs is not significant, the t-tests for independent samples are more
+       powerful.
+
+
+Example of Paired Design:
+Research on Impacts of Climate Change on Mangroves in Tanzania
+
+Wagner, G.M. and Sallema-Mtui, R. 2016. The Rufiji Estuary: Climate Change, Anthropogenic Pressures,
+       Vulnerability Assessment and Adaptive Management Strategies. In Diop, S, Scheren, P. and Machiwa,
+       J. (Editors), Estuaries: A Lifeline of Ecosystem Services in the Western Indian Ocean. Springer,
+       Switzerland. pp. 183 – 207. https://doi.org/10.1007/978-3-319-25370-1_12
+
+
+
+
+Research design:
+• This was a climate change impact assessment.
+• Quantitative ecological plot assessment in 60 sites and subsites (a total of 480 plots).
+• Permanent plots (each 5 m x 5 m) were established.
+• Repeated in 2007 and 2009, measuring girth at breast height of the mangroves in each permanent
+   plot to get mangrove basal area.
+• Thus, the measurements are paired in space (same plots) for two time periods.
+• So, a paired-sample t-test or Wilcoxon paired-sample test was used for all sites.
+
+Two Trends:
+   1. On seaward edges of mangroves, there is drastic erosion in many areas due to sea level rise
+       combined with increase in storms and wave activity.
+   2. On landward edges there is landward migration of mangroves in some areas due to sea level
+       rise into the open area (sea level is rising approximately 4 mm per year vertically, which can
+       mean as much as 1 m per year influx of water horizontally in a very flat area).
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                         Topic 2 – Page 18
+Long stretch of coastline at Subsite NR-SS3 being eroded away by increased wave action and sea level
+rise due to climate change.
+
+
+
+
+Avicennia mangroves invading into a saline flat area due to sea level rise, but some are also under stress
+       due to decreased rainfall and humidity.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                          Topic 2 – Page 19
+Research Question: Was there a change between 2007 and 2009 in mangrove basal area (a measure
+of mangrove abundance) in a Site SR1 on the landward edge? Random plots were set up in 2007 and
+girth at breast height of the mangroves was measured to obtain basal area. The same measurements
+were repeated in the same plots in 2009.
+
+Mangroves may have:
+   • Increased due to sea level rise into the open area, or
+   • Decreased due to decreased rainfall and humidity and increased temperatures, which cause
+      desiccation and stress on the mangroves.
+
+Therefore, a two-tailed test should be done.
+
+
+      600
+
+      500
+
+      400
+
+      300                                                      2007
+                                                               2009
+      200
+
+      100
+
+         0
+             P1 K1 G1 F1 P2 K2 G2 P3 K3 F3 P4 G4 K5 G5 P6 K6 G6
+
+                                Site SR1 - all subsites
+
+
+
+
+Research Problem: At the 5% significance level, test whether mangrove basal area in Site SR1 changed
+between 2007 and 2009. (Reduced to 10 plots here for analysis.)
+
+                   Basal area
+                 (cm2/25-m2 plot)
+  Plot            2007          2009
+  1                   3               5
+  2                   9             13
+   3                 29             52
+   4                  8               5
+  5                   4               7
+  6                242              270
+  7                484              484
+  8                  21             28
+  9                  80             89
+  10                 19             28
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                     Topic 2 – Page 20
+SPSS procedure for testing normality:
+Select: Analyze >> Descriptive Statistics >> Explore >> Select Dependent Variables: “Mangroves 2007”,
+“Mangroves 2009”, and “Diffmangroves” >> Plots >> Tick Normal Probability Plots with Tests >> Continue
+>> OK. (This will give you the Normal Q-Q Plot and the Tests for Normality below).
+
+
+
+
+      Mangrove 2007 (& 2009 is similar)                                        Paired differences
+
+
+                                        Tests of Normality
+                          Kolmogorov-Smirnova                         Shapiro-Wilk
+                   Statistic        df          Sig.      Statistic       df          Sig.
+Mangr_2007               .351             10     <.001         .629             10    0.000123
+Mangr_2009               .323             10       .004        .661             10    0.000300
+diffmangr                .268             10       .040        .863             10       0.083
+a. Lilliefors Significance Correction
+
+Solution for Paired t-test Showing All Steps (including checking assumptions)
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+[Note: Data recorded for each year are NOT normal: 2007 (P = 0.000123), 2009 (P = 0.000300).]
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                    Topic 2 – Page 21
+                   Basal area
+                 (cm2/25-m2 plot)
+  Plot         Yr 2007        Yr 2009           d                 d2
+  1                   3               5              -2                  4
+  2                   9             13               -4                16
+   3                 29             52              -23                529
+   4                  8               5              3                   9
+  5                   4               7              -3                  9
+  6                 242             270             -28                784
+  7                 484             484              0                   0
+  8                  21             28               -7                49
+  9                  80             89               -9                81
+  10                 19             28               -9                81
+
+  Sums                                     d = −82  d = 15622
+
+
+
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+Note: For questions on the paired t-test, you may be provided with summary statistics, e.g., the mean
+difference and either the standard deviation of the differences or SE (the standard error of the mean
+difference).
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                          Topic 2 – Page 22
+Illustration of Case of Rejecting H0
+
+                              Do not reject H0                    Reject H0
+
+
+
+                                                                α = 0.05 (area under the curve
+                                                                  shaded          )
+
+                                                                          P-value = 0.004 (double-
+                                                                           shaded area        )
+
+
+
+
+                             Critical value of                  Observed (or calculated) value
+                           test statistic ( t *       = 1.740 )   of test statistic (t = 3.032)
+                                            0.05,17
+Note:
+   •    Observed value of the test statistic ≥ Critical value
+        AND
+    •   P-value ≤ α
+
+
+
+Comparison of the Power of the Paired-sample t-test and Pooled t-test in this case where there is
+very strong pairing (correlation)
+        [Based on all 17 plots in this site]
+    • Correlation coefficient: r = 0.998 (this is very strong correlation)
+
+                                   Paired-sample t-test               Pooled t-test
+ Calculated t                      t = - 3.637                        t = - 0.369
+ Exact P-value                     P = 0.002271                       P = 0.7147
+ Decision                          Reject H0                          Do not Reject H0
+ Evidence to reject H0             Very strong                        Very weak
+ Power                             Very powerful                      Not powerful
+
+Therefore, where pairing is very strong, such as in this example, the paired-sample t-test is much more
+powerful than a two-mean t-test for independent samples.
+
+Note:
+   1. Paired design made the study very sensitive to small changes over time.
+   2. If you had not paired these in fixed plots, the variation among plots within the same time period
+      would have masked (been much greater than) the difference over time (2007 to 2009)
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                            Topic 2 – Page 23
+Paired t-Interval Procedure
+
+    Paired t-Interval Procedure
+
+    Purpose: To find a confidence interval for the difference between two population means, 1 and
+
+     2 based on paired observations.
+    Assumptions: Same as for the Paired t-test.
+
+    Step 1: Obtain the Critical Value t /2 (=t*) (=tCrit) for a given confidence level (1 – α) at
+            df = n – 1.
+
+    Step 2: The endpoints of the confidence interval of 1 − 2 are defined by:
+                                s
+                     d  t /2  d                         or            d  t /2,n−1  SE (d )
+                                  n
+
+    Or, the formula can be broken down as follows:
+                Estimate            Critical value                  SE(Estimate) of the mean difference
+                                                                                     sd
+                     d                 t /2,n−1 (or t*)
+                                                                                      n
+    Step 3: Interpret the confidence interval in terms of the research problem being investigated.
+
+                                                           sd
+                     Margin of Error (E) = t /2,n−1 
+                                                                n
+
+Example of a Paired t-interval
+Based on the mangrove data shown above, calculate a 95% confidence interval for the difference in
+mangrove basal area in Site SR1 between 2007 and 2009.
+>>>>>>>>>>
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                      Topic 2 – Page 24
+>>>>>>>>>>
+
+SPSS procedure for Paired-sample Hypothesis Test and Confidence Interval:
+Select: Analyze >> Compare Means >> Paired-samples T Test >> Select Mangroves2007 as Variable 1
+and Mangroves2009 as Variable 2 >> Click Options, select Confidence level >> OK.
+
+SPSS Output: Paired t-test and Confidence Interval for the Difference in Mangrove Basal Area in
+Site SR1 between 2007 and 2009
+                          Paired Samples Statistics
+                            Mean             N            Std. Deviation      Std. Error Mean
+Pair 1   Mangr_2007         89.9000                 10        156.42282             49.46524
+         Mangr_2009         98.1000                 10        157.54396             49.81978
+
+
+                                  Paired Samples Correlations
+                                                                                      Significance
+                                              N            Correlation        One-Sided p           Two-Sided p
+Pair 1   Mangr_2007 & Mangr_2009                    10             .998        3.354 x 10-11         6.708 x 10-11
+                                                  Paired Samples Test
+                                     Paired Differences                                                       Significance
+                                                     95% Confidence Interval
+                           Std.        Std. Error         of the Difference
+               Mean      Deviation       Mean            Lower       Upper            t        df     One-Sided p     Two-Sided p
+2007 - 2009   -8.20000    9.94205        3.14395     -15.31212           -1.08788   -2.608      9              .014           .028
+
+
+
+
+Null Distribution
+    • If asked, “What is the distribution of the test-statistic under the null hypothesis?”, you are just
+        required to state the hypothesis test that you selected, the test statistic and degrees of freedom.
+    • For example: A one-sample t-test, “t(17)”; OR One-way ANOVA, “F(3, 28)”.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                             Topic 2 – Page 25
+2.3 Parametric Methods, Transformations, and Nonparametric Methods (Including application in
+    Comparing Several Populations, Topic 3)
+
+2.3.1 Selection of the Most Appropriate Statistical Procedures
+
+Criteria to be considered when selecting of the most appropriate analysis are as follows:
+    • Type of response variables being recorded, or data scale used
+         o categorical, ordinal, quantitative
+    • Research/Sampling design
+         o Types of explanatory variables/factors (categorical, quantitative, etc.)
+         o Number of explanatory variables/factors and response variables
+         o Number of populations/levels/treatments/groups of each factor being compared
+         o Independent design versus paired or blocked design
+    • Type of hypothesis being tested:
+         o Difference between groups/populations/treatments
+         o Relationships between variables
+    • Nature of the data obtained (check the assumptions)
+         o Do they fit the assumptions of a parametric test?
+         o After transformation, do they fit the assumptions of a parametric test?
+         o If not, do they fit the assumptions of a nonparametric test?
+
+Parametric Statistical methods:
+• Involve the estimation of population parameters, (e.g., population mean) based on sample statistics
+   (e.g., sample mean), thus the name “parametric”.
+• Have certain underlying assumptions about the distributions of the populations being tested.
+• When all assumptions are met, these are slightly more powerful than nonparametric tests.
+
+Transformations
+• Nonnormality, outliers and unequal standard deviations can often be corrected by transformations.
+• Often one transformation can correct several violations of the assumptions at the same time.
+• If the data fit the assumptions of a parametric test after transformation, perform the parametric test on
+   the transformed data, and back-transform to the original scale when drawing conclusions.
+
+Nonparametric Methods
+• Do NOT use estimates of population parameters in their calculations.
+• Have fewer assumptions about the nature of the distributions of the populations being studied.
+• Therefore, they can often be applied in cases when the parametric methods are not valid.
+• If the assumptions of a parametric test are met, the corresponding nonparametric test can also be
+   performed, but it is slightly less powerful (approximately 95% as powerful).
+• Where data do NOT fit the assumptions of parametric tests, the corresponding nonparametric test is
+   sometimes more powerful.
+• Most nonparametric tests convert the data to ranks to perform the calculations; therefore, they are not
+   affected by outliers.
+
+Table: Parametric tests and their nonparametric equivalents.
+
+ Parametric test                                Nonparametric test
+ One-sample t-test                              Wilcoxon signed-rank test (for one sample)
+ Two sample t-test (independent samples)        Mann-Whitney U test (also called Wilcoxon rank sum test)
+ Paired-sample t-test                           Wilcoxon paired-sample test
+ One-factor ANOVA                               Kruskal-Wallis test
+ Pearson Correlation Test                       Spearman rank correlation test
+ Randomized block ANOVA                         Friedman’s Test
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                           Topic 2 – Page 26
+Overall Approach to Choosing Parametric Tests, Data Transformations, or Nonparametric Tests
+
+                          Test assumptions of the parametric test that
+                             is appropriate for the research design
+
+
+
+            Data Fit                                                    Data not fit
+           Assumptions                                                  Assumptions
+
+
+
+      Perform parametric test                            Transform the data and test whether the
+                                                           transformed data fit the assumptions
+
+
+
+                               Transformed data                                Transformed data do
+                               Fit assumptions                                 Not fit assumptions
+
+
+
+
+                           Perform parametric test on                   Perform nonparametric
+                                transformed data                                 test
+
+
+
+2.3.2 Summary of the Assumptions for Various Parametric Methods (Including ANOVA)
+    • Generally, the assumptions are the same for any given hypothesis test and its corresponding
+        confidence interval (e.g., Pooled t-test and Pooled t-confidence interval).
+Random Sampling
+    • Required by all statistical inference.
+Independence of Sampling
+    • Required only for the two-sample t-test for independent samples (pooled and nonpooled).
+    • And One-way ANOVA.
+Normally Distributed Data
+    • One-sample t-test: The one sample must come from a population that is normally distributed, or
+        the sample size should be large (n ≥ 30, CLT).
+    • Two-sample t-test for independent samples (Pooled or Nonpooled): Both samples must
+        come from normally distributed populations, or both sample sizes must be large (n ≥ 30, CLT).
+    • Paired-sample t-test: Differences between paired observations must be normally distributed (the
+        two separate populations may not necessarily be normally distributed), or the sample size should
+        be large (n ≥ 30, CLT).
+    • One-way ANOVA: All samples being compared must come from normally distributed populations
+        (or n ≥ 30 for all samples)
+Equal Standard Deviations (or Variances)
+    • Required for the Pooled Two-sample t-test for Independent Samples
+    • ANOVA: All samples being compared must have equal variances.
+No Serious Outliers
+    • Required by all parametric tests.
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                         Topic 2 – Page 27
+2.3.3 Assessing/Testing for Violations of the Assumptions & Robustness of the t-Tools and ANOVA
+
+Planning for and Assessing Simple Random Sampling
+    • Must be planned as a basic part of the research design.
+    • No transformation can correct the sampling design once the research has been conducted.
+Planning for and Assessing Independence of Sampling
+    • Should be planned as a basic part of the research design.
+    • If it is realized after the study that there is some kind of pairing of the observations, you can
+       switch to doing a paired test.
+    • Cannot be corrected by any transformation.
+
+Assessing/Testing for Normality
+   • Histograms, Stem-and-leaf diagrams and Dotplots
+      o Perform a visual assessment by to see if the distribution forms a bell-shaped curve.
+      o Very subjective.
+   • Normal probability plot (also called the Q-Q Plot)
+      o Also used to detect outliers.
+      o Used to assess each data set separately.
+      o Normality assumption is not violated if all data points fall approximately in a straight line.
+      o Normality assumption is violated if there are serious departures from a straight-line .
+      o This guideline should be applied loosely for small samples, but strictly for large samples
+      o Easier to evaluate than histograms, etc.
+      o Somewhat subjective, but much easier to determine a straight line than a bell-shaped curve.
+   • Hypothesis Tests
+          o Can be used to make a very objective decision about normality.
+          o Shapiro-Wilk Test
+                  ▪ Very powerful and accurate for testing normality.
+          o Anderson-Darling Test (AD Test)
+                  ▪ Very similar to the Shapiro-Wilk Test
+
+Assessing/Testing for Equal Standard Deviations
+   • Boxplots
+          o Construct side-by-side boxplots on the same scale and compare their spread
+          o Subjective method.
+   • Ratio of the standard deviations
+          o If the ratio of the largest standard deviation divided by the smallest standard deviation is
+              ≤ 2, we consider the standard deviations to be equal enough to perform the pooled t-test.
+          o Not a very accurate method.
+          o Cannot be applied for ANOVA because there are more than two populations.
+   • Levene’s Test for the Equality of Variances
+          o Perform in SPSS or other computer programs.
+          o Very accurate way of assessing equality.
+          o Can be applied for ANOVA and two-sample t-test
+
+Robustness and Resistance of the t-Tools
+   • Virtually no data set will fit all the assumptions perfectly.
+   • Generally, the t-tools and ANOVA are robust enough to withstand moderate violations of the
+      assumptions without being seriously or significantly affected.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 2 – Page 28
+Departures from equal standard deviations
+   • This is a crucial assumption.
+   • If standard deviations are significantly unequal, then the pooled estimate of the population
+       standard deviation does not result in an accurate SE(Estimate) and the results of the pooled t-test
+       are then invalid.
+Departures from independence
+   • The SE(Estimate) in a t-test is calculated based on the independence assumption, so if the
+       samples were not obtained independently, the t-test analysis may give very misleading results.
+   • The experiment may have to be repeated or, if significant pairing of the data occurs, the paired-
+       sample t-test may be performed in place of the t-test for independent samples.
+
+Resistance of t-tools to Outliers
+   • Drastic outliers often affect the t-tools more seriously than the violations of other assumptions.
+   • Consider the effects of outliers on the sample mean:
+       Data set I:      10, 20, 30, 50, 70           Sample mean = 36; Sample SD = 24.08
+       Data set II:     10, 20, 30, 50, 700          Sample mean = 162; Sample SD = 301.11
+
+    •   Sample mean and sample standard deviation are NOT resistant to outliers.
+    •   However, the median is resistant to outliers: For both samples, median = 30.
+    •   Since t-tools are based on calculation of the sample mean and sample standard deviation, one or
+        two drastic outliers can greatly affect the confidence interval as well as the t-statistic, changing
+        the P-value and sometimes completely changing the conclusion.
+    •   Transformations or nonparametric methods can be used when there are serious outliers.
+
+
+2.3.4Transformations & Inference after a (Natural) Log Transformation
+
+Logarithmic transformation
+   • The Log transformation is the most common and will be emphasized in this course.
+   • Both natural logarithms and log base 10 (common) can be used, but in this course, we will
+       primarily use natural logarithms to the base e (where e = 2.7183).
+   • Data that becomes normally distributed after this transformation is referred to as lognormal.
+Other Types of Transformations
+   • Other types of transformations include the square root transformation, reciprocal transformation,
+       and arcsine square root transformation.
+
+
+Inference after a (Natural) Log Transformation
+
+Steps in Transforming Data and Making Inferences
+   1. Check assumptions on the original data
+   2. If assumptions are not met, transform the data.
+   3. Check whether the transformed data fit the assumptions of the required test.
+   4. Perform the hypothesis test/ the confidence interval calculations on the transformed data.
+   5. Back-transform the estimate and the confidence interval to the original scale.
+   6. State the interpretations/conclusions on the original scale.
+
+If the transformation is successful, the log-transformed data will be approximately symmetric such that:
+          Mean [ln(Y)] = Median [ln(Y)]
+And since the log preserves ordering,
+          Median [ln(Y)] = ln[Median(Y)]
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                            Topic 2 – Page 29
+LnY 1 and LnY 2 represent the averages of the logged values of Sample 1 and Sample 2
+       Thus, LnY 1 − LnY 2 estimates ln[Median(Y )] − ln[Median(Y )]
+                                                              1                      2
+
+
+         And   LnY 1 − LnY 2 estimates = ln  Median(Y1 ) 
+                                               Median(Y2 ) 
+         And e
+               LnY 1 − LnY 2          
+                             estimates Median(Y1 )
+                                                    
+                                                   
+                                       Median(Y2 ) 
+
+EXAMPLE: Do employees in two corporations have a difference in average annual income?
+
+Comparing Mean Annual Income in Two Corporations
+Random samples of 17 employees were selected from each of two corporations (Corp A and Corp B) and
+the annual income of each employee was recorded (in thousands of dollars), obtaining data shown below.
+       Annual Income
+      (in thousands of
+           dollars)
+    Corp A        Corp B
+      21               38
+      30               41
+      34               43
+      38               47
+      42               48
+      50               52
+      53               51
+      59               53
+      62               56
+      67               60
+      69               64
+      75               77
+      82               82
+     100               98
+     135              115
+     210              130
+     350              150
+
+
+
+
+                                        Tests of Normality
+                               Kolmogorov-Smirnova                        Shapiro-Wilk
+            Corp         Statistic        df        Sig.      Statistic        df        Sig.
+Income      CorpA             .289             17    <.001         .688             17    <.001
+            CorpB             .229             17      .019        .837             17      .007
+a. Lilliefors Significance Correction
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                   Topic 2 – Page 30
+                                              Group Statistics
+           Corp          N         Mean        Median      Std. Deviation         Std. Error Mean
+Income     CorpA             17       86.88          62               81.562              19.782
+           CorpB             17       70.88          56               33.449               8.113
+
+
+                         Test of Homogeneity of Variance
+                                        Levene Statistic    df1             df2          Sig.
+Income     Based on Mean                          2.817           1               32        .103
+           Based on Median                        1.270           1               32        .268
+           Based on Median and with               1.270           1         20.578          .273
+           adjusted df
+           Based on trimmed mean                  1.663           1               32        .207
+
+
+
+(a) What test would you choose to test if there is a difference in average annual income of employees
+    between the two corporations. Do the data meet the required assumptions?
+
+This should be tested with a two-sample t-test for independent samples because there is one categorical
+explanatory variable (corporation) with two levels and the response variable is a continuous, quantitative
+variable, that is, annual income. The purpose is to test if there is a difference between two population
+means.
+
+Checking the assumptions on the Original Data:
+>>>>>>>>>>
+
+
+
+
+>>>>>>>>>>
+[Note: Levene’s test is more accurate than using the ratio of the standard deviations because that gives
+81.562/33.449 = 2.44, which is greater than 2 and would indicate that the standard deviations are
+different. When you have the results for Levene’s test, use that instead of the ratio of standard
+deviations.]
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                   Topic 2 – Page 31
+Let’s try a Natural Log Transformation (Ln)
+The natural log transformed data are shown below along with analysis
+
+     Annual Income
+    (in thousands of
+         dollars)
+   Corp A       Corp B
+    3.045             3.638
+    3.401             3.714
+    3.526             3.761
+    3.638             3.850
+    3.738             3.871
+    3.912             3.951
+    3.970             3.932
+    4.078             3.970
+    4.127             4.025
+    4.205             4.094
+    4.234             4.159
+    4.317             4.344
+    4.407             4.407
+    4.605             4.585
+    4.905             4.745
+    5.347             4.868
+    5.858             5.011
+
+
+
+
+                                         Tests of Normality
+                                   Kolmogorov-Smirnova                              Shapiro-Wilk
+               Corp          Statistic      df           Sig.       Statistic            df        Sig.
+LnIncome       CorpA              .146           17         .200*        .956                 17      .560
+               CorpB              .166           17         .200*        .916                 17      .125
+*. This is a lower bound of the true significance.
+a. Lilliefors Significance Correction
+
+
+                               Test of Homogeneity of Variance
+                                                 Levene Statistic     df1               df2        Sig.
+LnIncome       Based on Mean                               1.701                1             32      .201
+               Based on Median                             1.738                1             32      .197
+               Based on Median and with                    1.738                1       26.545        .199
+               adjusted df
+               Based on trimmed mean                       1.720                1             32      .199
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                         Topic 2 – Page 32
+(b) Do the data meet the required assumptions of the selected test after log transformation?
+
+Checking the assumptions on the Log Transformed Data:
+   1. Random selection from population (This is met)
+   2. Two independent samples (This is met)
+>>>>>>>>>>
+
+
+
+
+.
+
+
+
+
+>>>>>>>>>>
+
+Below is SPSS Output for the two-sample t-test based on log transformed data
+                                                      Group Statistics
+                Corp              N           Mean            Median          Std. Deviation   Std. Error Mean
+    LnIncome    CorpA                 17      4.194871             4.127            .7025184          .1703857
+                CorpB                 17      4.172014             4.025            .4186192          .1015301
+
+
+                                                    Independent Samples Test
+                            Levene's Test
+                            for Equality of
+                              Variances                                         t-test for Equality of Means
+                                                                                                                   95% Confidence
+                                                                                                                    Interval of the
+                                                                     Significance                                     Difference
+                                                                    One-       Two-        Mean      Std. Error
+                              F        Sig.     t        df        Sided p    Sided p    Difference Difference    Lower        Upper
+    LnIncome   Equal var.    1.701     .201    .115           32       .454       .909    .0228573    .1983423 -.3811527       .4268672
+               assumed
+               Equal var.                      .115 26.090             .455       .909    .0228573    .1983423 -.3847724       .4304870
+               not
+               assumed
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                              Topic 2 – Page 33
+Although the SPPS output is shown, answer the questions below without using the numbers
+highlighted in yellow.
+
+(c) At the 5% significance level, test whether there was a difference in average logged annual income of
+    employees between the two corporations.
+
+Step 1: Already selected the pooled two-sample t-test and checked the assumptions.
+Step 2:
+H0: µ1 = µ2 or µ1 - µ2 = 0 (There is no difference in average logged annual income of employees between
+             the two corporations.)
+Ha: µ1 ≠ µ2 or µ1 - µ2 ≠ 0 (There is a difference in average logged annual income of employees between
+             the two corporations.)
+Parameter: 1 −  2 = CorpA − CorpB
+Step 3:
+Estimate of the difference between means = y1 − y2 = 4.194871 − 4.172014 = 0.022857
+                                                                                (in thousands of dollars)
+Estimate of the pooled population standard deviation:
+
+
+                 (n1 − 1) s12 + (n2 − 1) s2 2
+          sp =
+                        n1 + n2 − 2
+
+               (17 − 1)(0.7025184)2 + (17 − 1)(0.4186192) 2
+             =                                              = 0.578262
+                               17 + 17 − 2
+Standard error of the estimate of the difference between means:
+          SE ( yCorpA − yCorpB ) = sp (1 / n1) + (1 / n2 )
+                                   = 0.578262 (1 / 17) + (1 / 17) = 0.198342
+
+                       y1 − y2                    y1 − y2       0.022857
+          t=                               =                  =
+             sp (1 / n1) + (1 / n2 )            SE ( y1 − y2 ) 0.198342
+           = 0.115
+Step 4: df = n1 + n2 − 2 = 17 + 17 − 2 = 32  30
+P-value: (P > 0.25) x 2 = P > 0.50 [SSPS: P-value = 0.909]
+There is weak evidence against H0 because P-value is greater than 10% (Guidelines)
+P > α (0.05), therefore do not reject H0.
+
+Step 5: At the 5% significance level, the data do not provide sufficient evidence to conclude that there is
+a difference in average logged annual income of employees between the two corporations.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 2 – Page 34
+(d) Determine a 95% confidence interval for the difference in average logged annual income of
+    employees between the two corporations.
+
+For a 95% confidence interval, α = 1 – 0.95 = 0.05.
+At df = n1 + n2 − 2 = 17 + 17 − 2 = 32  30 , t /2 = t0.05/2 = t0.025 = 2.042
+
+Parameter: 1 −  2 = CorpA − CorpB
+
+Estimate = y1 − y2 = 4.194871 − 4.172014 = 0.022857 (in thousands of dollars)
+
+Standard error of the estimate: SE ( yCorpA − yCorpB ) = 0.198342
+Calculation of the confidence interval:
+        ( y1 − y2 )  t /2  SE( y1 − y2 )
+        0.022857  2.042  0.198342
+        0.022857 ± 0.40501
+        (-0.382, 0.428) thousand dollars
+
+We can be 95% confident that the difference in average logged annual income of employees between the
+two corporations is between -0.382 and 0.428 thousand dollars.
+>>>>>>>>>>
+(e) Back transform the confidence interval you found in part (d) to the original scale and interpret the
+    meaning of this confidence interval on the original scale.
+
+
+
+
+(f) Based on the confidence interval you found in part (e) after back transformation, would you conclude
+    that there is a difference in median annual income between Corporation A and Corporation B (with
+    95% confidence)? Explain the logic of your answer.
+
+
+
+
+>>>>>>>>>>
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                          Topic 2 – Page 35
+2.3.5 Nonparametric Methods
+
+2.3.5.1 Mann-Whitney U test
+    • Nonparametric equivalent of the two-sample t-test (Nonpooled or pooled)
+
+   Mann-Whitney U Test (= Wilcoxon Rank Sum Test) for Two Independent Samples
+
+   Step 1: Check the purpose and assumptions.
+
+   Purpose: To test for the difference between two populations.
+
+   Assumptions:
+      1. Simple random samples.
+      2. Independent samples.
+      3. Same-shape populations.
+
+   Step 2: State the null and alternative hypotheses,
+   Hypotheses are best stated in words, without referring to means.
+
+   Ho: The population distributions are not different. (Or the medians of the populations are not
+        different.)
+   Ha: The population distributions are different, or one is greater or less than the other.
+       (Or the medians of the populations are different, or one is greater or less than the other.)
+
+   Step 3: Obtain the Calculated Value (or Observed Value) of the test statistic as follows:
+
+           First, rank all the data from both samples combined, from lowest to highest.
+           Assign average ranks where there are tied observations
+           M = sum of the ranks for sample data from Population 1
+   Step 4: Decide to reject H0 or not reject H0 and state the strength of the evidence against H0
+
+   If n1 ≤ 10 and n2 ≤ 10, you must use technology or use the M-distribution table (though that will
+   not be provided in this course).
+
+   If n1 > 10 or n2 > 10, use the standardized version of M (and use the P-value approach):
+                                                                                    n1 (1 + n1 + n2 )
+         The sampling distribution of M is approximately normal with a mean of
+                                                                                            2
+                                     n1n2 (1 + n1 + n2 )
+         and a standard deviation of                     .
+                                             12
+                                             n (1 + n1 + n2 )
+                                       M− 1
+     Standardized version of M is: Z =
+                                                     2        ➔ use standard normal table
+                                         n1n2 (1 + n1 + n2 )
+                                                  12
+           For a two-tailed test, double the P-value.
+
+   Step 5: Interpretation (conclusion) in words in terms of the research problem being investigated.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                             Topic 2 – Page 36
+Example on the Mann-Whitney Test (both sample sizes > 10)
+A study was conducted to compare the annual household incomes in two cities (City A and City B). A
+random sample of 17 households in City A and a random sample of 15 households in City B were
+selected. The table below shows the annual incomes of these households (in thousands of dollars) At the
+5% significance level, perform the most appropriate test to determine whether there is a difference in
+annual household incomes between City A and City B. For this test, based on the information provided
+below, be sure to explain your reasons for choosing the particular test you selected, quoting specific P-
+values shown below. Also, verify that the assumptions are met for the selected test.
+
+                                           Annual household income (in thousands of dollars)
+ CityA    102      135    98         67     350 75    90    68   244 70     166 85      115            69    93    88   104
+ CityB    145      122    115        102    130 112 115 129 137 146 108 158 141                        121   113
+
+
+SPSS Output for Checking Assumptions on Original Data
+
+
+
+
+                           City A                                                      City B
+
+
+                                           Tests of Normality
+                                Kolmogorov-Smirnova                         Shapiro-Wilk
+            City         Statistic          df        Sig.      Statistic        df        Sig.
+Income      CityA             .285               17    <.001         .682             17    <.001
+            CityB             .156               15     .200*        .957             15        .647
+*. This is a lower bound of the true significance.
+a. Lilliefors Significance Correction
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                      Topic 2 – Page 37
+                             Test of Homogeneity of Variance
+                                             Levene Statistic       df1              df2             Sig.
+Income      Based on Mean                               6.429                1             30           .017
+            Based on Median                             2.603                1             30           .117
+            Based on Median and with                    2.603                1       16.593             .126
+            adjusted df
+            Based on trimmed mean                       4.128                1             30           .051
+
+
+Assumptions NOT Met for the parametric test (pooled t-test)
+   1. Shapiro-Wilk results show that, for City A, P < 0.001 (which is < 0.05); therefore, the distribution is
+      different from a normal distribution. For City B, P = 0.647, so it is normally distributed.
+   2. Levene’s test (based on means) gives P = 0.017 (which is < 0.05); therefore, there is sufficient
+      evidence of a difference in variances.
+
+
+
+Try Logged Data & Check the Assumptions Again
+
+
+                                        Tests of Normality
+                                 Kolmogorov-Smirnova                             Shapiro-Wilk
+               City       Statistic        df          Sig.        Statistic          df              Sig.
+LnIncome       CityA            .216            17        .034            .843               17             .008
+               CityB            .150            15        .200*           .967               15             .805
+*. This is a lower bound of the true significance.
+a. Lilliefors Significance Correction
+
+
+
+                              Test of Homogeneity of Variance
+                                                Levene Statistic       df1             df2             Sig.
+LnIncome       Based on Mean                              7.855                  1              30           .009
+               Based on Median                            5.008                  1              30           .033
+               Based on Median and with                   5.008                  1     17.137                .039
+               adjusted df
+               Based on trimmed mean                      6.351                  1              30           .017
+
+
+STILL Assumptions NOT Met for the parametric test
+   1. Shapiro-Wilk results show that, for City A, P =0.008 (which is < 0.05); therefore, the distribution is
+       different from a normal distribution. For City B, P = 0.805, so it is normally distributed.
+   2. Levene’s test (based on means) gives P = 0.009 (which is < 0.05); therefore, there is sufficient
+       evidence of a difference in variances.
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                                                Topic 2 – Page 38
+>>>>>>>>>>
+
+
+
+
+Calculations
+         City A                      City B
+ Income        Rank       Income          Rank
+       67                      102
+       68                      108
+       69                      112
+       70                      113
+       75                      115
+       85                      115
+       88                      121
+       90                      122
+       93                      129
+       98                      130
+     102                       137
+     104                       141
+     115                       145
+     135                       146
+     166                       158
+     244
+     350
+    Sum
+
+
+
+
+STAT 252: Applied Statistics II – Greg Wagner    Topic 2 – Page 39
+What would happen if we interchanged the two columns in the table of data and found the sum of
+the ranks for City B?
+
+>>>>>>>>>>
+SPSS procedure for the Mann-Whitney U Test:
+Select: Analyze >> Nonparametric Tests >> Legacy Dialogs >> 2 Independent samples >> Select Test
+Variable “Income“ >> Select Grouping Variable “City” >> Click Define Groups [Note: for this test, groups
+must be defined by numbers, NOT names] >> For Group 1, Type “1” for City A; Group 2, type “2” for City
+B >> Continue >> OK,
+                                 Ranks
+            Group            N         Mean Rank        Sum of Ranks
+Income      1                    17             12.62          214.50
+            2                    15             20.90          313.50
+            Total                32
+
+
+            Test Statisticsa
+                                  Income
+Mann-Whitney U                         61.500
+Wilcoxon W                            214.500
+Z                                      -2.493
+Asymp. Sig. (2-tailed)                   .013
+Exact Sig. [2*(1-tailed Sig.)]          .011b
+a. Grouping Variable: Group
+b. Not corrected for ties.
+
+
+STAT 252: Applied Statistics II – Greg Wagner                                          Topic 2 – Page 40
+
