@@ -1,0 +1,975 @@
+Introduction to Multiple
+   Linear Regression
+
+
+
+                           1 / 45
+Learning Objectives
+By the end of these notes, students should be able to:
+
+    distinguish a response variable from explanatory variables;
+    write and interpret simple and multiple linear regression models;
+    distinguish population regression parameters from estimated regression
+    coefficients;
+    interpret intercepts and slopes correctly and in context;
+    interpret a regression coefficient using the phrase after accounting for
+    the other variables in a multiple regression model;
+    work with quantitative and categorical explanatory variables;
+    create and interpret indicator variables and identify the reference
+    category;
+    derive group-specific regression equations from indicator-variable
+    models;
+    interpret two-way and three-way interaction terms;
+    recognize when a main-effect coefficient cannot be interpreted as a
+    constant effect because interactions are present;
+    calculate effects and comparisons from models containing interactions;
+    test a single regression coefficient using a t-test;
+    construct confidence intervals for individual regression coefficients;
+    construct confidence intervals for linear combinations of regression
+    coefficients;                                                              2 / 45
+distinguish a confidence interval for a mean response from a prediction
+interval for an individual future response;
+calculate fitted values and prediction intervals;
+construct and interpret the regression ANOVA table;
+perform the overall regression F -test;
+compare nested regression models using an Extra-Sum-of-Squares F -test;
+test a subset of regression coefficients simultaneously;
+formulate reduced and full regression models from verbal research
+questions;
+interpret transformed regression models, including log-log regression;
+check the major assumptions of linear regression;
+read regression output and connect software output to hypotheses, test
+statistics, degrees of freedom, P -values, and conclusions;
+solve integrated regression problems.
+
+
+
+
+                                                                          3 / 45
+Linear Combinations of Regression Coefficients
+Sometimes the desired comparison is not a single coefficient.
+
+Suppose
+
+                       L = c0 β0 + c1 β1 + ⋯ + cp βp .
+
+
+Its estimate is
+
+                       ^
+                       L = c0 b 0 + c1 b 1 + ⋯ + cp b p .
+
+
+A confidence interval has the form
+
+                             ^              ^
+                             L ± tα/2,df SE(L).
+                                         E
+
+
+
+
+The standard error may be supplied directly by software or calculated using
+the estimated covariance matrix of the coefficients.
+
+
+
+
+                                                                              4 / 45
+Confidence Interval for a Difference Between
+Categories
+Suppose the additive model is
+
+   μ(Y ∣ X1 , X2 , Actor) = β0 + β1 X1 + β2 X2 + β3 F ord + β4 H anks,
+
+
+with Other as the reference category.
+
+Ford versus Other is simply
+
+                                        β3 .
+
+
+Therefore a 95% confidence interval is
+
+                              b3 ± t0.025,dfE SE(b3 ).
+
+
+
+Ford versus Hanks is
+
+                                     β3 − β4 ,
+
+
+so its standard error is not generally obtained by simply adding the individual
+standard errors.
+                                                                                  5 / 45
+MLR Inference, Prediction & Model Assessment
+
+
+
+
+                                               6 / 45
+Point Prediction
+For a new predictor vector
+                                          x0 ,
+
+
+the fitted value is
+
+                        y
+                        ^       = b0 + b1 x01 + ⋯ + bp x0p .
+                            0
+
+
+
+
+For indicator variables, substitute the correct 0 and 1 values.
+
+For example, if Hanks is coded by
+
+                         F ord = 0,              H anks = 1,
+
+
+those values must be used in the fitted equation.
+
+
+
+
+                                                                  7 / 45
+Mean Response Versus Individual Response
+This distinction is crucial.
+
+A confidence interval for the mean response estimates
+
+                                 E(Y ∣ x0 ).
+
+
+A prediction interval estimates the value of a single future observation
+
+                                    Ynew
+
+
+at x0 .
+
+Prediction intervals are wider because individual responses vary around the
+regression mean.
+
+
+
+
+                                                                              8 / 45
+Confidence Interval for a Mean Response
+If software provides
+
+                                  SE(fit),
+
+
+then a confidence interval for the mean response at x0 is
+
+                            ^ ± tα/2,df SE(fit).
+                            y 0         E
+
+
+
+
+This interval concerns the population mean response for all units having
+those predictor values.
+
+
+
+
+                                                                           9 / 45
+Prediction Interval for an Individual Future Response
+Let
+
+                                   s = √M SE
+
+
+be the residual standard deviation.
+
+The prediction standard error is
+
+                                                      2         2
+                         SEpred = √SE(fit)                + s .
+
+
+
+
+Thus a (1 − α)100% prediction interval is
+
+                                                          2         2
+                       ^ ± tα/2,df √SE(fit)
+                       y                                      + s .
+                         0             E
+
+
+
+
+Since
+                                   2         2                  2
+                         SE(fit)       + s       > SE(fit) ,
+
+
+the prediction interval is wider than the corresponding confidence interval
+for the mean response.                                                        10 / 45
+Prediction Interval Workflow
+When asked for a prediction interval:
+
+ 1. Write the fitted regression model.
+ 2. Substitute the requested predictor values.
+ 3. Code categorical variables correctly.
+ 4. Calculate y^0 .
+ 5. Find
+
+                                  s = √M SE.
+
+
+ 6. Use the supplied or calculated SE(fit).
+ 7. Calculate
+
+                                         2            2
+                          SEpred = √s        + SE(fit) .
+
+
+
+ 8. Find the appropriate critical t value.
+ 9. Calculate the margin of error.
+10. State the interval.
+11. Interpret it as an interval for one future individual response, not the
+    mean response.
+                                                                              11 / 45
+Mean-Response Confidence Interval versus Prediction
+Interval
+Regression questions often ask for an interval at a specified set of predictor
+values.
+
+Two different intervals may be requested:
+
+ 1. a confidence interval for the mean response; or
+ 2. a prediction interval for a single future response.
+
+These intervals answer different scientific questions.
+
+
+
+
+                                                                                 12 / 45
+Mean Response at Specified Predictor Values
+Suppose a regression model is used to predict the response at predictor values
+represented by
+                                     x0 .
+
+
+The fitted response is
+
+                                     y
+                                     ^ .
+                                       0
+
+
+
+The corresponding population mean response is
+
+                                 E(Y ∣ x0 ).
+
+
+A confidence interval for this mean response estimates the average response
+among all population units having those predictor values.
+
+
+
+
+                                                                                 13 / 45
+Confidence Interval for the Mean Response
+Suppose the estimated standard error of the fitted mean is
+
+                                  SE(Fit).
+
+
+A (1 − α)100% confidence interval for the population mean response is
+
+                           ^ ± tα/2,df SE(Fit).
+                           y 0         E
+
+
+
+
+The standard error used here measures uncertainty in estimating the
+regression mean at x0 .
+
+
+
+
+                                                                        14 / 45
+Interpretation of a Mean-Response Confidence Interval
+A correct interpretation has the form:
+
+      We are (1 − α)100% confident that the population mean response
+      for units having the specified predictor values lies between the two
+      endpoints of the interval.
+
+For example:
+
+      We are 95% confident that the mean diatom density among
+      locations with depth 70 m and light intensity 18% lies between the
+      calculated lower and upper limits.
+
+The interval is not an interval for one individual future observation.
+
+
+
+
+                                                                             15 / 45
+Prediction Interval for a Single Future Response
+Suppose a future individual unit has predictor vector
+                                       x0 .
+
+
+The future response is
+
+                                      Ynew .
+
+
+The prediction interval must account for two sources of uncertainty:
+
+ 1. uncertainty in estimating the mean response;
+ 2. natural individual variation around the regression mean.
+
+Let
+
+                                s = √M SE
+
+
+be the residual standard deviation.
+
+
+
+
+                                                                       16 / 45
+Then
+
+                                              2          2
+                        SEpred = √SE(Fit)          + s .
+
+
+
+
+Therefore, a (1 − α)100% prediction interval is
+
+                                                   2         2
+                      y
+                      ^       ± tα/2,df √SE(Fit)       + s .
+                          0          E
+
+
+
+
+                                                                 17 / 45
+Why Is the Prediction Interval Wider?
+For the confidence interval for the mean response, the standard error is
+
+                                SEmean = SE(Fit).
+
+
+For an individual prediction,
+
+                                                    2      2
+                        SEpred = √SE(Fit)               + s .
+
+
+
+Since
+                                         2
+                                     s       > 0,
+
+
+we have
+
+                                SEpred > SEmean .
+
+
+
+Therefore, when the same confidence level and degrees of freedom are used,
+
+             Prediction interval is wider than the confidence
+
+              interval for the mean response.
+
+                                                                             18 / 45
+Side-by-Side Comparison
+                    Mean-Response Confidence      Individual Prediction
+Feature
+                    Interval                      Interval
+Target              E(Y ∣ x0 )                    Ynew ∣ x0
+
+
+Center              ^
+                    y 0
+                                                  ^
+                                                  y 0
+
+
+
+Standard error      SE(Fit)                       √SE(Fit)
+                                                              2
+                                                                  + s
+                                                                        2
+
+
+
+
+Includes residual
+                    No                            Yes
+variation?
+Relative width      Narrower                      Wider
+                    Mean response for population One future individual's
+Interpretation
+                    units with specified predictors response
+
+
+
+
+                                                                            19 / 45
+Worked Example: Mean Response and Individual
+Prediction
+Suppose
+
+                      y
+                      ^       = 20.5,
+                          0
+
+
+
+                   SE(Fit) = 0.793,
+
+
+                    M SE = 1.875,
+
+
+and
+
+                       dfE = 5.
+
+
+Then
+
+                  s = √1.875 ≈ 1.369.
+
+
+
+
+                                               20 / 45
+Mean-Response Confidence Interval
+
+A 95% confidence interval for the mean response is
+
+                           20.5 ± t0.025,5 (0.793).
+
+
+
+Individual Prediction Interval
+
+The prediction standard error is
+
+                                          2             2
+                        SEpred = √0.793       + 1.369 .
+
+
+
+Thus the 95% prediction interval is
+
+                                               2            2
+                      20.5 ± t0.025,5 √0.793       + 1.369 .
+
+
+
+The second interval must be wider.
+
+
+
+
+                                                                21 / 45
+Fast Decision Rule for Intervals
+Ask exactly what the question says.
+
+If it asks for:
+
+      mean response,
+      average response,
+      expected response,
+
+use
+
+                                   SE(Fit).
+
+
+
+If it asks for:
+
+      one future observation,
+      single response,
+      individual response,
+
+use
+
+                                           2      2
+                                √SE(Fit)       + s .
+
+                                                       22 / 45
+Common Mistakes with Regression Intervals
+Mistake 1: Using a Prediction Interval for a Mean
+
+If the target is a population mean response, do not include the extra s2 term.
+
+Mistake 2: Using a Mean-Response CI for an Individual
+
+An individual future response varies around the regression mean, so its
+uncertainty is larger.
+
+Mistake 3: Interpreting a Prediction Interval as a Statement About the
+Population Mean
+
+Prediction intervals refer to a future individual response.
+
+Mistake 4: Forgetting That Both Intervals Have the Same Center
+
+Both are centered at
+
+                                      ^ .
+                                      y 0
+
+
+
+The difference is in the standard error and therefore the width.
+                                                                                 23 / 45
+Practice Question 1
+Suppose
+
+                   ^ = 45,
+                   y             SE(Fit) = 2,       s = 5.
+                     0
+
+
+
+Which standard error should be used for:
+
+a. a confidence interval for the mean response?
+
+b. a prediction interval for one future response?
+
+
+
+
+                                                             24 / 45
+Solution
+
+For the mean response,
+
+                                  SE = 2.
+
+
+For an individual prediction,
+                                       2         2
+                         SEpred = √2       + 5       = √29.
+
+
+Thus,
+
+                                SEpred = √29.
+
+
+
+
+                                                              25 / 45
+26 / 45
+Regression Sums of Squares
+Let ȳ be the overall sample mean.
+
+The total sum of squares is
+
+                                      n
+
+                                               2
+                              SST = ∑(yi − ȳ ) .
+
+                                     i=1
+
+
+
+
+The regression sum of squares is
+
+                                      n
+
+                                               2
+                                      ^ − ȳ ) .
+                              SSR = ∑(y i
+
+                                     i=1
+
+
+
+
+The residual or error sum of squares is
+
+                                      n
+
+                                               2
+                                           ^ ) .
+                              SSE = ∑(yi − y i
+
+                                     i=1
+
+
+
+
+                                                    27 / 45
+They satisfy
+
+               SST = SSR + SSE.
+
+
+
+
+                                  28 / 45
+Regression ANOVA Table
+For a model containing p predictors in addition to the intercept:
+
+  Source      df          SS     MS                            F
+  Regression p            SSR    M SR = SSR/p                  M SR/M SE
+
+
+  Error       n − p − 1 SSE      M SE = SSE/(n − p − 1)
+
+
+  Total       n − 1       SST
+
+
+
+The residual standard deviation is
+
+                                 s = √M SE.
+
+
+
+
+                                                                           29 / 45
+Overall Regression F-Test
+The overall regression test asks whether the model contains any useful linear
+predictor effects.
+
+For
+
+                        μY ∣X ,…,X       = β0 + β1 X 1 + ⋯ + βp X p ,
+                            1        p
+
+
+
+
+the hypotheses are
+
+                             H 0 : β1 = β2 = ⋯ = βp = 0
+
+
+
+versus
+
+                                Ha : at least one βj ≠ 0.
+
+
+
+The test statistic is
+
+                                M SR                 SSR/p
+                          F =               =                     .
+                                M SE            SSE/(n − p − 1)
+
+
+
+                                                                                30 / 45
+Under H0 ,
+
+                                 F ∼ Fp,n−p−1 .
+
+
+
+A significant overall F -test means there is evidence that at least one predictor
+contributes to explaining the mean response.
+
+It does not tell us which predictor is responsible.
+
+
+
+
+                                                                                    31 / 45
+Extra-Sum-of-Squares F-Test for Regression
+The Extra-Sum-of-Squares F -test compares two nested regression models.
+
+Let:
+
+       Reduced model = simpler model under H0 ;
+       Full model = larger model under Ha .
+
+Let
+
+                                     SSER
+
+
+and
+
+                                     SSEF
+
+
+be their residual sums of squares.
+
+Because the full model has at least as much flexibility,
+
+                               SSEF ≤ SSER .
+
+
+
+
+                                                                          32 / 45
+The extra sum of squares explained by the added terms is
+
+                        SSextra = SSER − SSEF .
+
+
+
+
+                                                           33 / 45
+Extra-Sum-of-Squares F Statistic
+Suppose the reduced model has qR parameters and the full model has qF
+parameters, including intercepts.
+
+Then
+
+                                   dfR = n − qR ,
+
+
+                                   dfF = n − qF ,
+
+
+and
+
+                         dfextra = dfR − dfF = qF − qR .
+
+
+The test statistic is
+
+                              (SSER − SSEF )/(dfR − dfF )
+                        F =                                 .
+                                       SSEF /dfF
+
+
+
+Under H0 ,
+
+                                 F ∼ FdfR −dfF , dfF .
+
+                                                                        34 / 45
+Testing a Subset of Regression Coefficients
+Suppose the full model is
+
+                        μ = β0 + β1 X 1 + β2 X 2 + β3 X 3 .
+
+
+We want to test whether X1 and X2 contribute after accounting for X3 .
+
+The hypotheses are
+
+                                 H 0 : β1 = β2 = 0
+
+
+versus
+
+                         Ha : at least one of β1 , β2 ≠ 0.
+
+
+The reduced model is
+
+                                 μR = β 0 + β 3 X 3 ,
+
+
+and the full model is
+
+                        μF = β 0 + β 1 X 1 + β 2 X 2 + β 3 X 3 .
+
+
+The phrase after accounting for X3 means X3 must appear in both models.
+                                                                          35 / 45
+Translating "After Accounting For" into Models
+Suppose the question asks:
+
+         Does mean box-office gross depend on Rating and Year after
+         accounting for Actor?
+
+The full additive model might be
+
+            μF = β0 + β1 Y ear + β2 Rating + β3 F ord + β4 H anks.
+
+
+The reduced model retains Actor but removes Year and Rating:
+
+                       μR = β0 + β3 F ord + β4 H anks.
+
+
+Therefore,
+
+                               H 0 : β1 = β2 = 0
+
+
+versus
+
+                        Ha : at least one of β1 , β2 ≠ 0.
+
+
+This is a two-degree-of-freedom Extra-Sum-of-Squares F -test.
+                                                                      36 / 45
+Testing Whether a Categorical Predictor Matters
+Suppose Actor has three levels and is represented by Ford and Hanks
+indicators.
+
+To test whether Actor contributes after accounting for Year and Rating:
+
+                          H0 : βF ord = βH anks = 0
+
+
+versus
+
+               Ha : at least one actor coefficient is nonzero.
+
+
+Both indicator coefficients must be tested simultaneously because Actor is one
+categorical variable with three levels.
+
+
+
+
+                                                                                 37 / 45
+Single-Coefficient t-Test Versus Partial F-Test
+If exactly one coefficient is tested, the t-test and corresponding one-degree-of-
+freedom partial F -test are equivalent:
+
+                                           2
+                                    F = t .
+
+
+For two or more coefficients tested simultaneously, use the Extra-Sum-of-
+Squares F -test.
+
+
+
+
+                                                                                    38 / 45
+Full and Reduced Model Checklist
+Before calculating a partial F statistic, ask:
+
+ 1. What effect or group of effects is being tested?
+ 2. Which variables must be controlled for?
+ 3. What is the full model?
+ 4. Which terms disappear under H0 ?
+ 5. What is the reduced model?
+ 6. Are the models nested?
+ 7. How many coefficients are being tested?
+ 8. What are SSER and SSEF ?
+ 9. What are the residual degrees of freedom?
+10. What is the reference F distribution?
+
+
+
+
+                                                       39 / 45
+40 / 45
+Reading Regression Output
+Typical regression output provides:
+
+    coefficient estimates;
+    standard errors;
+    t statistics;
+    coefficient P -values;
+    residual standard error or MSE;
+    ANOVA information;
+    model F statistic;
+    residual degrees of freedom;
+    R and adjusted R .
+      2                 2
+
+
+
+
+Students should be able to connect each quantity to the appropriate formula
+and hypothesis.
+
+
+
+
+                                                                              41 / 45
+Coefficient Table Relationships
+For a coefficient bj ,
+
+                                         bj
+                                 t =
+                                       SE(bj )
+
+
+
+when testing
+
+                                 H0 : βj = 0.
+
+
+Thus, if two of the three quantities are known, the third can often be
+recovered.
+
+For example,
+
+                                              |bj |
+                               SE(bj ) =              .
+                                              |t|
+
+
+
+
+                                                                         42 / 45
+Adjusted R-Squared
+Adjusted R2 accounts for the number of predictors.
+
+Unlike ordinary R2 , it can decrease when unnecessary predictors are added.
+
+It is useful descriptively, but formal comparison of nested models should use
+the appropriate inferential procedure when hypothesis testing is required.
+
+
+
+
+                                                                                43 / 45
+Extrapolation
+Prediction outside the range of observed predictor values is called
+extrapolation.
+
+Regression relationships that hold within the observed range may not
+continue outside it.
+
+Therefore, predictions far beyond the observed data should be treated
+cautiously.
+
+
+
+
+                                                                        44 / 45
+Association Versus Causation in Regression
+A statistically significant regression coefficient indicates evidence of
+association under the model.
+
+It does not automatically imply causation.
+
+Causal interpretation depends on study design and assumptions about
+confounding, randomization, and other sources of bias.
+
+
+
+
+                                                                           45 / 45
+
