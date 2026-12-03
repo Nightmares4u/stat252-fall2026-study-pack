@@ -1,0 +1,1058 @@
+                 2
+SLR Prediction, R , and
+     Correlation
+
+
+
+                          1 / 46
+Learning Objectives
+By the end of these notes, students should be able to:
+
+    distinguish a response variable from explanatory variables;
+    write and interpret simple and multiple linear regression models;
+    distinguish population regression parameters from estimated regression
+    coefficients;
+    interpret intercepts and slopes correctly and in context;
+    interpret a regression coefficient using the phrase after accounting for
+    the other variables in a multiple regression model;
+    work with quantitative and categorical explanatory variables;
+    create and interpret indicator variables and identify the reference
+    category;
+    derive group-specific regression equations from indicator-variable
+    models;
+    interpret two-way and three-way interaction terms;
+    recognize when a main-effect coefficient cannot be interpreted as a
+    constant effect because interactions are present;
+    calculate effects and comparisons from models containing interactions;
+    test a single regression coefficient using a t-test;
+    construct confidence intervals for individual regression coefficients;
+    construct confidence intervals for linear combinations of regression
+    coefficients;                                                              2 / 46
+distinguish a confidence interval for a mean response from a prediction
+interval for an individual future response;
+calculate fitted values and prediction intervals;
+construct and interpret the regression ANOVA table;
+perform the overall regression F -test;
+compare nested regression models using an Extra-Sum-of-Squares F -test;
+test a subset of regression coefficients simultaneously;
+formulate reduced and full regression models from verbal research
+questions;
+interpret transformed regression models, including log-log regression;
+check the major assumptions of linear regression;
+read regression output and connect software output to hypotheses, test
+statistics, degrees of freedom, P -values, and conclusions;
+solve integrated regression problems.
+
+
+
+
+                                                                          3 / 46
+Point Prediction
+For a new predictor vector
+                                          x0 ,
+
+
+the fitted value is
+
+                        y
+                        ^       = b0 + b1 x01 + ⋯ + bp x0p .
+                            0
+
+
+
+
+For indicator variables, substitute the correct 0 and 1 values.
+
+For example, if Hanks is coded by
+
+                         F ord = 0,              H anks = 1,
+
+
+those values must be used in the fitted equation.
+
+
+
+
+                                                                  4 / 46
+Mean Response Versus Individual Response
+This distinction is crucial.
+
+A confidence interval for the mean response estimates
+
+                                 E(Y ∣ x0 ).
+
+
+A prediction interval estimates the value of a single future observation
+
+                                    Ynew
+
+
+at x0 .
+
+Prediction intervals are wider because individual responses vary around the
+regression mean.
+
+
+
+
+                                                                              5 / 46
+Confidence Interval for a Mean Response
+If software provides
+
+                                  SE(fit),
+
+
+then a confidence interval for the mean response at x0 is
+
+                            ^ ± tα/2,df SE(fit).
+                            y 0         E
+
+
+
+
+This interval concerns the population mean response for all units having
+those predictor values.
+
+
+
+
+                                                                           6 / 46
+Prediction Interval for an Individual Future Response
+Let
+
+                                   s = √M SE
+
+
+be the residual standard deviation.
+
+The prediction standard error is
+
+                                                      2         2
+                         SEpred = √SE(fit)                + s .
+
+
+
+
+Thus a (1 − α)100% prediction interval is
+
+                                                          2         2
+                       ^ ± tα/2,df √SE(fit)
+                       y                                      + s .
+                         0             E
+
+
+
+
+Since
+                                   2         2                  2
+                         SE(fit)       + s       > SE(fit) ,
+
+
+the prediction interval is wider than the corresponding confidence interval
+for the mean response.                                                        7 / 46
+Prediction Interval Workflow
+When asked for a prediction interval:
+
+ 1. Write the fitted regression model.
+ 2. Substitute the requested predictor values.
+ 3. Code categorical variables correctly.
+ 4. Calculate y^0 .
+ 5. Find
+
+                                  s = √M SE.
+
+
+ 6. Use the supplied or calculated SE(fit).
+ 7. Calculate
+
+                                         2            2
+                          SEpred = √s        + SE(fit) .
+
+
+
+ 8. Find the appropriate critical t value.
+ 9. Calculate the margin of error.
+10. State the interval.
+11. Interpret it as an interval for one future individual response, not the
+    mean response.
+                                                                              8 / 46
+Mean-Response Confidence Interval versus Prediction
+Interval
+Regression questions often ask for an interval at a specified set of predictor
+values.
+
+Two different intervals may be requested:
+
+ 1. a confidence interval for the mean response; or
+ 2. a prediction interval for a single future response.
+
+These intervals answer different scientific questions.
+
+
+
+
+                                                                                 9 / 46
+Mean Response at Specified Predictor Values
+Suppose a regression model is used to predict the response at predictor values
+represented by
+                                     x0 .
+
+
+The fitted response is
+
+                                     y
+                                     ^ .
+                                       0
+
+
+
+The corresponding population mean response is
+
+                                 E(Y ∣ x0 ).
+
+
+A confidence interval for this mean response estimates the average response
+among all population units having those predictor values.
+
+
+
+
+                                                                                 10 / 46
+Confidence Interval for the Mean Response
+Suppose the estimated standard error of the fitted mean is
+
+                                  SE(Fit).
+
+
+A (1 − α)100% confidence interval for the population mean response is
+
+                           ^ ± tα/2,df SE(Fit).
+                           y 0         E
+
+
+
+
+The standard error used here measures uncertainty in estimating the
+regression mean at x0 .
+
+
+
+
+                                                                        11 / 46
+Interpretation of a Mean-Response Confidence Interval
+A correct interpretation has the form:
+
+      We are (1 − α)100% confident that the population mean response
+      for units having the specified predictor values lies between the two
+      endpoints of the interval.
+
+For example:
+
+      We are 95% confident that the mean diatom density among
+      locations with depth 70 m and light intensity 18% lies between the
+      calculated lower and upper limits.
+
+The interval is not an interval for one individual future observation.
+
+
+
+
+                                                                             12 / 46
+Prediction Interval for a Single Future Response
+Suppose a future individual unit has predictor vector
+                                       x0 .
+
+
+The future response is
+
+                                      Ynew .
+
+
+The prediction interval must account for two sources of uncertainty:
+
+ 1. uncertainty in estimating the mean response;
+ 2. natural individual variation around the regression mean.
+
+Let
+
+                                s = √M SE
+
+
+be the residual standard deviation.
+
+
+
+
+                                                                       13 / 46
+Then
+
+                                              2          2
+                        SEpred = √SE(Fit)          + s .
+
+
+
+
+Therefore, a (1 − α)100% prediction interval is
+
+                                                   2         2
+                      y
+                      ^       ± tα/2,df √SE(Fit)       + s .
+                          0          E
+
+
+
+
+                                                                 14 / 46
+Why Is the Prediction Interval Wider?
+For the confidence interval for the mean response, the standard error is
+
+                                SEmean = SE(Fit).
+
+
+For an individual prediction,
+
+                                                    2      2
+                        SEpred = √SE(Fit)               + s .
+
+
+
+Since
+                                         2
+                                     s       > 0,
+
+
+we have
+
+                                SEpred > SEmean .
+
+
+
+Therefore, when the same confidence level and degrees of freedom are used,
+
+             Prediction interval is wider than the confidence
+
+              interval for the mean response.
+
+                                                                             15 / 46
+Side-by-Side Comparison
+                    Mean-Response Confidence      Individual Prediction
+Feature
+                    Interval                      Interval
+Target              E(Y ∣ x0 )                    Ynew ∣ x0
+
+
+Center              ^
+                    y 0
+                                                  ^
+                                                  y 0
+
+
+
+Standard error      SE(Fit)                       √SE(Fit)
+                                                              2
+                                                                  + s
+                                                                        2
+
+
+
+
+Includes residual
+                    No                            Yes
+variation?
+Relative width      Narrower                      Wider
+                    Mean response for population One future individual's
+Interpretation
+                    units with specified predictors response
+
+
+
+
+                                                                            16 / 46
+Worked Example: Mean Response and Individual
+Prediction
+Suppose
+
+                      y
+                      ^       = 20.5,
+                          0
+
+
+
+                   SE(Fit) = 0.793,
+
+
+                    M SE = 1.875,
+
+
+and
+
+                       dfE = 5.
+
+
+Then
+
+                  s = √1.875 ≈ 1.369.
+
+
+
+
+                                               17 / 46
+Mean-Response Confidence Interval
+
+A 95% confidence interval for the mean response is
+
+                           20.5 ± t0.025,5 (0.793).
+
+
+
+Individual Prediction Interval
+
+The prediction standard error is
+
+                                          2             2
+                        SEpred = √0.793       + 1.369 .
+
+
+
+Thus the 95% prediction interval is
+
+                                               2            2
+                      20.5 ± t0.025,5 √0.793       + 1.369 .
+
+
+
+The second interval must be wider.
+
+
+
+
+                                                                18 / 46
+Fast Decision Rule for Intervals
+Ask exactly what the question says.
+
+If it asks for:
+
+      mean response,
+      average response,
+      expected response,
+
+use
+
+                                   SE(Fit).
+
+
+
+If it asks for:
+
+      one future observation,
+      single response,
+      individual response,
+
+use
+
+                                           2      2
+                                √SE(Fit)       + s .
+
+                                                       19 / 46
+Common Mistakes with Regression Intervals
+Mistake 1: Using a Prediction Interval for a Mean
+
+If the target is a population mean response, do not include the extra s2 term.
+
+Mistake 2: Using a Mean-Response CI for an Individual
+
+An individual future response varies around the regression mean, so its
+uncertainty is larger.
+
+Mistake 3: Interpreting a Prediction Interval as a Statement About the
+Population Mean
+
+Prediction intervals refer to a future individual response.
+
+Mistake 4: Forgetting That Both Intervals Have the Same Center
+
+Both are centered at
+
+                                      ^ .
+                                      y 0
+
+
+
+The difference is in the standard error and therefore the width.
+                                                                                 20 / 46
+Practice Question 1
+Suppose
+
+                   ^ = 45,
+                   y             SE(Fit) = 2,       s = 5.
+                     0
+
+
+
+Which standard error should be used for:
+
+a. a confidence interval for the mean response?
+
+b. a prediction interval for one future response?
+
+
+
+
+                                                             21 / 46
+Solution
+
+For the mean response,
+
+                                  SE = 2.
+
+
+For an individual prediction,
+                                       2         2
+                         SEpred = √2       + 5       = √29.
+
+
+Thus,
+
+                                SEpred = √29.
+
+
+
+
+                                                              22 / 46
+23 / 46
+R-Squared
+The coefficient of determination is
+
+                              2
+                                      SSR           SSE
+                          R       =         = 1 −         .
+                                      SST           SST
+
+
+It represents the proportion of sample variation in Y explained by the fitted
+regression model.
+
+A high R2 does not by itself establish:
+
+    causation;
+    good model assumptions;
+    useful extrapolation;
+    absence of influential observations.
+
+
+
+
+                                                                                24 / 46
+Simple Linear Regression and Correlation
+In simple linear regression with one quantitative explanatory variable,
+regression and correlation are closely connected.
+
+Suppose
+
+                            Yi = β 0 + β 1 X i + ε i .
+
+
+Let r denote the sample Pearson correlation coefficient.
+
+
+
+
+                                                                          25 / 46
+                                     2
+Relationship Between R and Correlation
+For simple linear regression with an intercept,
+
+                                       2      2
+                                   R       = r .
+
+
+Thus,
+
+                                                  2
+                                  |r| = √R .
+
+
+
+Because R2 does not contain direction, use the sign of the fitted slope:
+
+                                                      2
+                              r = sign(b1 )√R .
+
+
+
+
+                                                                           26 / 46
+Example: Recovering r from R-Squared
+If
+                                        2
+                                    R       = 0.64
+
+
+and the fitted slope is positive,
+
+                              r = +√0.64 = 0.80.
+
+
+If the slope is negative,
+
+                             r = −√0.64 = −0.80.
+
+
+
+
+                                                     27 / 46
+                    2
+Recovering R from the ANOVA Table
+Recall
+
+                                    2
+                                            SSR
+                                R       =         .
+                                            SST
+
+
+Since
+
+                        SST = SSR + SSE,
+
+
+we can also write
+
+                            2
+                                            SSR
+                        R       =                     .
+                                    SSR + SSE
+
+
+
+
+                                                          28 / 46
+                     2
+Recovering R from F in Simple Linear Regression
+For simple linear regression,
+
+                                 dfRegression = 1
+
+
+and
+
+                                  dfE = n − 2.
+
+
+The overall regression statistic is
+
+                                           SSR
+                              F =                        .
+                                      SSE/(n − 2)
+
+
+
+Using the relationship between R2 , SSR, and SSE ,
+
+                                           2
+                                       R
+                              F =                  (n − 2).
+                                               2
+                                      1 − R
+
+
+
+
+                                                              29 / 46
+Solving for R2 gives
+
+                           2
+                                      F
+                       R       =               .
+                                   F + n − 2
+
+
+
+
+                                                   30 / 46
+                               2
+Example: Finding R from F
+Suppose
+
+                                     F = 8.423
+
+
+and
+
+                                      n = 50.
+
+
+Then
+
+                                     8.423
+                           2
+                       R       =                ≈ 0.1493.
+                                   8.423 + 48
+
+
+So approximately 14.9% of the sample variability in the response is accounted
+for by the fitted simple linear regression.
+
+
+
+
+                                                                                31 / 46
+Correlation Test and Regression Slope Test
+The regression slope test is
+
+                                  H 0 : β1 = 0
+
+
+versus
+
+                                  Ha : β1 ≠ 0.
+
+
+The Pearson correlation test is
+
+                                  H0 : ρ = 0
+
+
+versus
+
+                                  Ha : ρ ≠ 0.
+
+
+Under the usual simple linear regression assumptions, these tests are
+equivalent and produce the same two-sided P -value.
+
+
+
+
+                                                                        32 / 46
+t Statistic for Correlation
+The correlation test statistic is
+
+                                          r√n − 2
+                                    t =                .
+                                                   2
+                                          √1 − r
+
+
+
+Under
+
+                                     H0 : ρ = 0,
+
+
+
+                                      T ∼ tn−2 .
+
+
+
+
+                                                           33 / 46
+Relationship Between the Regression t-Test and F-Test
+For simple linear regression, the overall regression F -test has one numerator
+degree of freedom.
+
+Therefore,
+
+                                            2
+                                       F = t .
+
+
+Hence the following two-sided tests are equivalent:
+
+    regression ANOVA F -test;
+    regression t-test for the slope;
+    Pearson correlation t-test.
+
+
+
+
+                                                                                 34 / 46
+Directional Alternatives
+The overall regression F -test is nondirectional.
+
+It tests
+
+                                   H 0 : β1 = 0
+
+
+versus
+
+                                   Ha : β1 ≠ 0.
+
+
+If the scientific alternative is
+
+                                   H a : β1 > 0
+
+
+or
+
+                                   Ha : β1 < 0,
+
+
+use the corresponding one-sided regression t-test.
+
+
+
+
+                                                     35 / 46
+Example: Positive Regression Relationship
+Suppose
+
+                         b1 = 1.790
+
+
+and
+
+                    SE(b1 ) = 0.230.
+
+
+Then
+
+                         1.790
+                   t =           ≈ 7.783.
+                         0.230
+
+
+If
+
+                          n = 8,
+
+
+then
+
+                    df = 8 − 2 = 6.
+
+
+
+
+                                            36 / 46
+For
+
+                               Ha : β1 > 0,
+
+
+the P -value is
+
+                              P (T6 ≥ 7.783).
+
+
+The corresponding two-sided regression ANOVA statistic is
+                                     2
+                             F = t       ≈ 60.57.
+
+
+
+
+                                                            37 / 46
+Fast Strategy: Correlation from Regression Output
+When asked for r from simple regression output:
+
+ 1. Locate R2 .
+ 2. Calculate
+
+                                              2
+                                    |r| = √R .
+
+
+ 3. Use the slope sign to determine the sign of r.
+ 4. State
+
+                                                     2
+                                r = sign(b1 )√R .
+
+
+When testing correlation:
+
+ 1. State
+
+                                    H0 : ρ = 0.
+
+
+
+
+                                                         38 / 46
+2 State the appropriate alternative.
+
+3 Use
+
+                                       r√n − 2
+                                t =                 .
+                                                2
+                                       √1 − r
+
+
+4 Use
+
+                                 df = n − 2.
+
+
+
+
+                                                        39 / 46
+Common Mistakes: Correlation and Regression
+  Writing r = √R2 without checking the slope sign.
+  Applying R2 = r2 to multiple regression.
+  Forgetting that simple-regression and correlation tests use df = n − 2.
+  Using an overall F -test for a directional alternative.
+
+
+
+
+                                                                            40 / 46
+Practice Question 3
+A simple linear regression has
+                                       2
+                                   R       = 0.81
+
+
+and a negative fitted slope.
+
+Find r.
+
+Solution
+
+                               |r| = √0.81 = 0.90.
+
+
+Because the slope is negative,
+
+                                   r = −0.90.
+
+
+
+
+                                                     41 / 46
+Practice Question 4
+A simple linear regression has
+
+                                          n = 30
+
+
+and
+
+                                      F = 12.
+
+
+Find R2 .
+
+Solution
+
+                                              12
+                              2
+                          R       =                = 0.30.
+                                      12 + 28
+
+
+Thus,
+
+                                          2
+                                      R       = 0.30.
+
+
+
+
+                                                             42 / 46
+Practice Question 5
+In a simple linear regression, the slope test gives
+
+                                       t = −3.2.
+
+
+Find the corresponding overall regression F statistic.
+
+Solution
+
+                                  2              2
+                          F = t       = (−3.2)       = 10.24.
+
+
+Therefore,
+
+                                      F = 10.24.
+
+
+
+
+                                                                43 / 46
+Formula Summary
+Log-Linear Regression
+
+                            log(Y ) = β0 + β1 X.
+
+
+Change from x1 to x2 :
+
+                                       β1 (x2 −x1 )
+                                   e                    .
+
+
+Percentage change:
+
+                                   β1 (x2 −x1 )
+                          100 [e                    − 1] %.
+
+
+
+
+Back-transformed fitted value:
+
+                                        b0 +b1 x0
+                                    e               .
+
+
+
+
+                                                              44 / 46
+Simple Linear Regression and Correlation
+                                                2      2
+                                            R       = r .
+
+
+                                                                    2
+                                r = sign(b1 )√R .
+
+
+
+
+                                            2
+                                                     SSR
+                                        R       =           .
+                                                     SST
+
+
+For simple linear regression,
+
+                                    2
+                                                      F
+                                R       =                               .
+                                                F + n − 2
+
+
+Correlation test statistic:
+
+                                                r√n − 2
+                                 t =                            .
+                                                            2
+                                                √1 − r
+
+
+
+
+                                                                            45 / 46
+Reference distribution:
+
+                                T ∼ tn−2 .
+
+
+
+For simple linear regression,
+
+                                       2
+                                 F = t .
+
+
+
+
+                                             46 / 46
+
