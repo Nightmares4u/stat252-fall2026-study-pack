@@ -1,0 +1,394 @@
+Two-Way Interactions
+
+
+
+
+                       1 / 19
+Learning Objectives
+By the end of these notes, students should be able to:
+
+    distinguish a response variable from explanatory variables;
+    write and interpret simple and multiple linear regression models;
+    distinguish population regression parameters from estimated regression
+    coefficients;
+    interpret intercepts and slopes correctly and in context;
+    interpret a regression coefficient using the phrase after accounting for
+    the other variables in a multiple regression model;
+    work with quantitative and categorical explanatory variables;
+    create and interpret indicator variables and identify the reference
+    category;
+    derive group-specific regression equations from indicator-variable
+    models;
+    interpret two-way and three-way interaction terms;
+    recognize when a main-effect coefficient cannot be interpreted as a
+    constant effect because interactions are present;
+    calculate effects and comparisons from models containing interactions;
+    test a single regression coefficient using a t-test;
+    construct confidence intervals for individual regression coefficients;
+    construct confidence intervals for linear combinations of regression
+    coefficients;                                                              2 / 19
+distinguish a confidence interval for a mean response from a prediction
+interval for an individual future response;
+calculate fitted values and prediction intervals;
+construct and interpret the regression ANOVA table;
+perform the overall regression F -test;
+compare nested regression models using an Extra-Sum-of-Squares F -test;
+test a subset of regression coefficients simultaneously;
+formulate reduced and full regression models from verbal research
+questions;
+interpret transformed regression models, including log-log regression;
+check the major assumptions of linear regression;
+read regression output and connect software output to hypotheses, test
+statistics, degrees of freedom, P -values, and conclusions;
+solve integrated regression problems.
+
+
+
+
+                                                                          3 / 19
+Interactions: Why They Matter
+An interaction occurs when the effect of one explanatory variable depends
+on the value or level of another explanatory variable.
+
+Without interaction, effects are additive.
+
+With interaction, a single coefficient may no longer represent the effect of a
+variable for everyone.
+
+This is a major source of errors in regression interpretation.
+
+
+
+
+                                                                                 4 / 19
+How Interaction Variables Are Constructed
+An interaction term is often created directly from the observed predictor
+variables.
+
+Suppose a model contains two quantitative predictors,
+
+                                      X1
+
+
+and
+
+                                      X2 .
+
+
+The interaction variable is commonly defined as
+
+                                    X1 X2 .
+
+
+
+It is not necessarily a separately measured variable.
+
+
+
+
+                                                                            5 / 19
+Example: Depth and Light Intensity
+Suppose a marine ecologist records:
+
+                                  Depth = 70
+
+
+and
+
+                                  Light = 18.
+
+
+The interaction variable is
+
+                     Depth × Light = 70(18) = 1260.
+
+
+Thus,
+
+                              I nteraction = 1260.
+
+
+This value is computed from the two original predictors.
+
+
+
+
+                                                           6 / 19
+Regression Model with a Constructed Interaction
+Suppose
+
+             μ(Y ∣ X1 , X2 ) = β0 + β1 X1 + β2 X2 + β3 X1 X2 .
+
+
+For every observation, the interaction column in the dataset is obtained by
+multiplying its two predictor values:
+
+                          I nteractioni = X1i X2i .
+
+
+
+
+                                                                              7 / 19
+Example Data
+                                X1   X2   X1 X2
+
+
+                                  1 95       95
+                                  5 84      420
+                                 10 69      690
+                                 20 53     1060
+                                 70 18     1260
+
+This is exactly how a quantitative-by-quantitative interaction variable is
+formed.
+
+
+
+
+                                                                             8 / 19
+Interaction with an Indicator Variable
+Suppose
+
+                                   1,   Group A,
+                           G = {
+                                   0,   Group B.
+
+
+
+and X is quantitative.
+
+Then the interaction term is
+
+                                    XG.
+
+
+For Group B,
+
+                                   G = 0
+
+
+so
+
+                               XG = 0.
+
+
+
+
+                                                   9 / 19
+For Group A,
+
+                                    G = 1
+
+
+so
+
+                                  XG = X.
+
+
+This construction is what allows the regression slope of X to differ between
+the two groups.
+
+
+
+
+                                                                               10 / 19
+Two Indicator Variables
+Suppose two categorical variables are represented by indicators A and B.
+
+Then the interaction is
+
+                                    AB.
+
+
+It equals 1 only when
+
+                                   A = 1
+
+
+and
+
+                                  B = 1.
+
+
+Otherwise it equals 0.
+
+
+
+
+                                                                           11 / 19
+Three-Way Interaction Variables
+For three predictors,
+
+                                 X1 , X2 , X3 ,
+
+
+a three-way interaction is constructed as
+
+                                   X1 X2 X3 .
+
+
+
+If some of the predictors are indicators, their 0/1 values are used in the same
+multiplication.
+
+For example,
+
+                           Y ear × Rating × F ord
+
+
+is obtained by multiplying the three corresponding values for each
+observation.
+
+
+
+
+                                                                                  12 / 19
+Important Interpretation Point
+Constructing an interaction variable and interpreting an interaction are
+different tasks.
+
+The construction is multiplication:
+
+                                      X1 X2 .
+
+
+The interpretation is that the effect of one predictor depends on the value or
+level of the other.
+
+
+
+
+                                                                                 13 / 19
+Common Mistake
+Do not treat an interaction as a mysterious additional variable that must have
+been collected independently.
+
+It is usually derived from existing variables.
+
+
+
+
+                                                                                 14 / 19
+Practice Question 2
+A dataset contains
+
+                           T emperature = 22
+
+
+and
+
+                             H umidity = 60.
+
+
+If the regression model includes a Temperature × Humidity interaction, what
+is the interaction value?
+
+Solution
+
+                              22(60) = 1320.
+
+
+Therefore,
+
+                           I nteraction = 1320.
+
+
+
+
+                                                                              15 / 19
+Interaction Between Two Quantitative Variables
+Consider
+
+                μ(Y ∣ X1 , X2 ) = β0 + β1 X1 + β2 X2 + β3 X1 X2 .
+
+
+To determine the effect of X1 , compare the mean response at X1 + 1 and X1 ,
+holding X2 fixed.
+
+The effect is
+
+                                  β1 + β3 X 2 .
+
+
+
+Therefore, the effect of X1 depends on X2 .
+
+Similarly, the effect of X2 is
+
+                                  β2 + β3 X 1 .
+
+
+
+
+                                                                               16 / 19
+Quantitative-by-Categorical Interaction
+Suppose
+
+             μ(Y ∣ X, Actor) = β0 + β1 X + β2 F ord + β3 H anks
+
+                             + β4 (X × F ord) + β5 (X × H anks).
+
+
+For Other:
+
+                            μOther = β0 + β1 X.
+
+
+For Ford:
+
+                      μFord = (β0 + β2 ) + (β1 + β4 )X.
+
+
+For Hanks:
+
+                     μHanks = (β0 + β3 ) + (β1 + β5 )X.
+
+
+
+
+                                                                   17 / 19
+Therefore the slopes are:
+
+                              Other slope = β1 ,
+
+
+                            Ford slope = β1 + β4 ,
+
+
+                            Hanks slope = β1 + β5 .
+
+
+Thus, interaction permits different slopes for different actor groups.
+
+
+
+
+                                                                         18 / 19
+Categorical Effects When Interaction Is Present
+Using the previous model, Ford versus Other at a particular value X = x is
+
+                                 β2 + β4 x.
+
+
+
+Hanks versus Other is
+
+                                 β3 + β5 x.
+
+
+
+Ford versus Hanks is
+
+                          (β2 − β3 ) + (β4 − β5 )x.
+
+
+
+Therefore, when a quantitative predictor interacts with a categorical
+predictor, the difference between categories can depend on the quantitative
+predictor.
+
+
+
+
+                                                                              19 / 19
+
