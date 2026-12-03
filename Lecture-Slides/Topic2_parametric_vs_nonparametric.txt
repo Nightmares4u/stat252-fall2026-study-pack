@@ -1,0 +1,800 @@
+Parametric versus Non-
+   Parameteric tests
+
+
+
+                         1 / 44
+Learning Objectives
+By the end of this lecture, students should be able to:
+
+ 1. distinguish between parametric and non-parametric statistical
+    procedures;
+ 2. explain the assumptions underlying common parametric tests;
+ 3. recognize situations in which a non-parametric procedure may be
+    appropriate;
+ 4. select an appropriate test for one-sample, paired-sample, and
+    independent-sample problems;
+ 5. identify the non-parametric counterpart of common parametric tests;
+ 6. correctly interpret what a non-parametric test is testing.
+
+
+
+
+                                                                          2 / 44
+1. Parametric Tests
+A parametric test is a statistical procedure based on a probability model that
+is described by a set of population parameters.
+
+For example, procedures involving a population mean often make inference
+about parameters such as
+                                       μ
+
+
+or
+                                   μ1 − μ2 .
+
+
+The one-sample, paired-sample, and independent two-sample t-tests are
+examples of parametric procedures.
+
+Parametric procedures commonly involve assumptions about the form of the
+population distribution or the sampling distribution of the statistic being used.
+
+
+
+
+                                                                                    3 / 44
+1.1 Common characteristics of parametric tests
+Parametric tests commonly:
+
+   use quantitative data;
+   make inference about population parameters such as means;
+   rely on assumptions concerning the population distribution, particularly
+   for small samples;
+   use the actual numerical magnitudes of the observations;
+   can be very efficient when their assumptions are reasonably satisfied.
+
+
+
+
+                                                                              4 / 44
+2. Non-Parametric Tests
+A non-parametric test is a procedure that generally requires fewer or
+weaker distributional assumptions than its corresponding parametric
+procedure.
+
+Non-parametric tests are sometimes called distribution-free tests, although
+this phrase should be interpreted carefully. They are not completely free of
+assumptions.
+
+Many common non-parametric procedures operate using:
+
+    ranks;
+    signs;
+    counts;
+    relative ordering of observations;
+
+rather than relying directly on a normal population model for the original
+measurements.
+
+
+
+
+                                                                               5 / 44
+Examples include:
+
+   Sign test;
+   Wilcoxon signed-rank test;
+   Mann--Whitney U test, also called the Wilcoxon rank-sum test;
+   Kruskal--Wallis test;
+   Friedman test.
+
+
+
+
+                                                                   6 / 44
+3. Parametric Does Not Mean "Good" and
+Non-Parametric Does Not Mean "Bad"
+The choice should be based on:
+
+    the research question;
+    the type of response variable;
+    the study design;
+    whether observations are independent or paired;
+    the parameter or distributional feature of interest;
+    the assumptions that are reasonable for the data.
+
+A non-parametric test should not automatically be used simply because a
+sample is small.
+
+Similarly, a parametric test should not automatically be rejected merely
+because the observed data are not perfectly bell-shaped.
+
+The important question is whether the assumptions needed for the proposed
+procedure are sufficiently reasonable for the analysis.
+
+
+                                                                            7 / 44
+4. Important Assumptions of Parametric t
+Procedures
+4.1 Quantitative response
+The response variable should be quantitative.
+
+Examples include:
+
+    blood pressure;
+    examination score;
+    weight;
+    reaction time;
+    cholesterol level.
+
+
+
+
+                                                8 / 44
+4.2 Independence
+The appropriate observations must be independent.
+
+For a one-sample t-test, observations should be independent of one another.
+
+For an independent two-sample t-test:
+
+    observations within each group should be independent;
+    the two groups should be independent of one another.
+
+For a paired t-test, the two observations within a pair are intentionally
+related. The independent units are the different pairs.
+
+
+
+
+                                                                              9 / 44
+4.3 Random sampling or randomization
+The data should arise from an appropriate sampling or experimental design if
+statistical inference is to be generalized to a population or supported by
+randomization.
+
+
+
+
+                                                                               10 / 44
+4.4 Normality
+For small samples, t procedures require sufficient normality.
+
+The quantity whose normality matters depends on the test:
+
+Procedure                       What is assessed for normality?
+One-sample t-test               Distribution of the quantitative response
+Independent two-sample t-       Distribution of the response within each
+test                            group
+Paired t-test                   Distribution of the paired differences
+
+Normal Q-Q plots can be used to assess whether the data are reasonably
+consistent with a normal distribution.
+
+For a Q-Q plot, points that lie reasonably close to a straight line support the
+normality assumption. Strong curvature, extreme departures from the line, or
+influential outliers may raise concerns.
+
+
+
+
+                                                                                  11 / 44
+4.5 Outliers
+t procedures can be sensitive to extreme outliers because both the sample
+mean and sample standard deviation are affected by extreme observations.
+
+The presence of an outlier does not automatically mean that a non-
+parametric test must be used. The observation should first be investigated to
+determine whether it is:
+
+    a data-entry error;
+    a measurement error;
+    a genuine observation;
+    an influential observation that materially affects the analysis.
+
+
+
+
+                                                                                12 / 44
+4.6 Equal population variances
+This assumption applies specifically to the pooled independent two-sample
+t-test:
+                                        2      2
+                                    σ       = σ .
+                                        1      2
+
+
+
+It is not required for Welch's two-sample t-test.
+
+Equal or nearly equal sample sizes are not a general assumption of the
+independent two-sample t-test.
+
+
+
+
+                                                                            13 / 44
+5. When Might a Non-Parametric Test Be
+Considered?
+A non-parametric procedure may be useful when:
+
+    the response is ordinal rather than genuinely quantitative;
+    the sample is small and the distribution is strongly non-normal;
+    serious skewness makes a mean-based analysis inappropriate for the
+    research question;
+    extreme observations make a parametric analysis unreliable;
+    the research question concerns ranks, signs, or broader distributional
+    differences rather than specifically population means.
+
+However, selecting a non-parametric test requires understanding what that
+test actually tests. It is not enough to say, "normality failed, therefore use a
+non-parametric test."
+
+
+
+
+                                                                                   14 / 44
+6. One-Sample Problems
+Suppose we want to determine whether a population has a specified central
+value.
+
+
+6.1 One-sample t-test
+Use a one-sample t-test when the parameter of interest is the population
+mean:
+
+                                H 0 : μ = μ0 .
+
+
+The test statistic is
+
+                                      x̄ − μ0
+                                t =             ,
+                                      s/√n
+
+
+with
+
+                                df = n − 1.
+
+
+
+                                                                            15 / 44
+6.2 One-sample Wilcoxon signed-rank test
+The Wilcoxon signed-rank test uses the ranks of the magnitudes of differences
+from a hypothesized center, together with their signs.
+
+It requires the distribution of the differences to be approximately symmetric
+for the usual interpretation as a test concerning a population center.
+
+
+
+
+                                                                                16 / 44
+6.3 Sign test
+The sign test uses only whether observations lie above or below the
+hypothesized median.
+
+It makes fewer distributional assumptions than the signed-rank test, but
+because it discards information about the magnitudes of differences, it can
+have lower power.
+
+
+
+
+                                                                              17 / 44
+7. Two Independent Samples
+Suppose two independent populations or groups are being compared.
+
+
+7.1 Pooled independent two-sample t-test
+The pooled test compares population means and assumes equal population
+variances.
+
+The hypotheses may be written as
+
+                             H 0 : μ1 − μ2 = 0
+
+
+versus
+
+                             Ha : μ1 − μ2 ≠ 0.
+
+
+Its degrees of freedom are
+
+                             df = n1 + n2 − 2.
+
+
+
+
+                                                                         18 / 44
+7.2 Welch's two-sample t-test
+Welch's test also compares population means, but it does not require equal
+population variances.
+
+Its standard error is
+
+                                                     2               2
+                                                 s               s
+                                                     1               2
+                            SE = √                       +               .
+                                                 n1              n2
+
+
+
+The Welch--Satterthwaite approximation is
+                                                 2           2       2
+                                             s           s
+                                                 1           2
+                                     (               +           )
+                                             n1          n2
+
+                         df =                                                .
+                                         4                           4
+                                     s                           s
+                                         1                           2
+
+                                 2
+                                                     +       2
+                                n (n1 −1)                n (n2 −1)
+                                 1                           2
+
+
+
+
+                                                                                 19 / 44
+7.3 Mann--Whitney U / Wilcoxon rank-sum test
+The Mann--Whitney U test compares two independent groups using ranks.
+
+An important caution is that it should not automatically be described as a
+test of equality of medians.
+
+In general, it detects differences in the distributions of the two groups. Under
+additional conditions, such as similarly shaped distributions differing
+primarily by location, it may be interpreted as a location-shift comparison.
+
+
+
+
+                                                                                   20 / 44
+8. Paired Samples
+Paired data occur when observations are naturally linked.
+
+Examples include:
+
+    before and after measurements on the same person;
+    measurements on matched individuals;
+    measurements on twins;
+    two treatments applied to matched experimental units.
+
+
+
+
+                                                            21 / 44
+8.1 Paired t-test
+First calculate
+
+                                  di = X1i − X2i .
+
+
+The paired t-test is then simply a one-sample t-test applied to the differences.
+
+The hypotheses are
+
+                        H 0 : μd = 0   versus      Ha : μd ≠ 0.
+
+
+The test statistic is
+                                           ¯
+                                           d
+                                   t =             ,
+                                         sd /√ n
+
+
+and
+
+                                   df = n − 1,
+
+
+where n is the number of complete pairs.
+
+The normality assumption applies to the differences di .
+                                                                                   22 / 44
+8.2 Wilcoxon signed-rank test
+The Wilcoxon signed-rank test is a common non-parametric alternative for
+paired data.
+
+It uses the ranks and signs of the non-zero paired differences.
+
+For its usual location interpretation, the distribution of the paired differences
+should be approximately symmetric.
+
+
+
+
+                                                                                    23 / 44
+8.3 Sign test for paired data
+The paired sign test uses only whether each difference is positive or negative.
+
+It can be useful when the symmetry assumption required for the signed-rank
+procedure is questionable.
+
+
+
+
+                                                                                  24 / 44
+9. More Than Two Independent Groups
+9.1 One-way ANOVA
+One-way ANOVA is a parametric procedure used to compare population
+means across more than two independent groups.
+
+The null hypothesis is
+
+                          H 0 : μ1 = μ2 = ⋯ = μk .
+
+
+
+
+9.2 Kruskal--Wallis test
+The Kruskal--Wallis test is a rank-based non-parametric procedure for
+comparing more than two independent groups.
+
+Its general null hypothesis concerns the distributions of the groups.
+Interpreting it specifically as a comparison of medians requires additional
+assumptions about the shapes of the distributions.
+
+                                                                              25 / 44
+10. More Than Two Related Measurements
+10.1 Repeated-measures ANOVA
+Repeated-measures ANOVA is a parametric approach for comparing
+quantitative outcomes measured repeatedly on the same experimental units
+under appropriate model assumptions.
+
+
+10.2 Friedman test
+The Friedman test is a rank-based non-parametric procedure for comparing
+three or more related conditions or repeated measurements.
+
+
+
+
+                                                                           26 / 44
+11. At-a-Glance Test Selection Table
+                                    Common Non-
+Research            Parametric
+                                    Parametric  Key Consideration
+Situation           Procedure
+                                    Procedure
+                                                    The t-test targets the
+Compare one                       One-sample
+                                                    population mean;
+population mean     One-sample t- Wilcoxon
+                                                    rank/sign procedures
+with a specified    test          signed-rank
+                                                    answer somewhat
+value                             test or sign test
+                                                    different questions
+                                                  Use independent-
+Compare two         Independent     Mann--Whitney
+                                                  sample procedures
+independent         two-sample t-   U / Wilcoxon
+                                                  when the groups are
+population means    test            rank-sum test
+                                                  independent
+Two independent
+groups with equal                   Mann--Whitney Pooled t-test assumes
+                    Pooled two-
+population                          U / Wilcoxon  equal population
+                    sample t-test
+variances                           rank-sum test variances
+reasonable
+
+
+                                                                             27 / 44
+11. At-a-Glance Test Selection Table
+                                       Common Non-
+                       Parametric
+Research Situation                     Parametric        Key Consideration
+                       Procedure
+                                       Procedure
+                                                     Welch t-test does
+Two independent                        Mann--Whitney
+                       Welch two-                    not assume equal
+groups with unequal                    U / Wilcoxon
+                       sample t-test                 population
+population variances                   rank-sum test
+                                                     variances
+Compare two                            Wilcoxon
+measurements on the                    signed-rank test Analyze the within-
+                    Paired t-test
+same individuals or                    or paired sign   pair differences
+matched pairs                          test
+Compare more than
+                       One-way         Kruskal--Wallis   The groups are
+two independent
+                       ANOVA           test              independent
+groups
+Compare more than      Repeated-                         The measurements
+two related or         measures        Friedman test     are related or
+repeated conditions    ANOVA                             repeated
+
+                                                                              28 / 44
+12. A Practical Decision Guide
+When choosing a test, ask the following questions in order.
+
+
+Question 1: What is the research question?
+Are you comparing:
+
+    one population with a specified value?
+    two groups?
+    more than two groups?
+    paired measurements?
+    an association between two variables?
+
+
+Question 2: What type of response variable do you have?
+If the response is quantitative, a parametric procedure may be appropriate.
+
+If the response is ordinal, a rank-based procedure may be more natural.
+
+                                                                              29 / 44
+Question 3: Are observations independent or paired?
+This determines the design of the test.
+
+Two independent groups require an independent-samples procedure.
+
+Before/after measurements on the same individuals require a paired
+procedure.
+
+
+Question 4: If using a t procedure, is the normality condition
+reasonable?
+Check the appropriate quantity:
+
+            Test                          Examine
+            One-sample t-test             The observations
+            Independent two-sample t-test Each group separately
+            Paired t-test                 The paired differences
+
+
+
+                                                                     30 / 44
+Question 5: For two independent samples, are equal variances being
+assumed?
+If yes, the pooled t-test may be used.
+
+If not, use Welch's t-test.
+
+
+Question 6: If a parametric procedure is inappropriate, what non-
+parametric procedure matches the design and research question?
+Do not choose a non-parametric procedure merely because it is labelled an
+"alternative." Confirm that its null hypothesis and interpretation address the
+scientific question.
+
+
+
+
+                                                                                 31 / 44
+14. Exam-Style Example 1
+A researcher compares examination scores for students taught using two
+different teaching methods. The students in the two groups are different
+individuals. The response variable is quantitative. Q-Q plots show no serious
+departures from normality, but the variability in Group 2 is substantially
+larger than that in Group 1.
+
+Which procedure is most appropriate?
+
+A. Paired t-test
+
+B. Pooled two-sample t-test
+
+C. Welch two-sample t-test
+
+D. Wilcoxon signed-rank test
+
+
+
+
+                                                                                32 / 44
+Solution
+Answer: C. Welch two-sample t-test.
+
+The groups are independent and the response is quantitative. Because equal
+population variances are not being assumed, Welch's two-sample t-test is the
+appropriate t procedure.
+
+
+
+
+                                                                               33 / 44
+Example 2
+Blood pressure is measured on 12 patients immediately before and after an
+intervention. The distribution of the paired differences is reasonably normal.
+
+Which test is appropriate?
+
+A. Independent two-sample t-test B. Paired t-test C. Mann--Whitney U test D.
+One-way ANOVA
+
+
+
+
+                                                                                 34 / 44
+Solution
+Answer: B. Paired t-test.
+
+The observations are paired because the same 12 patients are measured
+twice. The normality condition should be assessed using the 12 paired
+differences.
+
+
+
+
+                                                                        35 / 44
+Example 3
+Two independent groups of participants provide satisfaction ratings on an
+ordinal scale from 1 = "very dissatisfied" to 5 = "very satisfied." The
+investigator wants to compare the groups using a rank-based procedure.
+
+Which test is appropriate?
+
+A. Paired t-test
+
+B. One-sample t-test
+
+C. Mann--Whitney U / Wilcoxon rank-sum test
+
+D. Wilcoxon signed-rank test
+
+
+
+
+                                                                            36 / 44
+Solution
+Answer: C. Mann--Whitney U / Wilcoxon rank-sum test.
+
+The two groups are independent and the response is ordinal. A rank-based
+independent-samples procedure is appropriate.
+
+
+
+
+                                                                           37 / 44
+18. Practice Questions
+Practice Question 1
+A researcher measures reaction time in 15 participants before and after sleep
+deprivation. The differences are strongly skewed, and a rank-based paired
+procedure is desired.
+
+Which procedure should be considered?
+
+A. Mann--Whitney U test
+
+B. Wilcoxon signed-rank test
+
+C. Pooled two-sample t-test
+
+D. Kruskal--Wallis test
+
+
+
+
+                                                                                38 / 44
+Solution
+Answer: B. Wilcoxon signed-rank test.
+
+The data are paired because the same participants are measured twice. The
+Wilcoxon signed-rank test is the rank-based paired procedure among the
+choices. Its symmetry assumption for the paired differences should also be
+considered.
+
+
+
+
+                                                                             39 / 44
+Practice Question 2
+A researcher compares mean cholesterol between two independent groups.
+The response is quantitative, both groups are reasonably normal, and equal
+population variances are not assumed.
+
+Which procedure is appropriate?
+
+A. Welch two-sample t-test
+
+B. Paired t-test
+
+C. Sign test
+
+D. Friedman test
+
+
+
+
+                                                                             40 / 44
+Solution
+Answer: A. Welch two-sample t-test.
+
+Welch's procedure compares two independent population means without
+requiring equal population variances.
+
+
+Practice Question 3
+Four independent treatment groups are compared using an ordinal symptom-
+severity score. A rank-based procedure is desired.
+
+Which procedure is most appropriate?
+
+A. Wilcoxon signed-rank test
+
+B. Kruskal--Wallis test
+
+C. Paired t-test
+
+D. Friedman test
+
+
+                                                                           41 / 44
+Solution
+Answer: B. Kruskal--Wallis test.
+
+There are more than two independent groups, so the Kruskal--Wallis test is the
+corresponding rank-based procedure.
+
+
+
+
+                                                                             42 / 44
+Final Summary
+Feature          Parametric Tests         Non-Parametric Tests
+Typical data     Quantitative             Ordinal or quantitative
+Typical
+                 Original numerical
+information                               Often ranks or signs
+                 values
+used
+                                          Distributional, rank, sign, or
+                 Parameters such as
+Typical target                            location features, depending
+                 population means
+                                          on the test
+Distributional
+                 Usually stronger         Usually weaker
+assumptions
+                 Important for some       Usually does not require
+Normality        procedures, especially   normality of the original
+                 with small samples       measurements
+                 Mean-based procedures    Rank/sign procedures are often
+Outliers         can be sensitive to      less affected by the magnitude
+                 extreme observations     of extreme observations
+
+                                                                           43 / 44
+Final Summary
+Feature        Parametric Tests              Non-Parametric Tests
+                                             Mann--Whitney, Wilcoxon
+               t-tests, ANOVA, Pearson       signed-rank, sign test, Kruskal--
+Examples
+               correlation                   Wallis, Friedman, Spearman
+                                             correlation
+               Efficient and directly targets
+                                              Useful when rank/sign analysis
+Main           parameters such as means
+                                              or weaker distributional
+advantage      when assumptions are
+                                              assumptions better fit the data
+               appropriate
+                                             Non-parametric does not mean
+Important      Assumptions must be           assumption-free, and the
+caution        assessed                      hypothesis may differ from the
+                                             parametric counterpart
+
+The key principle is:
+
+       Choose the statistical test from the research question, study
+       design, type of data, parameter of interest, and assumptions---
+       not simply from whether a normality test is significant.
+                                                                                 44 / 44
+
