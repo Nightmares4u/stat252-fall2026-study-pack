@@ -1,0 +1,457 @@
+                                       University of Alberta
+                        Department of Mathematical and Statistical Sciences
+
+                         STAT 252 – Consolidated Midterm Exam– 2026 Fall
+
+                               Saturday, October 31, 2026, 2:30 – 4:00 pm
+                             Instructors: Greg Wagner & Michael Agronah
+
+
+
+           Student Signature: ________________________________________________
+
+Instructions: (READ ALL INSTRUCTIONS CAREFULLY.)
+
+   1. Do NOT write on the back sides of the pages (except for rough work).
+      ONLY the front side of the pages will be uploaded and marked on Assign2.
+   2. There should be enough space to write your answers in the spaces provided. However, if you run out
+      of space or if you realize you wrote an incorrect answer and you want to start all over again, there are
+      2 blank pages at the end where you can write your new answers. In that case, clearly state
+      in the original space for that question that you have completed your answer on the last pages.
+
+   3. On the Assign2 cover page (before this instruction page), write your name and student ID number
+      at the top of the page. Then, below that, bubble in your Student ID number (do NOT bubble in your
+      CCID) and again write your Student ID from top to bottom on the left-hand side.
+
+   4. Do NOT pull the exam booklet apart. (You may only pull formula sheets/tables apart, if you wish).
+
+   5. Write your signature at the top of this instruction page.
+
+   6. Please turn off your cell phones and put them in your bags under the desk.
+
+   7. This is a closed book exam.
+
+   8. You are ONLY permitted to use a NON-PROGRAMMABLE calculator, and the formula sheets and
+      statistical tables provided. Do NOT use your own formula sheets/tables.
+
+   9. You have 90 minutes to complete the exam.
+
+   10. The exam is out of a total of 40 marks.
+
+   11. Besides the cover page with the bubble sheet, this exam has 14 pages (including this instruction
+       page and the 2 extra blank pages at the end). Please ensure that you have all pages.
+
+   12. For questions that state, “show ALL steps”, be sure that you do this in order to obtain full credit.
+       Conclusions must also be clearly stated. Your answers must have adequate justification.
+
+   13. For other questions that say, “you do NOT need to show all steps”, read the question carefully
+       and follow the exact instructions regarding what is required. Where calculations are required, you
+       must show your work for those steps in order to obtain full credit.
+
+   14. When referring to “log”, this is always referring to the natural log.
+
+                                              BEST WISHES!
+
+
+
+                                                      1
+Question 1 (Three parts; 5 marks in total): A company wanted to determine whether employees tend to
+complete more tasks after participating in a professional training program. A random sample of 25
+employees was selected. For each employee, the number of tasks completed in a standard workweek
+before and after training was recorded. Below are the summary statistics for the number of tasks
+completed before training, after training, and the paired difference (After − Before) for each employee.
+
+  Summary          1. After Training     2. Before Training    Pooled Estimate       Paired Difference
+  statistics                                                   for Standard          Summary Statistics
+                                                               Deviation             = After − Before
+  Average                 48.6                  45.6                                          3.0
+  Standard                 8.2                   8.5                  8.35                    5.2
+  Deviation
+
+Suppose you are performing a test to determine if employees completed more tasks after training than
+before training, on average. You do not need to show all steps of a hypothesis test; just briefly answer the
+specific questions shown in parts (a)–(c). You will not need all the statistics shown. Assume that the
+required assumptions for the hypothesis test you select are met.
+
+(a) (2 marks): State the most appropriate hypothesis test to analyze the data (Paired t-test or
+    Independent Sample t-test). And state the null and alternative hypothesis in terms of the parameters
+    (just in symbols).
+
+
+
+
+Answer parts (b) – (c) based on your choice identified in part (a).
+
+(b) (2 marks): Calculate the test statistic.
+
+
+
+
+(c) (1 mark): Find the P-value range by referring to the appropriate statistical table. (You do not need to
+    write a conclusion.)
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                       2
+Question 2 (Two parts; 8 marks in total): The starting salaries (in thousands of dollars) of random
+samples of graduates of five degree programs were recorded. At the 5% significance level, single-factor
+ANOVA showed there was a significant difference in mean starting salary between the five groups (that
+is, at least two means are different). Incomplete SPSS output of the data analysis is shown below. All
+assumptions are met for the required analysis.
+
+           Use the following definitions of the parameters for the degree programs to facilitate your analysis:
+                    AE = mean starting salary for a graduate in Aerospace Engineering
+                   CE = mean starting salary for a graduate in Chemical Engineering
+                    IE = mean starting salary for a graduate in Industrial Engineering
+                    ES = mean starting salary for a graduate in Earth Science
+                   CS = mean starting salary for a graduate in Chemical Science
+
+
+                                                     Descriptives
+Salaries
+
+                                                        Std.            Std.    95% Confidence Interval for Mean
+
+                                  N         Mean      Deviation     Error         Lower Bound     Upper Bound
+
+Aerospace Engineering                 8     58.700       3.1897     1.1277               56.033          61.367
+Chemical Engineering                  7     52.800       3.0627     1.1576               49.967          55.633
+Industrial Engineering                7     55.157       2.7748     1.0488               52.591          57.723
+Earth Science                         8     55.650       2.9331     1.0370               53.198          58.102
+Chemical Science                      7     49.800       3.0741     1.1619               46.957          52.643
+Total                                 37    54.570       4.1500         .6823            53.187          55.954
+
+
+
+
+                                       ANOVA
+Salaries
+
+                         Sum of                      Mean
+                         Squares           df        Square         F           Sig.
+
+Between Groups            329.400
+Within Groups             290.617
+Total                     620.017
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                               3
+                                          Multiple Comparisons
+Dependent Variable: Salaries
+
+                                               Mean                             95% Confidence Interval
+
+                                             Difference                           Lower        Upper
+                (I) Index1   (J) Index1         (I-J)      Std. Error   Sig.      Bound       Bound
+
+Tukey HSD        AE          CE                5.9000*       1.5597    .005        1.393       10.407
+                               IE               3.5429        1.5597    .181        -.964        8.049
+                               ES               3.0500        1.5068    .278       -1.304        7.404
+                              CS                8.9000*       1.5597    .000        4.393       13.407
+                CE            AE              -5.9000*       1.5597    .005      -10.407       -1.393
+                               IE               -2.3571       1.6108    .593       -7.011        2.297
+                               ES               -2.8500       1.5597    .376       -7.357        1.657
+                              CS                3.0000        1.6108    .357       -1.654        7.654
+                 IE           AE               -3.5429       1.5597    .181       -8.049         .964
+                              CE                2.3571        1.6108    .593       -2.297        7.011
+                               ES                -.4929       1.5597    .998       -4.999        4.014
+                              CS                5.3571*       1.6108    .018         .703       10.011
+                 ES           AE               -3.0500       1.5068    .278       -7.404        1.304
+                              CE                2.8500        1.5597    .376       -1.657        7.357
+                               IE                 .4929       1.5597    .998       -4.014        4.999
+                              CS                5.8500*       1.5597    .006        1.343       10.357
+                CS            AE              -8.9000*       1.5597    .000      -13.407       -4.393
+                              CE                -3.0000       1.6108    .357       -7.654        1.654
+                               IE              -5.3571*       1.6108    .018      -10.011        -.703
+                               ES              -5.8500*       1.5597    .006      -10.357       -1.343
+
+*. The mean difference is significant at the 0.05 level.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                                           4
+(a) (4 marks): Based on the Tukey’s 95% confidence intervals shown in the SPSS output above:
+    1. Construct a means comparisons diagram presenting a summary of the results.
+    2. Write a conclusion in words.
+
+
+
+
+(b) (4 marks): Suppose you wish to compare the mean starting salaries of the graduates of five degree
+    programs using the Bonferroni method, with a family-wise confidence level of 90%. However, for this
+    question, calculate ONLY ONE margin of error, that is, for the confidence interval for the difference
+    between Aerospace Engineering and Chemical Engineering You do NOT need to perform any other
+    steps.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                    5
+Question 3 (7 marks): Are people becoming more aware of the dangers of excessive fat intake in their
+diets, e.g., are they drinking more low-fat milk as opposed to high-fat milk. Based on historical published
+records in a certain city, the low-fat milk consumption per person was obtained from independent random
+samples for 1980, 1995, 2005, and 2018. At the 5% significance level, single-factor ANOVA showed there
+was a difference in the mean consumption of low-fat milk between these years. Incomplete SPSS output
+of the data analysis is shown below. Assume that all assumptions are met for the required analysis.
+
+Develop a linear combination (contrast) to test the hypothesis that there is a difference in the mean
+consumption of low-fat milk between 1980 (by itself) and the combined years of 2005 and 2018. Then,
+test this contrast at the 5% significance level. SHOW ALL STEPS of the hypothesis test.
+
+
+Use the following definitions of the parameters:
+                 1980 = mean consumption of low-fat milk in 1980
+                1995 = mean consumption of low-fat milk in 1995
+                2005 = mean consumption of low-fat milk in 2005
+                2018 = mean consumption of low-fat milk in 2018
+
+
+                                              Descriptives
+Low-fat milk consumption
+                                                                    95% Confidence Interval for Mean
+                      N    Mean      Std. Deviation   Std. Error    Lower Bound         Upper Bound
+1980                   8      10.5           2.208
+1995                   9      14.1           2.223
+2005                   7      15.3           1.827
+2018                   7      13.4           2.742
+Total                 31     13.28           2.801
+
+
+
+                                            ANOVA
+Low-fat milk consumption
+                     Sum of Squares          df       Mean Square        F            Sig.
+Between Groups                  96.542
+Within Groups                  138.780
+Total                          235.322
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+Write your answer to Question 3 on the next page (Page 7).
+
+
+
+                                                      6
+Write Your Answer for Question 3 here:
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                            7
+Question 4 (Two parts; 3 marks in total): Suppose that analysis of log transformed data results in a
+99% confidence interval of (0.249, 8.562) for the difference between the logged means of Treatment A
+and Treatment B. Define the parameter as:  LnB −  LnA .
+
+(a) (2 marks): Back transform the above confidence interval to the original scale and interpret the
+     meaning of this confidence interval on the original scale.
+
+
+
+
+(b) (1 mark): Based on the confidence interval you found in part (a) after back transformation, would you
+     conclude that there is a difference between the medians for Treatment A and Treatment B (with 99%
+     confidence)? Explain the logic of your answer.
+
+
+
+
+Question 5 (7 marks): An experimental study was conducted to determine the effect of diet on weight
+gain (in grams) in rats. The rats were fed three different sources of protein (beef, cereal, and pork), each
+at two levels (high protein and low protein). At the 5% significance level, perform the most appropriate
+test, to determine whether there is a difference in mean weight gain of rats fed on the three sources of
+protein, after accounting for the level of protein (high or low). Show all steps. Assume that the required
+assumptions for the hypothesis test you select are satisfied. For this test, you may consider using any of
+the SPSS output shown in Tables 1 – 4 below.
+
+Parameters are defined as follows:
+         B − H = mean weight gain on beef, high protein level
+         B − L = mean weight gain on beef, low protein level
+        C − H = mean weight gain on cereal, high protein level
+        C − L = mean weight gain on cereal, low protein level
+         P − H = mean weight gain on pork, high protein level
+         P − L = mean weight gain on pork, low protein level
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                      8
+Table 1: Summary statistics for mean weight gain of the 6 groups.
+                                                 Descriptives
+Weight gain
+
+                            N          Mean          Std.       Std. Error       95% Confidence Interval for Mean
+                                                  Deviation                       Lower Bound      Upper Bound
+
+Beef-High Protein               8       96.500
+Beef-Low Protein                8       77.375
+Cereal-High Protein             8       85.125
+Cereal-Low Protein              8       86.500
+Pork-High Protein               8       96.250
+Pork-Low Protein                8       80.500
+Total                           48      87.042
+
+
+Table 2: The overall ANOVA table for comparison of mean weight gain of 6 groups.
+                                         ANOVA
+Weight gain
+
+                      Sum of Squares      df        Mean Square              F           Sig.
+
+Between Groups              2515.667
+Within Groups               9122.250
+Total                     11637.920
+
+
+Table 3: ANOVA table for comparison of mean weight gain between the three sources of protein (beef,
+cereal, and pork) (ignoring the level of protein).
+                                         ANOVA
+Weight gain
+
+                      Sum of Squares      df        Mean Square              F           Sig.
+
+Between Groups                52.792
+Within Groups             11585.130
+Total                     11637.920
+
+Table 4: ANOVA table for comparison of mean weight gain between the two levels of protein (high protein
+and low protein) (ignoring the three sources of protein, beef, cereal, and pork).
+                                         ANOVA
+Weight gain
+
+                      Sum of Squares      df        Mean Square              F           Sig.
+
+Between Groups              1496.333
+Within Groups             10141.580
+Total                     11637.920
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                        9
+Write Your Answer for Question 5 here:
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+                                           10
+Question 6 (5 marks): Realtors wanted to compare the price of houses in two cities (City A and City B).
+They took a random sample of 12 houses in City A and a random sample of 11 houses in City B and
+assessed their prices. The table below shows the prices of these houses (in millions of dollars). The
+random samples included some mansions so both distributions are right skewed. At least one of these
+distributions is neither normal nor lognormal. At the 10% significance level, test whether there is a
+difference in the price of houses between City A and City B. Show all steps up to and including calculation
+of the test statistic, but you do NOT need to state the P-value nor the conclusion. Also, you do not need to
+write the assumptions; just select the most appropriate test and apply it.
+
+                        City A                                     City B
+                        Price                                      Price
+                          0.7                                        0.7
+                          0.8                                        0.8
+                          1.0                                        0.8
+                          1.8                                        1.1
+                          2.6                                        1.1
+                          2.9                                        1.3
+                          3.0                                        1.5
+                          4.5                                        1.7
+                         25.0                                        2.4
+                         28.0                                       20.0
+                         35.0                                       22.0
+                         44.4
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                    11
+Question 7 (5 marks): Based on the research design and the description of the data given below, select
+the most appropriate hypothesis test that should be used to analyze the data and state whether the test
+you selected is a parametric or nonparametric test. Also, state whether the analysis should be done on
+the original data or logged (log transformed) data. You MUST give full explanations of the reasons for
+your selection based on the assumptions of the test and you must quote specific values describing
+the data (shown below) to obtain full marks.
+
+Research Design:
+The government office in a certain province investigated the annual incomes of people in 3 of their cities.
+They took a random sample of 25 people in each city and recorded their annual incomes. Then, they
+wanted to compare the annual incomes of people residing in these 3 cities.
+
+Description of data:
+Note: You will need some of the descriptions given below, but others may not apply.
+   1. Based on the original data, the distributions of annual incomes all have the same shape for all
+       three groups.
+   2. The Shapiro-Wilk test performed on the original data for the three distributions resulted in P =
+       0.008, P = 0.175 and P = 0.011 for the three groups, respectively.
+   3. The Shapiro-Wilk test performed on logged data for the three distributions resulted in P = 0.093,
+       P = 0.270 and P = 0.154 for the three groups, respectively.
+   4. Levene’s test gave P = 0.003 when performed on the original data and it gave P = 0.021 when
+       performed on the logged data.
+
+Write your answer for Question 7 here:
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                                    12
+Use these last two pages ONLY if you were not able to fit your answers into the original
+space or if you wrote an incorrect answer and want to write a new answer here. In that
+case, you must clearly state in the original space for that question that you are
+completing your answer here. Also, specify the question number here.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+                                            13
+Use these last two pages ONLY if you were not able to fit your answers into the original
+space or if you wrote an incorrect answer and want to write a new answer here. In that
+case, you must clearly state in the original space for that question that you are
+completing your answer here. Also, specify the question number here.
+
+
+
+
+Do NOT write your answers on the back side of this page (use it only for rough work).
+
+
+
+
+                                            14
+
