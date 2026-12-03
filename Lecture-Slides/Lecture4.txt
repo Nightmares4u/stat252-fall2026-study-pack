@@ -1,0 +1,1043 @@
+SLR Assumptions,
+  Diagnostics &
+Transformations
+
+
+
+                   1 / 51
+Learning Objectives
+By the end of these notes, students should be able to:
+
+    distinguish a response variable from explanatory variables;
+    write and interpret simple and multiple linear regression models;
+    distinguish population regression parameters from estimated regression
+    coefficients;
+    interpret intercepts and slopes correctly and in context;
+    interpret a regression coefficient using the phrase after accounting for
+    the other variables in a multiple regression model;
+    work with quantitative and categorical explanatory variables;
+    create and interpret indicator variables and identify the reference
+    category;
+    derive group-specific regression equations from indicator-variable
+    models;
+    interpret two-way and three-way interaction terms;
+    recognize when a main-effect coefficient cannot be interpreted as a
+    constant effect because interactions are present;
+    calculate effects and comparisons from models containing interactions;
+    test a single regression coefficient using a t-test;
+    construct confidence intervals for individual regression coefficients;
+    construct confidence intervals for linear combinations of regression
+    coefficients;                                                              2 / 51
+distinguish a confidence interval for a mean response from a prediction
+interval for an individual future response;
+calculate fitted values and prediction intervals;
+construct and interpret the regression ANOVA table;
+perform the overall regression F -test;
+compare nested regression models using an Extra-Sum-of-Squares F -test;
+test a subset of regression coefficients simultaneously;
+formulate reduced and full regression models from verbal research
+questions;
+interpret transformed regression models, including log-log regression;
+check the major assumptions of linear regression;
+read regression output and connect software output to hypotheses, test
+statistics, degrees of freedom, P -values, and conclusions;
+solve integrated regression problems.
+
+
+
+
+                                                                          3 / 51
+Regression Assumptions
+Classical linear regression commonly assumes:
+
+ 1. Linearity of the conditional mean;
+ 2. Independence of observations/errors;
+ 3. Constant variance of errors;
+ 4. Approximate Normality of errors for small-sample t and F inference;
+ 5. no exact linear dependence among predictors.
+
+A useful error model is
+
+                                ind       2
+                              εi ∼ N (0, σ ).
+
+
+
+
+                                                                          4 / 51
+Linearity
+The model should adequately represent the shape of the conditional mean.
+
+For a simple regression, the assumption is
+
+                            E(Y ∣ X) = β0 + β1 X.
+
+
+Curvature in a residual-versus-fitted plot can indicate that a straight-line
+specification is inadequate.
+
+Possible remedies may include:
+
+    transformation;
+    polynomial terms;
+    interactions;
+    another scientifically appropriate model.
+
+
+
+
+                                                                               5 / 51
+Independence
+Independence is primarily justified by study design.
+
+Potential violations include:
+
+    repeated observations from the same person;
+    clustered observations;
+    time-series dependence;
+    multiple measurements from the same experimental unit.
+
+A residual plot alone cannot establish independence.
+
+
+
+
+                                                             6 / 51
+Constant Variance
+The classical model assumes
+                                                2
+                                V ar(εi ) = σ
+
+
+for all observations.
+
+A residual-versus-fitted plot should show roughly constant vertical spread.
+
+A funnel-shaped pattern suggests heteroscedasticity.
+
+
+
+
+                                                                              7 / 51
+Normality of Errors
+For exact small-sample t and F inference, the errors are commonly assumed
+approximately Normal.
+
+A Q-Q plot of residuals can be used to assess this assumption.
+
+Normality concerns the errors/residual distribution, not necessarily the
+marginal distribution of the response variable itself.
+
+
+
+
+                                                                            8 / 51
+Comparing Normality Requirements Across Common
+Parametric Procedures
+Different parametric methods require Normality in different places.
+
+A major skill is identifying what quantity is assumed approximately
+Normal.
+
+The answer is not always the raw response variable itself.
+
+
+
+
+                                                                      9 / 51
+One-Sample t-Test
+For a one-sample t-test, the response variable in the population is assumed
+approximately Normal when the sample is small.
+
+If
+
+                                 Y1 , … , Yn
+
+
+are sampled from one population, the assumption is approximately
+
+                                            2
+                               Y ∼ N (μ, σ ).
+
+
+
+
+                                                                              10 / 51
+Two Independent-Sample t-Test
+For two independent groups, the response should be approximately Normal
+within each population/group.
+
+Thus,
+                                             2
+                               Y1 ∼ N (μ1 , σ )
+                                             1
+
+
+
+and
+                                             2
+                              Y2 ∼ N (μ2 , σ ).
+                                            2
+
+
+
+For a pooled equal-variance test, the variances are also assumed equal.
+
+The relevant Normality is not the distribution formed by combining both
+groups.
+
+
+
+
+                                                                          11 / 51
+Paired-Sample t-Test
+For paired data, the analysis is performed on differences
+
+                               Di = Y1i − Y2i .
+
+
+Therefore, the Normality assumption concerns the population distribution
+of the paired differences:
+
+                        D is approximately Normal.
+
+
+
+The two original measurements do not each need to be Normal if their
+differences satisfy the assumption.
+
+
+
+
+                                                                           12 / 51
+One-Factor ANOVA
+For one-factor ANOVA, the errors are assumed approximately Normal within
+each group:
+
+                                            2
+                              εij ∼ N (0, σ ).
+
+
+
+Equivalently, the response distribution within each group is modeled as
+approximately Normal.
+
+The groups may have different means, but under classical ANOVA they share a
+common variance.
+
+
+
+
+                                                                           13 / 51
+Two-Factor ANOVA
+For two-factor ANOVA, Normality concerns the errors within each factor-
+level combination or cell.
+
+For example, if factors are A and B,
+
+                                            2
+                              εijk ∼ N (0, σ ).
+
+
+
+Thus, the response within each A × B treatment combination is modeled as
+approximately Normal around its cell mean.
+
+
+
+
+                                                                           14 / 51
+Simple Linear Regression
+For simple linear regression,
+
+                            Yi = β 0 + β 1 X i + ε i ,
+
+
+the Normality assumption concerns the conditional errors:
+
+                                                 2
+                                εi ∣ Xi ∼ N (0, σ ).
+
+
+
+Equivalently,
+
+                                    Y ∣ X = x
+
+
+is approximately Normal around the regression mean for each relevant value
+of x.
+
+The predictor X does not need to be Normally distributed.
+
+The marginal distribution of Y does not need to be Normal.
+
+
+
+
+                                                                             15 / 51
+Multiple Linear Regression
+For multiple regression,
+
+                    Yi = β0 + β1 Xi1 + ⋯ + βp Xip + εi ,
+
+
+the Normality assumption again concerns the conditional errors:
+
+                                                       2
+                           εi ∣ Xi1 , … , Xip ∼ N (0, σ ).
+
+
+
+Equivalently, conditional on the predictor values, the response is modeled as
+approximately Normal around the regression mean.
+
+The predictors themselves do not need to be Normally distributed.
+
+
+
+
+                                                                                16 / 51
+Comparison Table
+Procedure          Quantity that should be approximately Normal
+One-sample t       Response in the population
+Two independent-
+                   Response within each population/group
+sample t
+Paired t           Paired differences
+                   Errors / responses around group means within each
+One-factor ANOVA
+                   group
+                   Errors / responses around cell means within each
+Two-factor ANOVA
+                   factor combination
+Simple linear
+                   Conditional errors given X
+regression
+Multiple linear
+                   Conditional errors given all predictors
+regression
+
+
+
+
+                                                                       17 / 51
+Key Distinctions
+Paired t-Test
+Do not check Normality separately for Before and After.
+
+Check the distribution of
+
+                            D = Bef ore − Af ter
+
+
+or
+
+                            D = Af ter − Bef ore.
+
+
+
+
+                                                          18 / 51
+ANOVA
+Do not require the entire combined response dataset to be Normal.
+
+Normality applies within the modeled groups or cells.
+
+
+
+
+                                                                    19 / 51
+Regression
+Do not require the predictor variables to be Normal.
+
+Regression Normality concerns
+
+              errors/residuals conditional on the predictors.
+
+
+
+
+                                                                20 / 51
+Residual Diagnostics for Regression Normality
+Because population errors are unobservable, we examine residuals.
+
+A Normal Q-Q plot of residuals should be approximately linear.
+
+A histogram of residuals may also be useful.
+
+Normality diagnostics should be interpreted along with:
+
+    residual-versus-fitted plots;
+    outlier assessment;
+    sample size;
+    study design.
+
+
+
+
+                                                                    21 / 51
+Practice Question 3
+State the Normality requirement for each procedure:
+
+a. paired t-test;
+
+b. one-factor ANOVA;
+
+c. multiple regression.
+
+
+
+
+                                                      22 / 51
+Solution
+
+a. The population distribution of the paired differences should be
+approximately Normal.
+
+b. The errors, equivalently the responses around their corresponding group
+means, should be approximately Normal within each group.
+
+c. The conditional errors given the predictor values should be
+approximately Normal.
+
+
+
+
+                                                                             23 / 51
+Outliers and Influential Observations
+Regression can be affected by unusual observations.
+
+Important ideas include:
+
+    outlier: unusual response relative to the fitted model;
+    high leverage: unusual predictor values;
+    influential observation: an observation whose removal substantially
+    changes the fitted model.
+
+Students should distinguish unusual Y values from unusual X values.
+
+
+
+
+                                                                          24 / 51
+Transformations in Regression
+Transformations may be used to:
+
+      improve linearity;
+      stabilize variance;
+      reduce skewness;
+      produce a scientifically meaningful multiplicative interpretation.
+
+Common forms include:
+
+                                  Y versus X,
+
+
+                                log(Y ) versus X,
+
+
+                                Y versus log(X),
+
+
+and
+
+                             log(Y ) versus log(X).
+
+
+
+
+                                                                           25 / 51
+Log-Linear Regression: log(Y ) versus X
+A common regression transformation models the natural logarithm of the
+response as a linear function of an untransformed explanatory variable.
+
+The population model is
+
+                          E[log(Y ) ∣ X] = β0 + β1 X.
+
+
+
+The fitted model is
+
+                              ˆ
+                          E[log(Y ) ∣ X] = b0 + b1 X.
+
+
+
+This is a log-linear regression model.
+
+The response is analyzed on the log scale, while X remains on its original
+scale.
+
+
+
+
+                                                                             26 / 51
+Why Use a Log-Linear Model?
+A log transformation of the response may help when:
+
+    the response is right-skewed;
+    response variability grows as the mean grows;
+    residual plots show nonconstant variance;
+    a multiplicative relationship is more scientifically meaningful;
+    percentage or proportional changes are easier to interpret than absolute
+    changes.
+
+
+
+
+                                                                               27 / 51
+Interpretation on the Log Scale
+For
+
+                         E[log(Y ) ∣ X] = β0 + β1 X,
+
+
+a one-unit increase in X changes the mean log response by
+
+                                      β1 .
+
+
+More generally, if X changes from x1 to x2 ,
+
+              Δ = E[log(Y ) ∣ X = x2 ] − E[log(Y ) ∣ X = x1 ]
+
+                 = β1 (x2 − x1 ).
+
+
+Thus,
+
+                              Δ = β1 (x2 − x1 ).
+
+
+
+
+                                                                28 / 51
+Back-Transformation to the Original Scale
+Exponentiating converts the additive difference on the log scale into a
+multiplicative factor on the original scale.
+
+Therefore,
+
+                                       β1 (x2 −x1 )
+                                   e
+
+
+is the multiplicative change associated with moving from x1 to x2 .
+
+Under the usual geometric-mean interpretation,
+
+                Geometric Mean(Y ∣ X = x2 )
+                                                            β1 (x2 −x1 )
+                                                      = e                  .
+                Geometric Mean(Y ∣ X = x1 )
+
+
+
+
+                                                                               29 / 51
+One-Unit Increase in X
+For a one-unit increase,
+
+                                   x2 − x1 = 1,
+
+
+so the multiplicative factor is
+
+                                               β1
+                                           e        .
+
+
+The exact percentage change is
+
+                                           β1
+                                  100 (e        − 1) %.
+
+
+
+
+For small |β1 |,
+
+                                      100β1 %
+
+
+is a useful approximation, but the exponential formula is the exact result.
+
+
+
+
+                                                                              30 / 51
+General Change from x to x        1                    2
+
+
+If
+
+                                 Δx = x2 − x1 ,
+
+
+then the exact multiplicative factor is
+
+                                           β1 Δx
+                                       e           .
+
+
+The exact percentage change is
+
+                                       β1 Δx
+                              100 (e           − 1) %.
+
+
+
+
+                                                           31 / 51
+Example 1: Study Time and Grade
+Suppose
+
+                     ˆ ∣ Study] = 4.587 − 0.0300(Study).
+             E[log(Grade)
+
+
+Study time increases from 3 hours to 5 hours.
+
+Then
+
+                              Δx = 5 − 3 = 2.
+
+
+The change in fitted mean log grade is
+
+                           −0.0300(2) = −0.0600.
+
+
+The multiplicative change on the original scale is
+                                  −0.0600
+                              e             ≈ 0.9418.
+
+
+
+
+                                                           32 / 51
+Therefore, the geometric mean grade at 5 hours is approximately
+
+                                  0.9418
+
+
+times the geometric mean grade at 3 hours.
+
+The corresponding percentage change is
+
+                      100(0.9418 − 1)% ≈ −5.82%.
+
+
+So the fitted model implies an estimated 5.8% decrease in geometric mean
+grade when study time increases from 3 to 5 hours per week.
+
+
+
+
+                                                                           33 / 51
+Predicting on the Original Scale
+At
+
+                                     X = x0 ,
+
+
+first calculate the fitted log response:
+
+                                ˆ) = b + b x .
+                               log(Y  0   1 0
+
+
+
+
+Then exponentiate:
+
+                                ^          b0 +b1 x0
+                                Y geom = e           .
+
+
+
+This has a natural geometric-mean interpretation.
+
+It should not automatically be described as the arithmetic mean of Y .
+
+
+
+
+                                                                         34 / 51
+Example 2: Predicting Grade at 3 Hours
+Using
+
+                     ˆ ∣ Study] = 4.587 − 0.0300(Study),
+             E[log(Grade)
+
+
+at
+
+                                    Study = 3,
+
+
+the fitted log response is
+
+                             4.587 − 0.0300(3) = 4.497.
+
+
+Hence the back-transformed fitted response is
+
+                                           4.497
+                                       e           .
+
+
+
+
+                                                           35 / 51
+Example 3: Hip-Fracture Rate and Age
+Suppose
+
+                     ˆRate) ∣ Age] = −2.09 + 0.0912(Age).
+          E[log(Fracture
+
+
+Compare age 50 with age 40.
+
+The age change is
+
+                                 50 − 40 = 10.
+
+
+The log-scale change is
+
+                              0.0912(10) = 0.912.
+
+
+Therefore, the multiplicative factor is
+                                     0.912
+                                 e           ≈ 2.49.
+
+
+
+
+                                                            36 / 51
+Thus, the geometric mean fracture rate at age 50 is approximately
+
+                                    2.49
+
+
+times the geometric mean fracture rate at age 40.
+
+This corresponds to an estimated increase of approximately
+
+                         100(2.49 − 1)% = 149%.
+
+
+
+
+                                                                    37 / 51
+Positive and Negative Slopes
+If
+
+                                   β1 = 0.12,
+
+
+then
+                                  0.12
+                              e          ≈ 1.1275.
+
+
+So a one-unit increase in X is associated with approximately a 12.75%
+increase in the geometric mean response.
+
+If
+
+                                  β1 = −0.08,
+
+
+then
+                                  −0.08
+                              e           ≈ 0.923.
+
+
+So a one-unit increase in X is associated with approximately a 7.7% decrease
+in the geometric mean response.
+
+                                                                               38 / 51
+Log-Linear Versus Log-Log Regression
+Log-Linear Model
+
+                           log(Y ) = β0 + β1 X.
+
+
+
+For x1 → x2 ,
+
+                                                     β1 (x2 −x1 )
+                multiplicative response factor = e                  .
+
+
+
+Log-Log Model
+
+                         log(Y ) = β0 + β1 log(X).
+
+
+
+For x1 → x2 ,
+
+                                                               β1
+                                                      x2
+                multiplicative response factor = (         )        .
+                                                      x1
+
+
+
+These formulas are different and should not be interchanged.
+                                                                        39 / 51
+Comparison Table
+                        Predictor   Original-scale multiplicative
+Model
+                        change      factor
+                                        β1 (x2 −x1 )
+log(Y ) = β0 + β1 X     x1 → x2     e
+
+                                                  β1
+                                         x2
+log(Y ) = β0 + β1 log(X) x1 → x2    (         )
+                                         x1
+
+
+
+
+                                                                    40 / 51
+Fast Strategy for Log-Linear Regression
+If
+
+                                log(Y ) = b0 + b1 X
+
+
+and X changes from x1 to x2 :
+
+     1. Calculate
+
+                                     Δx = x2 − x1 .
+
+
+     2. Calculate
+
+                                       Δ = b1 Δx.
+
+
+     3. Exponentiate:
+                                                Δ
+                                        R = e       .
+
+
+     4. Interpret R as the multiplicative change.
+
+
+
+
+                                                        41 / 51
+5 If needed, calculate
+
+                                  100(R − 1)%.
+
+
+6 For a fitted original-scale response at x0 , calculate
+                                          b0 +b1 x0
+                                      e               .
+
+
+
+
+                                                           42 / 51
+Common Mistakes in Log-Linear Regression
+  Using the log-log formula instead of eβ (x −x ) .
+                                         1   2   1
+
+
+
+  Interpreting β1 as an absolute change in Y .
+  Forgetting to exponentiate.
+  Calling eE[log(Y )∣X] the arithmetic mean without qualification.
+
+
+
+
+                                                                     43 / 51
+Practice Question 1
+Suppose
+
+                         ˆ
+                     E[log(Y ) ∣ X] = 3.20 + 0.05X.
+
+
+Find the multiplicative change in the geometric mean response when X
+increases from 4 to 10.
+
+Solution
+
+                            Δx = 10 − 4 = 6.
+
+
+                          Δ = 0.05(6) = 0.30.
+
+
+Therefore,
+                                   0.30
+                           R = e          ≈ 1.350.
+
+
+The geometric mean response increases by approximately
+
+                       100(1.350 − 1)% = 35.0%.
+
+
+
+                                                                       44 / 51
+Practice Question 2
+Suppose
+
+                          ˆ
+                      E[log(Y ) ∣ X] = 5.4 − 0.04X.
+
+
+Find the percentage change associated with increasing X by 5 units.
+
+
+
+
+                                                                      45 / 51
+Solution
+
+                        Δ = −0.04(5) = −0.20.
+
+
+Thus,
+                                   −0.20
+                           R = e           ≈ 0.819.
+
+
+Therefore,
+
+                      100(0.819 − 1)% ≈ −18.1%.
+
+
+So the geometric mean response decreases by approximately 18.1%.
+
+
+
+
+                                                                   46 / 51
+Log-Log Regression
+Suppose
+
+                        μlog(Y )∣log(X) = β0 + β1 log(X).
+
+
+
+Consider changing X from x1 to x2 .
+
+The change in the mean log response is
+
+                          Δ = β1 [log(x2 ) − log(x1 )] .
+
+
+Using the log-ratio identity,
+
+                                                    x2
+                                Δ = β1 log(                  ).
+                                                    x1
+
+
+
+Exponentiating,
+
+                                                        β1
+                                               x2
+                                     Δ
+                                 e       = (        )        .
+                                               x1
+
+
+                                                                  47 / 51
+Thus the corresponding geometric-mean response is multiplied by
+                                             β1
+                                    x2
+                                (        )        .
+                                    x1
+
+
+
+
+                                                                  48 / 51
+Log-Log Regression and Percentage Interpretation
+In a log-log model, β1 is an elasticity.
+
+For a small percentage change in X,
+
+                    1% increase in X ≈ β1 % change in Y .
+
+
+
+For a large change, use the exact multiplicative formula
+                                                    β1
+                                           x2
+                                     (          )        .
+                                           x1
+
+
+Do not rely on the small-change approximation when X changes
+substantially.
+
+
+
+
+                                                               49 / 51
+Example: Large Change in X in a Log-Log Model
+Suppose
+
+                    μ̂                    = 2.908 + 0.458 log(X).
+                         log(Y )∣log(X)
+
+
+
+
+If X changes from 15 to 75, then
+                                            x2
+                                                  = 5.
+                                            x1
+
+
+The change in fitted mean log response is
+
+                                          0.458 log(5).
+
+
+The multiplicative change on the original scale is
+
+                                                 0.458
+                                             5           .
+
+
+
+Therefore, the original-scale geometric mean response is multiplied by 50.458 .
+
+
+
+
+                                                                                  50 / 51
+The percentage change is
+
+                                       0.458
+                              100 (5           − 1) %.
+
+
+
+This is the correct exact interpretation for a large change.
+
+
+
+
+                                                               51 / 51
+
