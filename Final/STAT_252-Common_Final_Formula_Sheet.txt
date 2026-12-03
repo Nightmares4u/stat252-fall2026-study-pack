@@ -1,0 +1,331 @@
+                                         STAT 252 – COMMON FINAL FORMULA SHEET
+
+Numerical Summaries :                                                         Two Means - Paired Samples, d = 1 − 2 :
+For a random sample, ( y1 ,..., yn ), of size n                                                                           sd
+                          1 n
+                                                                              • Estimate = d , SE ( Estimate) = SE (d ) =
+• Sample Mean : ˆY = y =  yi                                                                                              n
+                          n i =1                                              • sd = the sample standard deviation of the differences
+                                                                          2
+                                  n
+                                                    1 n 
+                                                    n
+
+                                                −      yi
+                                                                                                                                          2
+                                   −                                                                               1 n 
+                                              2         2
+
+                                                    n  i =1 
+                              ( y    y )        y                                             n                     n
+
+                                                                                                               −      di
+                                                        i
+                                                                                                  −
+                                 i                                                                         2              2
+
+                                                                                                                   n  i =1 
+                                           i =1                                             ( d     d )        d
+• Sample Variance : sY =
+                     2   i =1
+                                         =                                                      i                        i
+                               n −1                n −1                           =    i =1
+                                                                                                        = i =1
+
+                                                                                             n −1                 n −1
+• Sample Standard Deviation = Sample Variance = sY
+                                                                              • For H 0 : d = d 0
+Sampling Distribution of Y :                                                                  d     d              d − 0
+                                                                                  t0* =          =        OR t0* =                            df = n − 1
+• The mean and standard deviation of the sample mean, Y ,                                  sd / n SE (d )          sd / n
+  based on a random sample of size n, from a population                       • A 100(1 −  )% C.I. for d :
+  with mean Y and standard deviation  Y are
+                                                                                                     s 
+    1. mean(Y ) = Y = Y             (unbiased estimator )                         d  tn* −1, /2  d 
+                                                                                                     n
+                             Y
+    2. S .D.(Y ) =  Y =          .
+                              n
+                                                                              Two Means - Independent Samples, 1 − 2 :
+                                         (
+• If Y ~ N ( Y ,  Y ) then Y ~ N Y = Y ,  Y =  Y           )
+                                                                n .
+                                                                              • Assume that  12 =  22 .
+• Central Limit Theorem:
+  If Y ~ ?( Y ,  Y ) then for large n,                                      • Estimate = y1 − y2 ,
+
+                              (
+                      Y  N Y = Y ,  Y =  Y         n . )                   SE ( Estimate) = SE ( y1 − y2 ) = s p
+                                                                                                                                     1 1
+                                                                                                                                       +
+                                                                                                                                     n1 n2
+General T - tools for "Parameter" :                                                                   (n1 − 1) s12 + ( n2 − 1) s22
+• For H 0 : Parameter = H 0 value :                                             where sp =
+                                                                                                            n1 + n2 − 2
+                             Estimate − H 0 value                             • For H 0 : 1 − 2 = 0
+    Test-Statistic = t0* = t =
+                                SE ( Estimate)
+                                                                                              y1 − y2              y1 − y2
+• A 100(1 −  )% Confidence Interval:                                            t0* =                      =                        df = n1 + n2 − 2
+                                                                                                  1 1           SE ( y1 − y2 )
+     Estimate  C.V .  SE ( Estimate)                                                   sp         +
+                                                                                                  n1 n2
+       C.V . = tdf* , /2
+                                                                              • A (1 −  )100% C.I. for 1 − 2 :
+
+One Population Mean,  :                                                                                                  1 1 
+                                                                                   ( y1 − y2 )  tn*1 + n2 − 2, /2  s p   + 
+                                               sY                                                                         n1 n2 
+• Estimate = y , SE ( Estimate) =
+                                                n
+                                                                              Natural Log Transformations:
+• df = n − 1
+                                                                              • LnY 1 − LnY 2 estimates
+• For H 0 : Y = 0 :
+                                                                               ln[Median(Y1 )] − ln[Median(Y2 )]
+            y − 0   y − 0
+     t0* =         =                                                                                     Median(Y1 ) 
+           sY / n SE ( y )                                                                         = ln              
+                                                                                                         Median(Y2 ) 
+• A 100(1 −  )% C.I. for :
+                                                                                          LnY 1 − LnY 2                  Median(Y1 ) 
+                       s                                                    • And e                     estimates                  
+      y  tn* −1, /2  Y                                                                                               Median(Y2 ) 
+                       n
+                                                                      1
+                                       STAT 252 – COMMON FINAL FORMULA SHEET
+
+Mann - Whitney U test for two Independent Samples :                        Bonferroni’s Method
+                                                                            Individual comparison-wise error rate (  I )
+If n1  10 or n 2  10, use the standardized version of M .
+                                                                            based on the experiment-wise (or family-wise) error
+                      n (1 + n1 + n2 )
+                  M− 1                                                      rate (  F ):
+           Z 0* =             2
+                   n1n2 (1 + n1 + n2 )                                                 F
+                                                                               I =                      df = n − k
+                           12                                                            m
+                                                                                                               1 1
+                                                                              MEij = tn−k , I /2  MS E         +
+ANOVA for Several Means, 1 , 2 ,...,  k :                                                                   ni n j
+H 0 : 1 = 2 =          =  k (1 − Mean Model )                              i −  j  0 , if yi − y j  MEij
+H a : Not all means are equal ( k − Mean Model )
+• Test-Statistic
+                                                                           Linear Combinations of Group Means :
+       MSTreatment SSTreatment / (k − 1)
+  F=              =                                                        • Parameter :  = C11 + C2 2 +  + Ck k
+        MS Error    SS Error / (n − k )
+• df = (k − 1, n − k )         F ~ Fnk−−k1                                 • Estimate: ˆ = C1 y1 + C2 y2 +  + Ck yk
+• Sum of squares :                                                                              C12 C22        C2
+                                                                           • SE (ˆ ) = s p        +    + ... + k
+                                                                                                n1 n2          nk
+     SSTreatment = SS Between =  ( y j − y ) 2 = n j ( y j − y ) 2
+                                                                                                          (n1 − 1) s12 + ... + (nk − 1) sk2
+                                                                            where s p =         MS E =
+     SS Error = SSWithin =  ( yij − y j ) 2                                                                          n−k
+     SSTotal =  ( yij − y ) 2 = SSTreatment + SS Error                             ˆ − 0
+                                                                           • t0 =            , df = n − k
+                                                                              *
+
+                                                                                    SE (ˆ )
+                                                                           • A (1 – α)100% CI for  :
+Extra-Sum-of-Squares F-test:                                               • ˆ  t *         SE (ˆ)
+H0: (r)reduced model                                                                n−k , /2
+Ha: (f)full model
+• Extra SS = SS E (reduced) - SS E (full)                                  Kruskal-Wallis Test:
+                                                                           H0: There are no differences between k population
+  Extra df = df E (reduced) – df E (full)                                  distributions (or medians).
+          ( Extra SS ) / ( Extra df )                                      Ha: There is a difference between at least two of the k
+• F0* =                                                                    population distributions (or medians).
+             SS E (Full)/df E ( Full )                                                                         k R    2
+                                                                                                       12
+  =
+    [ SS E (reduced ) − SS E ( full )] [df E (reduced ) − df E ( full )]
+                        SS E ( full ) / df E ( full )
+                                                                           Test Statistic = H =                     j
+
+                                                                                                     n(n + 1) j =1 n j
+                                                                                                                       − 3(n + 1)
+
+• df = [ Extra df , df E ( Full )] = [ Extra df , n − k ]                  Where n = total number of observations
+
+• F0* ~ Fdfdf((fr))−df ( f ) = Fdfextra df                                 n1, n2 ,..., nk denote sample sizes of k samples
+                                    (f)
+                                                                           R1, R2 ,..., Rk denote the sums of the ranks
+                                                                           Critical value of H is 2 with df = k − 1
+Multiple-Comparisons:
+• Pairwise comparisons (m):
+      k ( k − 1)
+m=               , where k = number of means
+           2
+
+
+
+
+                                                                   2
+                                             STAT 252 – COMMON FINAL FORMULA SHEET
+
+Simple Linear Regression (SLR):                                                 Coefficient of Determination (R2) in SLR and MLR:
+Model:  (Y | X ) =  0 + 1 X                                                            SS REGR      SS      SS     − SSError
+                                                                                    R2 =          = 1 − Error = TOTAL
+Estimated model: yˆ = ˆ (Y | X ) = ˆ0 + ˆ1 x                                           SSTOTAL      SSTOTAL    SSTOTAL
+
+Slope is: ˆ1 =
+                     S xy
+                            =
+                                 ( xi − x )( yi − y ) = r  s   Y
+                                                                                     2
+                                                                                    Radj = 1−
+                                                                                              MSERROR
+                                                                                              MSTOTAL
+                     S xx          ( xi − x )2             s     X
+
+y-intercept is: ˆ0 = y − ˆ1x                                                  Linear Correlation coefficient (r):
+Standard error of the model ( ˆ  ):                                            r=
+                                                                                           S xy
+                                                                                                    =
+                                                                                                             ( xi − x )( yi − y )
+                                                                                        S xx S yy        ( x − x )2   ( y − y )2 
+ˆ = s =  =  i i =
+             ( y − yˆ )2
+                     2
+                          SS                                                                                 i              i      
+        
+                                                           ERROR
+                                                                   = MS ERROR
+                 n−2                n−2                    n−2                         Where df = n − 2
+
+Inferences in SLR (t-Procedures):                                               Also, r =  R2
+Standard error of the Slope:                                                    The sign (- or +) is the same as the sign of the slope.
+                     ˆ
+      SE ( ˆ1 ) =          , where S xx = (n − 1) sx2                          Interpretation of Model Effects in SLR after Log
+                     S xx                                                       Transformation:
+Regression t-statistic:                                                         "ln" = the natural logarithm
+                ˆ1           ˆ1                     df = n − 2                1. (ln(Y ) | X ) =  0 + 1 X
+      t0* =             =
+              SE ( ˆ1 ) ˆ / S xx                                               k = Final - Initial  Apply: ek 1
+Confidence interval for the slope:                                              2. (Y | ln( X )) =  0 + 1 ln( X )
+      ˆ1  t *n−2, /2  SE ( ˆ1 )                                                    Final
+Confidence interval for the mean response of y for a
+                                                                                  k=               Apply: 1 ln(k)
+                 *
+                                                                                       Initial
+given predictor x :                                                             3. (ln(Y ) | ln( X )) =  0 + 1 ln( X )
+      ŷ = ˆ0 + ˆ1 x*                                                                 Final
+                                                                                  k=            Apply: k 1
+                                 1 (x − x )
+                                         *        2
+                                                                                       Initial
+      yˆ  tn−2, /2  ˆ         +
+                                 n   S xx
+                                                                                Multiple Linear Regression (MLR):
+Prediction Interval for all single observation responses of                     General model:
+                                                                                     (Y | X1 ,..., X p ) = 0 + 1X1 + ... +  p X p
+                           *
+y for a given predictor x :
+                                     1 (x − x )
+                                              *        2
+      yˆ  tn−2, /2  ˆ  1 +        +                                           Where:
+                                     n   S xx                                        0 , 1,...,  p  Regression Coefficients
+                                                                                Standard error of the model:
+Regression Identity in SLR:
+                                                                                                                    SS ERROR
+         SSTOTAL = S yy = SSREGR + SSERROR                                           ˆ = se = MS ERROR =
+                                                                                                                   n − ( p + 1)
+ANOVA F-test for significance of slope in SLR:
+              MS REGR   SS REGR / (2 − 1)
+      F=              =                                                         ANOVA Test for the Overall MLR Model:
+              MSERROR SS ERROR / (n − 2)                                                 MS REGR            SS REGR / p
+                                                                                    F=              =
+             Where df = (1, n − 2) or F           1
+                                                  n−2                                   MS ERROR SS ERROR / (n − ( p + 1))
+                                                                                    df = ( p, n − ( p + 1))
+Spearman Rank Correlation Test                                                     Where p = number of predictor variables
+Examine the Spearman Rank Correlation table at n:
+                  6 di2
+      rS = 1 −
+                 n(n2 − 1)
+                                                                          3
+                                                STAT 252 – COMMON FINAL FORMULA SHEET
+
+Inferences for the Usefulness of Single Predictor                         Two-Factor ANOVA (Without Interaction) (Additive
+Variables (Coefficients):                                                 Model):
+• For testing H 0 : i = 0, for i = 0,1,..., p :                          F-statistic for Overall(Corrected)model(any effects):
+                                                                                           Corrected SS / Corrected df
+         ˆi                                                                          =
+                                                                              *
+                                                                             FOverall
+   t =
+    *
+                     df = n − ( p + 1)                                                         Error SS / Error df
+       SE ( ˆi )
+    0
+
+                                                                                             Corrected SS / (a − 1) + (b − 1) 
+• A 100(1 −  )% C.I. for i , for i = 0,1,..., p :                                        =
+                                                                                             SSE / [(n − 1) − (a − 1) − (b − 1)]
+        ˆi  t *n −( p +1), /2  SE ( ˆi )                                                Corrected MS
+                                                                                           =
+Confidence interval for the mean response of y for given                                         MSE
+x1, x2,...xp:                                                             F-statistic for any main Factor A effects:
+    “Fit” ± Critical value x SE(Fit)                                                             SSA / (a − 1)              MSA
+    OR yˆ  tn−( p+1), /2  SE( Fit )                                        FA =                                        =
+                                                                                       SSE / [(n − 1) − (a − 1) − (b − 1)] MSE
+Prediction Interval for all single observation responses of
+                                                                          F-statistic for any main Factor B effects:
+y for given x1, x2,...xp:
+                                                                                                 SSB / (b − 1)              MSB
+   “Fit” ± Critical value x               MS ERROR + [ SE ( Fit )]2           FB =                                        =
+                                                                                       SSE / [(n − 1) − (a − 1) − (b − 1)] MSE
+   OR yˆ  tn −( p +1), /2          ˆ2 + [ SE ( Fit )]2
+                                                                          F-statistic for AB Interaction by comparing the
+Inference for a Subset of Predictor Variables:                            Additive and Non-additive models:
+Extra-Sum-of-Squares F-Test for selected slopes:
+H0: all selected beta’s equal zero (reduced model)
+                                                                          H 0 : additive model (no interaction)(reduced model)
+Ha: not all are equal to zero (full model)                                       (Y | X1 , X 2 ) = 0 + X 1 + X 2
+(See Extra-SS F-Test above for formula)
+                                                                          H a : non − addtive model (interaction)(full model)
+   F0*        Fn#−(ofp +selected beta's being tested under H0
+                         1)
+                                                                                (Y | X1, X 2 ) = 0 + X 1 + X 2 + ( X 1  X 2 )
+                                                                               [ SS E (reduced ) − SS E ( full )] [df E (reduced ) − df E ( full )]
+Two-Factor ANOVA (With Interaction)                                       F=
+(Non-Additive Model):                                                                              SS E ( full ) / df E ( full )
+   a = number of levels of Factor A                                            df = [ Extra df , df E ( Full )]
+   b = number of levels of Factor B
+   n = total number of observations
+     = a x b x (no. of replicates)                                        Randomized Block ANOVA
+                                                                                                 SSTR / (k − 1)      MSTR
+                                                                               FTREATMENT =                        =
+F-statistic for Overall (Corrected)model (any effects):                                      SSE / [(k − 1)(b − 1)] MSE
+                  Corrected SS / Corrected df                                              SSBL / (b − 1)
+    *
+   FOverall =                                                                  FBlocks =                       =
+                                                                                                                 MSBL
+                      Error SS / Error df                                                SSE / [(k − 1)(b − 1)] MSE
+                  Corrected SS / (ab − 1) Corrected MS
+                =                         =
+                    Error SS / (n − ab)       MSE                         NOTE: ALL the F-tests in this formula sheet are ESS
+F-statistic for any main Factor A effects:                                F-tests and can be performed by comparing the
+                                                                          Reduced Model with the Full Model:’
+              SSA / (a − 1)   MSA
+   FA =                     =                                             H 0 : reduced                      Ha : full
+             SSE / (n − ab) MSE
+                                                                          All F-statistics can be calculated as:
+F-statistic for any main Factor B effects:                                      [ SSE (reduced ) − SSE ( full )] [df E (reduced ) − df E ( full )]
+              SSB / (b − 1)   MSB                                         F0* =
+   FB =                     =                                                                      SSE ( full ) / df E ( full )
+             SSE / (n − ab) MSE                                                            reduced ) − df E ( full )
+                                                                                 FdfdfEE((full )
+F-statistic for any AB Interaction:
+               SSAB / [(a − 1)(b − 1)] MSAB                               All F-test p-values can then be found as:
+   FAB =
+                  SSE / (n − ab)
+                                      =
+                                        MSE                                                              (
+                                                                                                       reduced ) −df E ( full )
+                                                                               p − value = P FdfdfEE((full )                     F0*   )
+
+                                                                      4
+
