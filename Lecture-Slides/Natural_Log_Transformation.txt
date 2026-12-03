@@ -1,0 +1,1308 @@
+Natural-Log Transformation
+ and Back-Transformation
+
+
+
+                             1 / 57
+Learning Objectives
+By the end of this section, students should be able to:
+
+    explain why a natural-log transformation may be useful for positive,
+    right-skewed quantitative data;
+    distinguish the original scale from the log-transformed scale;
+    use logarithm and exponential identities;
+    interpret a difference between mean log responses;
+    back-transform point estimates and confidence intervals correctly;
+    explain why a difference on the log scale becomes a ratio on the original
+    scale;
+    interpret exponentiated differences in terms of geometric means;
+    connect geometric means and population medians under a lognormal
+    model;
+    identify the null value before and after back-transformation;
+    interpret ratios as percentage increases or decreases;
+    recognize that the order of subtraction determines the order of the ratio;
+    distinguish arithmetic means, geometric means, and medians;
+    solve challenging exam-style questions involving transformed confidence
+    intervals.
+
+
+
+                                                                                 2 / 57
+Natural Log Transformation
+Some quantitative variables are highly right-skewed.
+
+Examples include:
+
+    concentrations;
+    reaction times;
+    incomes;
+    house prices;
+    biomarker values;
+    microbial abundance measures;
+    waiting times.
+
+For a positive quantitative response Y , a common transformation is
+
+                                X = log(Y ),
+
+
+where log denotes the natural logarithm.
+
+
+
+
+                                                                      3 / 57
+The transformation may:
+
+    reduce right skewness;
+    stabilize variance;
+    reduce the influence of extremely large observations;
+    make a Normal-based analysis more appropriate;
+    convert multiplicative relationships into additive relationships.
+
+A transformation should be motivated by the data, assumptions, and scientific
+question rather than applied automatically.
+
+
+
+
+                                                                                4 / 57
+Requirements for Taking Logs
+The natural logarithm is defined for
+
+                                   Y > 0.
+
+
+Therefore, the ordinary transformation
+
+                                 X = log(Y )
+
+
+cannot be directly applied to zero or negative observations.
+
+
+
+
+                                                               5 / 57
+Logarithms and Exponentials
+The exponential function is the inverse of the natural logarithm.
+
+If
+
+                                 x = log(y),
+
+
+then
+                                               x
+                                      y = e .
+
+
+Thus,
+                                      log(y)
+                                  e            = y
+
+
+for y > 0.
+
+
+
+
+                                                                    6 / 57
+Important identities include
+
+                         log(ab) = log(a) + log(b),
+
+
+                               a
+                        log(       ) = log(a) − log(b),
+                               b
+
+
+and
+                                     c
+                               log(a ) = c log(a).
+
+
+The key identity for comparing groups is
+
+                                                     a
+                        log(a) − log(b) = log(           ).
+                                                     b
+
+
+
+
+                                                              7 / 57
+Interpretation on the Log Scale
+Suppose
+
+                                   X = log(Y ).
+
+
+For two populations, define
+
+                              δ = μlog(Y ) − μlog(Y ) .
+                                         1          2
+
+
+
+
+This is an ordinary difference of population means on the log scale.
+
+The null hypothesis of no difference is
+
+                                   H0 : δ = 0.
+
+
+
+
+                                                                       8 / 57
+Difference of Logs Becomes a Ratio
+Exponentiating gives
+                                                                              μlog(Y       )
+
+                                     μlog(Y         −μlog(Y
+                                                                          e            1
+                           δ                      )               )
+                       e       = e            1               2       =       μlog(Y
+                                                                                               .
+                                                                                           )
+                                                                          e            2
+
+
+
+
+Therefore,
+
+       difference on the log scale ⟷ ratio on the original scale.
+
+
+
+
+                                                                                                   9 / 57
+Geometric Means
+For a positive population, define the population geometric mean as
+                                          E[log(Y )]
+                               G = e                          .
+
+
+Then
+                                             μlog(Y       )
+                                G1 = e                1
+
+
+
+
+and
+                                             μlog(Y       )
+                               G2 = e                 2       .
+
+
+Hence,
+
+                                     δ
+                                             G1
+                                 e       =        .
+                                             G2
+
+
+
+If
+                                     δ
+                                 e       = 1.25,
+
+
+then Group 1 has a geometric mean approximately 1.25 times that of Group 2,
+or approximately 25% higher.                                                10 / 57
+Geometric Means and Medians After Log Transformation
+Suppose
+
+                                   X = log(Y )
+
+
+is Normally distributed:
+                                                  2
+                               X ∼ N (μ, σ ).
+
+
+Then Y has a lognormal distribution.
+
+For a lognormal population,
+                                                       μ
+                              Median(Y ) = e .
+
+
+
+Also,
+                                   E[log(Y )]      μ
+                               e                = e .
+
+
+Therefore, under a lognormal model,
+                                                           μ
+                     geometric mean = median = e .
+
+
+
+                                                               11 / 57
+For two lognormal populations,
+
+                            δ = μlog(Y ) − μlog(Y )
+                                           1           2
+
+
+
+
+implies
+
+                                         Median(Y1 )
+                                 δ
+                             e       =                 .
+                                         Median(Y2 )
+
+
+
+Thus, exponentiating a confidence interval for a difference in mean logs can
+be interpreted, under this framework, as a confidence interval for the ratio of
+population medians.
+
+
+
+
+                                                                                  12 / 57
+Order of the Comparison Matters
+If δ = μlog(Y ) − μlog(Y ) ,
+             A           B
+
+
+
+
+then
+
+                                         δ
+                                                  GA
+                                     e       =         .
+                                                  GB
+
+
+If instead
+
+                               δ = μlog(Y         − μlog(Y        ,
+                                             B)              A)
+
+
+
+
+then
+
+                                         δ
+                                                  GB
+                                     e       =         .
+                                                  GA
+
+
+Therefore,
+
+        the order of subtraction determines the order of the ratio.
+
+
+A useful strategy is to keep the first population in the numerator and the
+second population in the denominator.
+                                                                             13 / 57
+Back-Transformation
+The inverse of the natural logarithm is exponentiation.
+
+If
+
+                                   x = log(y),
+
+
+then
+                                           x
+                                     y = e .
+
+
+Therefore, estimates and confidence-interval endpoints on the log scale are
+back-transformed by exponentiation.
+
+If a confidence interval on the log scale is
+
+                                      (a, b),
+
+
+then the back-transformed interval is
+
+                                       a   b
+                                     (e , e ).
+
+
+
+Because the exponential function is increasing, the order of the endpoints is
+preserved.                                                                      14 / 57
+One-Group Back-Transformation
+Suppose a confidence interval for the population mean log response is
+
+                                   (a, b).
+
+
+Back-transform:
+                                       a     b
+                                  (e , e ).
+
+
+The resulting interval concerns
+                                       μlog(Y )
+                                   e              .
+
+
+This is naturally associated with the population geometric mean and, under a
+lognormal model, the population median.
+
+
+
+
+                                                                               15 / 57
+Example
+Suppose a 95% confidence interval for μlog(Y ) is
+
+                                          (1.20, 1.60).
+
+
+Then
+                             1.20        1.60
+                        (e          ,e          ) ≈ (3.320, 4.953).
+
+
+Under a lognormal interpretation, we are 95% confident that the population
+median lies between approximately 3.32 and 4.95 on the original scale.
+
+
+
+
+                                                                             16 / 57
+Two-Group Back-Transformation
+Suppose
+
+                               δ = μlog(Y ) − μlog(Y )
+                                               1                2
+
+
+
+
+and a confidence interval for δ is
+
+                                             (a, b).
+
+
+Then
+                                              a    b
+                                         (e , e )
+
+
+is a confidence interval for
+
+                                         δ
+                                                   G1
+                                     e       =          .
+                                                   G2
+
+
+Under a lognormal interpretation, it is also a confidence interval for
+
+                                   Median(Y1 )
+                                                            .
+                                   Median(Y2 )
+
+
+                                                                         17 / 57
+Worked Example: Interval Entirely Above Zero
+Suppose the 95% confidence interval for
+
+                                     μlog(Y ) − μlog(Y )
+                                                 1        2
+
+
+
+
+is
+
+                                          (0.05, 0.30).
+
+
+Back-transform:
+                             0.05        0.30
+                        (e          ,e          ) ≈ (1.051, 1.350).
+
+
+We are 95% confident that the geometric mean in Group 1 is between
+approximately 1.051 and 1.350 times the geometric mean in Group 2.
+
+Under a lognormal interpretation, this is also a confidence interval for the
+ratio of population medians.
+
+Since the entire interval is greater than 1, the data provide evidence that
+Group 1 has the larger geometric mean/median.
+
+
+
+                                                                               18 / 57
+Null Values Before and After Back-Transformation
+On the log-difference scale, no difference corresponds to
+
+                                            0.
+
+
+After exponentiation,
+                                        0
+                                    e       = 1.
+
+
+Thus,
+
+           0 on the log-difference scale ⟺ 1 on the ratio scale.
+
+
+
+For a difference, equality corresponds to 0.
+
+For a ratio, equality corresponds to 1.
+
+
+
+
+                                                                   19 / 57
+Confidence-Interval Decision Rule
+On the log scale:
+
+    if the interval contains 0, there is insufficient evidence of a difference;
+    if it is entirely above 0, Group 1 is larger;
+    if it is entirely below 0, Group 1 is smaller.
+
+After back-transformation:
+
+    if the ratio interval contains 1, there is insufficient evidence of a
+    difference;
+    if it is entirely above 1, Group 1 is larger;
+    if it is entirely below 1, Group 1 is smaller.
+
+Therefore,
+                                                     a   b
+                       0 ∈ (a, b)    ⟺        1 ∈ (e , e ).
+
+
+
+
+                                                                                  20 / 57
+Worked Example: Interval Contains the Null Value
+Suppose a 90% confidence interval for
+
+                                   μlog(Y           − μlog(Y
+                                               A)              B)
+
+
+
+
+is
+
+                                    (−0.34, 0.16).
+
+
+Back-transform:
+                           −0.34        0.16
+                      (e           ,e          ) ≈ (0.712, 1.174).
+
+
+Thus,
+
+                              GA
+                                        ∈ (0.712, 1.174).
+                              GB
+
+
+Under a lognormal interpretation,
+
+                      Median(YA )
+                                                    ∈ (0.712, 1.174).
+                      Median(YB )
+
+
+                                                                        21 / 57
+Because
+
+                             1 ∈ (0.712, 1.174),
+
+
+the interval includes equality of the two population medians.
+
+Therefore, there is insufficient evidence at the corresponding significance
+level that the population medians differ.
+
+The same conclusion is visible on the log scale because
+
+                              0 ∈ (−0.34, 0.16).
+
+
+
+
+                                                                              22 / 57
+Worked Example: Interval Entirely Below Zero
+Suppose a 95% confidence interval for
+
+                                    μlog(Y        − μlog(Y
+                                             A)              B)
+
+
+
+
+is
+
+                                     (−0.40, −0.10).
+
+
+Then
+                            −0.40        −0.10
+                       (e           ,e           ) ≈ (0.670, 0.905).
+
+
+The entire ratio interval is below 1.
+
+Therefore, Group A has the smaller geometric mean. Under a lognormal
+interpretation, Group A also has the smaller population median.
+
+
+
+
+                                                                       23 / 57
+Percentage Interpretation of Ratios
+Suppose a back-transformed ratio is r.
+
+The percentage difference of Group 1 relative to Group 2 is
+
+                                100(r − 1)%.
+
+
+
+If
+
+                                  r = 1.25,
+
+
+then
+
+                           100(1.25 − 1) = 25%.
+
+
+
+
+                                                              24 / 57
+Group 1 is approximately 25% higher.
+
+If
+
+                                r = 0.80,
+
+
+then
+
+                        100(0.80 − 1) = −20%.
+
+
+Group 1 is approximately 20% lower.
+
+
+
+
+                                                25 / 57
+Percentage Interpretation of a Confidence Interval
+Suppose
+
+                               G1
+                                    ∈ (0.80, 1.30).
+                               G2
+
+
+The lower endpoint gives
+
+                           100(0.80 − 1) = −20%,
+
+
+and the upper endpoint gives
+
+                            100(1.30 − 1) = 30%.
+
+
+Thus, the interval ranges from Group 1 being approximately 20% lower than
+Group 2 to approximately 30% higher.
+
+Since the interval contains 1, it contains a 0% difference.
+
+
+
+
+                                                                            26 / 57
+Reversing a Ratio
+If
+
+                                    GA
+                                              = r,
+                                    GB
+
+
+then
+
+                                   GB             1
+                                              =       .
+                                   GA             r
+
+
+If
+
+                                 GA
+                                      ∈ (L, U ),
+                                 GB
+
+
+then the confidence interval for the reverse ratio is
+
+                                      1       1
+                                  (       ,       ).
+                                      U       L
+
+
+
+
+                                                          27 / 57
+Example
+If
+
+                      GA
+                                ∈ (1.20, 1.50),
+                      GB
+
+
+then
+
+          GB          1           1
+               ∈ (          ,          ) ≈ (0.667, 0.833).
+          GA         1.50       1.20
+
+
+
+
+                                                             28 / 57
+Confidence Intervals and Hypothesis Tests
+For
+
+                               H0 : δ = 0
+
+
+versus
+
+                               Ha : δ ≠ 0,
+
+
+a corresponding (1 − α)100% confidence interval provides an equivalent
+two-sided decision rule.
+
+If
+
+                                0 ∉ CIδ ,
+
+
+reject H0 .
+
+If
+
+                                0 ∈ CIδ ,
+
+
+do not reject H0 .
+
+                                                                         29 / 57
+After exponentiation, the null hypothesis becomes
+                                           δ
+                                  H0 : e       = 1.
+
+
+Therefore,
+
+                                   1 ∉ CIeδ
+
+
+corresponds to rejection, while
+
+                                   1 ∈ CIeδ
+
+
+corresponds to not rejecting the null hypothesis.
+
+
+
+
+                                                      30 / 57
+Confidence Level and Significance Level
+For a two-sided confidence interval,
+
+                         confidence level = 1 − α.
+
+
+Therefore:
+
+    a 95% confidence interval corresponds to α = 0.05;
+    a 90% confidence interval corresponds to α = 0.10;
+    a 99% confidence interval corresponds to α = 0.01.
+
+
+
+
+                                                         31 / 57
+Caution About Arithmetic Means
+In general,
+
+                                 E[log(Y )]
+                             e                ≠ E[Y ].
+
+
+
+Thus, exponentiating a mean log response does not generally recover the
+ordinary arithmetic mean.
+
+The quantity
+                                         E[log(Y )]
+                                     e
+
+
+is naturally associated with the geometric mean.
+
+Under a lognormal model, it also equals the population median.
+
+
+
+
+                                                                          32 / 57
+Arithmetic Mean of a Lognormal Population
+If
+                                                        2
+                            log(Y ) ∼ N (μ, σ ),
+
+
+then
+                                                        μ
+                             Median(Y ) = e ,
+
+
+whereas
+                                                    2
+                                              μ+σ /2
+                              E[Y ] = e                 .
+
+
+Thus,
+                                                2
+                                   μ         μ+σ /2
+                               e       ≠ e
+
+
+unless σ 2 = 0.
+
+This explains why exponentiating a mean on the log scale should not
+automatically be described as recovering the arithmetic mean.
+
+
+                                                                      33 / 57
+Common Mistakes
+ 1. Treating the back-transformed result as a difference. A difference of
+    mean logs becomes a ratio after exponentiation.
+
+ 2. Using zero as the null value after back-transformation. The ratio-scale
+    null value is 1.
+
+ 3. Exponentiating only the point estimate. For a confidence interval,
+    exponentiate both endpoints.
+
+ 4. Ignoring the order of the comparison. The order of subtraction
+    determines the numerator and denominator.
+
+ 5. Calling the result an arithmetic mean without justification.
+    Exponentiating mean logs naturally produces a geometric-mean
+    interpretation.
+
+ 6. Using only the point estimate to determine significance. Statistical
+    inference depends on the confidence interval or test.
+
+ 7. Saying the populations are proven equal when the interval contains
+    the null value. The correct statement is that there is insufficient evidence
+    of a difference.
+
+                                                                                   34 / 57
+Fast Exam Strategy
+When given a confidence interval involving logged measurements:
+
+ 1. Write the parameter exactly as defined.
+ 2. Identify the order of subtraction.
+ 3. Determine the corresponding numerator and denominator.
+ 4. Exponentiate both confidence-interval endpoints.
+ 5. Remember that the null value changes from 0 to 1.
+ 6. Check whether 1 lies in the back-transformed interval.
+ 7. Interpret the interval as a ratio.
+ 8. If appropriate, interpret it in terms of geometric means or medians.
+ 9. If requested, convert the ratio into percentage differences.
+10. State the conclusion using the requested confidence level or significance
+    level.
+
+
+
+
+                                                                                35 / 57
+Decision Table
+
+                 Back-transformed
+Log-scale CI                        Interpretation
+                 CI
+Entirely above                      Group 1 has larger geometric
+                 Entirely above 1
+0                                   mean/median
+Contains 0       Contains 1         Insufficient evidence of a difference
+Entirely below                      Group 1 has smaller geometric
+                 Entirely below 1
+0                                   mean/median
+
+Note: The median interpretation assumes the appropriate lognormal
+framework.
+
+
+
+
+                                                                            36 / 57
+Worked Exam-Style Problem 1
+Suppose a 95% confidence interval for
+
+                             μlog(Y        − μlog(Y
+                                      A)              B)
+
+
+
+
+is
+
+                               (0.12, 0.48).
+
+
+
+
+                                                           37 / 57
+Solution
+Back-transform:
+                             0.12        0.48
+                        (e          ,e          ) ≈ (1.128, 1.616).
+
+
+Thus, the geometric mean for Group A is estimated to be between
+approximately 1.128 and 1.616 times that of Group B.
+
+Under a lognormal interpretation, this is also a confidence interval for the
+ratio of population medians.
+
+Because the entire interval is above 1, there is evidence at the 5% significance
+level that Group A has the larger geometric mean/median.
+
+The endpoints correspond to approximately 12.8% to 61.6% higher.
+
+
+
+
+                                                                                   38 / 57
+Worked Exam-Style Problem 2
+A 90% confidence interval for
+
+                                μlog(Y        − μlog(Y
+                                         B)              A)
+
+
+
+
+is
+
+                                 (−0.20, 0.10).
+
+
+
+
+                                                              39 / 57
+Solution
+The back-transformed parameter is
+
+                                                  GB
+                                                       .
+                                                  GA
+
+
+Exponentiating:
+                             −0.20        0.10
+                        (e           ,e          ) ≈ (0.819, 1.105).
+
+
+Because the interval contains 1, there is insufficient evidence at the
+corresponding 10% significance level that the groups differ.
+
+
+
+
+                                                                         40 / 57
+Worked Exam-Style Problem 3: Reverse the Requested Comparison
+Suppose
+
+                             GA
+                                  ∈ (1.10, 1.40).
+                             GB
+
+
+Find the corresponding interval for
+
+                                      GB
+                                           .
+                                      GA
+
+
+
+
+                                                                41 / 57
+Solution
+Take reciprocals and reverse the endpoints:
+
+                          1          1
+                     (          ,          ) ≈ (0.714, 0.909).
+                         1.40       1.10
+
+
+Therefore,
+
+                              GB
+                                     ∈ (0.714, 0.909).
+                              GA
+
+
+
+
+                                                                 42 / 57
+Worked Exam-Style Problem 4: Return to the Log Scale
+Suppose a 95% confidence interval for a ratio of geometric means is
+
+                                (0.75, 1.20).
+
+
+Find the corresponding confidence interval on the log-difference scale.
+
+
+
+
+                                                                          43 / 57
+Solution
+Take natural logarithms:
+
+                  (log(0.75), log(1.20)) ≈ (−0.288, 0.182).
+
+
+Because the ratio interval contains 1, the log-scale interval contains 0.
+
+
+
+
+                                                                            44 / 57
+Practice Questions
+Question 1
+
+A 95% confidence interval for
+                                 μlog(Y ) − μlog(Y )
+                                       1          2
+
+
+
+
+is
+
+                                  (−0.15, 0.28).
+
+
+     1. Back-transform the interval.
+     2. State the appropriate ratio.
+     3. Determine whether there is evidence of a difference.
+     4. Explain the role of 1.
+
+
+
+
+                                                               45 / 57
+Question 2
+
+A 99% confidence interval for
+                                  μlog(Y        − μlog(Y
+                                           A)              B)
+
+
+
+
+is
+
+                                    (0.08, 0.42).
+
+
+     1. Back-transform the interval.
+     2. Interpret it as a ratio of geometric means.
+     3. Under a lognormal interpretation, interpret it as a ratio of medians.
+     4. Express the endpoints as percentage differences.
+
+
+
+
+                                                                                46 / 57
+Question 3
+
+A 90% confidence interval for
+                                μlog(Y        − μlog(Y
+                                         B)              A)
+
+
+
+
+is
+
+                                (−0.55, −0.05).
+
+
+     1. Back-transform the interval.
+     2. Identify the numerator and denominator.
+     3. Determine which population has the larger geometric mean.
+     4. Reverse the comparison.
+
+
+
+
+                                                                    47 / 57
+Question 4
+
+A researcher reports that the back-transformed estimate of a log-scale
+difference is 1.40.
+
+Explain what this means and why it should not automatically be described as
+a 1.40-unit difference in arithmetic means.
+
+
+
+
+                                                                              48 / 57
+Question 5
+
+A 95% confidence interval for a ratio of geometric means is
+
+                                (0.90, 1.35).
+
+
+ 1. Determine whether there is evidence of a difference.
+ 2. Convert the endpoints to percentage differences.
+ 3. Convert the interval back to the log scale.
+
+
+
+
+                                                              49 / 57
+Solutions to Practice Questions
+Solution 1
+
+                             −0.15        0.28
+                        (e           ,e          ) ≈ (0.861, 1.323).
+
+
+Therefore,
+
+                                G1
+                                          ∈ (0.861, 1.323).
+                                G2
+
+
+Since the interval contains 1, there is insufficient evidence of a difference at
+the 5% level.
+
+
+
+
+                                                                                   50 / 57
+Solution 2
+
+                            0.08        0.42
+                       (e          ,e          ) ≈ (1.083, 1.522).
+
+
+Thus, Group A's geometric mean is between approximately 1.083 and 1.522
+times Group B's.
+
+Under a lognormal model, the same interpretation applies to the ratio of
+medians.
+
+The interval corresponds to approximately 8.3% to 52.2% higher.
+
+
+
+
+                                                                           51 / 57
+Solution 3
+
+                           −0.55        −0.05
+                      (e           ,e           ) ≈ (0.577, 0.951).
+
+
+Since the parameter is B minus A,
+
+                               GB
+                                         ∈ (0.577, 0.951).
+                               GA
+
+
+The entire interval is below 1, so B has the smaller geometric mean.
+
+For the reverse comparison,
+
+                 GA            1                1
+                      ∈ (                ,           ) ≈ (1.052, 1.733).
+                 GB          0.951           0.577
+
+
+
+
+                                                                           52 / 57
+Solution 4
+
+A back-transformed estimate of 1.40 means that the geometric mean in the
+numerator population is estimated to be 1.40 times that in the denominator
+population, or approximately 40% higher.
+
+It is not a 1.40-unit arithmetic-mean difference because the back-transformed
+comparison is multiplicative and
+                                  E[log(Y )]
+                              e                ≠ E[Y ]
+
+
+in general.
+
+
+
+
+                                                                                53 / 57
+Solution 5
+
+Since
+
+                                1 ∈ (0.90, 1.35),
+
+
+there is insufficient evidence of a difference.
+
+The endpoints correspond to approximately −10% and 35%.
+
+On the log scale,
+
+                    (log(0.90), log(1.35)) ≈ (−0.105, 0.300).
+
+
+
+
+                                                                54 / 57
+Conceptual Review Questions
+
+ 1. Why can a log transformation reduce right skewness?
+ 2. Why must observations be positive for the ordinary natural-log
+    transformation?
+ 3. Why does a difference of logs become a ratio?
+ 4. What does eE[log(Y )] represent?
+ 5. Under what framework can it also represent a population median?
+ 6. Why is 0 the null value on the log-difference scale?
+ 7. Why is 1 the null value on the ratio scale?
+ 8. Why must both CI endpoints be exponentiated?
+ 9. Why does the order of subtraction matter?
+10. Why is eE[log(Y )] generally not E[Y ]?
+11. How is a ratio of 1.25 converted to a percentage difference?
+12. How is a ratio of 0.75 interpreted?
+13. If a back-transformed CI contains 1, what should you conclude?
+14. How do you reverse a confidence interval for a ratio?
+15. Why should a non-significant result not be described as proof of equality?
+
+
+
+
+                                                                                 55 / 57
+Final Summary
+For positive data,
+
+                                      X = log(Y ).
+
+
+The inverse transformation is
+                                                        X
+                                              Y = e         .
+
+
+A difference in mean logs,
+
+                             δ = μlog(Y ) − μlog(Y ) ,
+                                                  1                        2
+
+
+
+
+becomes
+                                                      μlog(Y       )
+
+                                          δ
+                                                  e            1
+
+
+                                      e       =                        ,
+                                                      μlog(Y       )
+                                                  e            2
+
+
+
+
+which is naturally interpreted as a ratio of geometric means.
+
+Under a lognormal model,
+                                 μlog(Y )
+                             e                = Median(Y ),
+
+
+so the ratio can also be interpreted as a ratio of population medians.         56 / 57
+A log-scale confidence interval
+
+                                          (a, b)
+
+
+becomes
+                                           a     b
+                                        (e , e ).
+
+
+The null values correspond as
+
+                                       0 ⟷ 1.
+
+
+Thus,
+                                                           a   b
+                      0 ∈ (a, b)         ⟺           1 ∈ (e , e ).
+
+
+Finally,
+
+                                    E[log(Y )]
+                                e                ≠ E[Y ]
+
+
+
+in general, so back-transformed log-scale inference should not automatically
+be interpreted in terms of ordinary arithmetic means.
+
+
+
+
+                                                                               57 / 57
+
