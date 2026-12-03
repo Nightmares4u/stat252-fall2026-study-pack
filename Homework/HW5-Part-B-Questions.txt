@@ -1,0 +1,56 @@
+                            Stat 252 – Homework # 5 – Part B (NOT for Marks) – Questions
+
+
+STAT 252 Homework 5 – Part B (NOT for Marks, Just for Practice) – Questions
+
+For questions that state “SHOW ALL STEPS”, write all the steps of a hypothesis test as indicated below. For
+other questions that say do “NOT” show all steps, read the question carefully and follow the exact
+instructions regarding what is required.
+
+Whenever you are asked to “carry out the most appropriate test” and “SHOW ALL STEPS”:
+
+i)      Select the most appropriate hypothesis test.
+ii)     State clearly the null and alternative hypothesis in terms of the parameter(s).
+iii)    Calculate the test statistic, being sure to state its components.
+iv)     Calculate df. Determine the P-value for the test AND state the strength of the evidence against H0. State
+        whether P is less than or greater than alpha and, based on this comparison, decide whether to reject or
+        not reject H0. If the exact P-value is given in output, then report it as is. If not, then you must estimate
+        the P-value (within a range of values) using the appropriate statistical table.
+v)      Based on the research problem and referring to the significance level given, write a conclusion in words.
+
+Note: If you need to use the t-table or F-table and the degrees of freedom you need are NOT on the
+table, round your degrees of freedom DOWN to the nearest one.
+
+
+1. (Two parts; 10 marks in total) Coral reefs are very important keystone ecosystems for many marine
+   organisms in the tropics and subtropics. Besides being threatened by global climate change, coral reefs are
+   under threat from outbreaks of the Crown-of-Thorns Starfish (COTs). A coral reef ecologist wanted to
+   determine whether there was a significant difference in COTs density between three reefs (Mbudya,
+   Pangavini, and Bongoyo). He chose a randomized block design where blocks were different depths on the
+   reef. He recorded COTs density at 5 different depths (1, 2, 4, 8 and 12 meters) on each of the three reefs.
+   Use of the SPSS output below (with some numbers missing) to answer the questions in parts (a) and (b).
+
+                        Tests of Between-Subjects Effects
+ Dependent Variable: COTs_Density
+ Source             Type III Sum      df      Mean Square           F          Sig.
+                     of Squares
+ Corrected Model          64.667a
+ Intercept                256.267
+ Reef                        4.933
+ Depth                     59.733
+ Error                       3.067
+ Total                    324.000
+ Corrected Total           67.733
+ a. R Squared = .955 (Adjusted R Squared = .921)
+
+(a) (5 marks) At the 5% significance level, test whether there is a difference in mean COTs density between the
+    three reefs.
+
+(b) (5 marks) At the 5% significance level, test whether there is a difference in mean COTs density between
+    blocks (depths on the reef).
+
+
+
+
+                                                                                                                   1
+
